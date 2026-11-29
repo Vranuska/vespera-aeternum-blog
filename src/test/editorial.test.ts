@@ -67,7 +67,7 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(35);
+    expect(outside).toHaveLength(37);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
     expect(outside).not.toContain("2026-11-10-a-mare-nao-assina-recibos");
@@ -91,7 +91,12 @@ describe("Índice editorial", () => {
     expect(index.unplaced.map((entry) => entry.entry_id)).not.toContain(story);
     expect(index.unplaced.map((entry) => entry.entry_id)).not.toContain(document);
     const arc = fallback.continuity_notes.secondary_arcs.find((item) => item.id === "menina-do-sapato-vermelho");
-    expect(arc?.editorial_sequence.map((item) => item.entry_id)).toEqual([story, document]);
+    expect(arc?.editorial_sequence.map((item) => item.entry_id)).toEqual([
+      story,
+      document,
+      "2026-11-29-o-voo-que-deixei-em-branco",
+      "2026-11-29-folha-do-caderno-azul",
+    ]);
   });
   it("mantém o testemunho de Eithne e sua correção fora da cronologia e do Volume I", () => {
     const story = "2026-11-27-o-som-que-ficou-na-margem";
