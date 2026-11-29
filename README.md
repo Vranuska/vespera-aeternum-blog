@@ -32,3 +32,7 @@ npm run dev
 ## Caderno das Travessias — atualização de 28 de novembro de 2026
 
 O arquivo canônico agora contém 65 obras. *A letra de Hideo* e *Folha de treino de Hideo* formam as posições editoriais 4 e 5 do Caderno das Travessias e acrescentam dois registros à cronologia de 23 de janeiro de 1922. O Volume I permanece com 19 capítulos. Os fallbacks de entradas, índice e Atlas foram sincronizados com os arquivos canônicos; o marcador de Otaru foi aprofundado sem criar outro ponto no mapa. A composição Reforged da página inicial e os arquivos visuais não foram alterados neste ciclo.
+
+## A primeira saída — atualização de 29 de novembro de 2026
+
+O arquivo canônico agora contém 67 obras: 30 com posição cronológica e 37 sem posição cronológica. A sequência A primeira saída passa a quatro posições, com *O voo que deixei em branco* e *Folha do caderno azul* nos lugares 3 e 4. O Volume I mantém seus 19 capítulos; o Atlas aprofunda a ficha existente do Jardim das Coisas Esquecidas sem adicionar rota ou coordenadas.
