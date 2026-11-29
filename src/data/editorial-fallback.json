@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -604,6 +604,18 @@
       "title": "Correção à margem",
       "publication_label": "27 de novembro de 2026 · folha sem data de universo",
       "universe_chronology": "indeterminada / não posicionada neste volume"
+    },
+    {
+      "entry_id": "2026-11-29-o-voo-que-deixei-em-branco",
+      "title": "O voo que deixei em branco",
+      "publication_label": "29 de novembro de 2026 · retorno adulto ao Jardim; data do universo não estabelecida",
+      "universe_chronology": "indeterminada / retorno adulto posterior à travessia de 1996; ano, dia e trajeto não estabelecidos"
+    },
+    {
+      "entry_id": "2026-11-29-folha-do-caderno-azul",
+      "title": "Folha do caderno azul",
+      "publication_label": "29 de novembro de 2026 · folha ficcional sem data do universo",
+      "universe_chronology": "indeterminada / documento do retorno adulto; ano, dia e trajeto não estabelecidos"
     }
   ],
   "continuity_notes": {
@@ -750,10 +762,13 @@
         "seeded_in": [
           "2026-10-21-a-saida-que-nao-era-minha",
           "2026-11-23-a-feira-nao-perguntou-meu-nome",
-          "2026-11-23-nota-da-banca-de-papelaria"
+          "2026-11-23-nota-da-banca-de-papelaria",
+          "recuperado-a-segunda-vida-do-sapato-vermelho",
+          "2026-11-29-o-voo-que-deixei-em-branco",
+          "2026-11-29-folha-do-caderno-azul"
         ],
-        "note": "A menina do sapato vermelho, mortal, pediu uma porta que não soubesse seu nome e, em 1996, atravessou o portão verde até a Feira de São Joaquim. A nota ficcional da banca registra a compra de um caderno e um lápis, mas não o nome da criança nem o caminho de volta. O jardim permanece no mapa do Entre em posição simbólica; a rota não está cartografada.",
-        "reveal_plan": "Não transformar o portão em portal fixo, não estabelecer uma geografia completa do jardim e não confundir anonimato com apagamento da identidade. A visita adulta com a filha continua sem data de universo; qualquer nova travessia deve decorrer de escolha da menina, não de uma regra automática."
+        "note": "A menina do sapato vermelho, mortal, pediu uma porta que não soubesse seu nome e, em 1996, atravessou o portão verde até a Feira de São Joaquim. A nota ficcional da banca registra a compra de um caderno e um lápis, sem anotar o nome da cliente nem o caminho de volta. No retorno adulto, sem data de universo estabelecida, a filha desenhou duas figuras sobre o jardim na página seguinte à memória da feira; não registrou a rota. O jardim permanece no mapa do Entre em posição simbólica.",
+        "reveal_plan": "Não transformar o portão em portal fixo, não estabelecer uma geografia completa do jardim e não confundir anonimato com apagamento da identidade. A página do caderno é um testemunho ficcional da filha, não um mapa nem prova independente da rota. Preservar a data do retorno, o motivo do choro e o trajeto como lacunas; qualquer nova travessia deve decorrer de escolha, não de uma regra automática."
       },
       {
         "key": "eithne-family-traveler",
@@ -895,10 +910,12 @@
           "2026-10-21-a-saida-que-nao-era-minha",
           "2026-11-23-a-feira-nao-perguntou-meu-nome",
           "2026-11-23-nota-da-banca-de-papelaria",
-          "recuperado-a-segunda-vida-do-sapato-vermelho"
+          "recuperado-a-segunda-vida-do-sapato-vermelho",
+          "2026-11-29-o-voo-que-deixei-em-branco",
+          "2026-11-29-folha-do-caderno-azul"
         ],
-        "note": "A menina mortal recebeu duas asas temporárias no jardim, pediu um portão que não soubesse seu nome e inicialmente escolheu não atravessar. Em 1996, passou por ele e visitou a Feira de São Joaquim, em Salvador; comprou um caderno e um lápis azul sem informar o nome. Décadas depois, voltou adulta com a filha e voou sobre o jardim. O retorno adulto permanece sem data de universo estabelecida.",
-        "planned_use": "Preservar a mortalidade e a autonomia da menina. Não lhe atribuir parentesco com Vespera, poderes permanentes ou um nome próprio não registrado. Não converter o portão em rota estável nem fixar o dia, o mês ou o caminho da visita de 1996.",
+        "note": "A menina mortal recebeu duas asas temporárias no jardim, pediu um portão que não soubesse seu nome e inicialmente escolheu não atravessar. Em 1996, passou por ele e visitou a Feira de São Joaquim, em Salvador; comprou um caderno e um lápis azul sem informar o nome. Muito depois, voltou adulta com a filha e voou sobre o jardim. A filha desenhou duas figuras na página seguinte à memória da feira e escreveu que não desenhara o caminho. A data do retorno, o motivo do choro da mãe e o trajeto permanecem desconhecidos.",
+        "planned_use": "Preservar a mortalidade e a autonomia da mãe e a identidade não registrada da filha. Não atribuir nome, idade, natureza ou poderes permanentes. Não transformar o portão em rota estável; não fixar a data do retorno adulto nem explicar o choro da mãe. A folha do caderno registra uma perspectiva, não uma cartografia.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -909,6 +926,16 @@
             "position": 2,
             "entry_id": "2026-11-23-nota-da-banca-de-papelaria",
             "reason": "Nota ficcional da banca oferece uma perspectiva externa e delimita o que o registro permite afirmar."
+          },
+          {
+            "position": 3,
+            "entry_id": "2026-11-29-o-voo-que-deixei-em-branco",
+            "reason": "A filha narra o retorno adulto ao jardim pelo que consegue recordar; a página seguinte do caderno transforma a ausência de rota numa escolha de representação, sem datar o acontecimento."
+          },
+          {
+            "position": 4,
+            "entry_id": "2026-11-29-folha-do-caderno-azul",
+            "reason": "A folha preserva o desenho e a frase da filha, acrescentando um documento cuja proveniência e limites impedem que seja confundido com um mapa ou prova independente."
           }
         ]
       },
@@ -1051,7 +1078,7 @@
     "react_portal": {
       "route": "src/routes/index.tsx",
       "source": "editorial/indice-romance-mosaico.json → src/lib/editorial.ts → src/components/vespera/Constellation.tsx",
-      "status": "Em 27/11/2026, o portal mantém a composição Reforged aprovada. O arquivo reúne 28 registros cronológicos, 35 obras sem posição cronológica e 19 capítulos aprovados. A continuação do testemunho de Eithne, O som que ficou na margem → Correção à margem, é um arco lateral sem data de universo, integrado ao Bestiário e fora do Volume I.",
+      "status": "Em 29/11/2026, o portal mantém a composição Reforged aprovada. O arquivo reúne 30 registros cronológicos, 37 obras sem posição cronológica e 19 capítulos aprovados. A sequência lateral A primeira saída passa a quatro peças: a lembrança da feira, a nota da banca, o relato da filha e a folha do caderno azul.",
       "features": [
         "hero Reforged preservado",
         "anéis lentos e frase central",
@@ -1066,21 +1093,22 @@
         "Caderno das Travessias: A maré não assina recibos → O primeiro quarto em terra → Carta de Nao a Sōta; a ordem editorial põe a narrativa antes do documento, enquanto a cronologia conserva 5 e 12 de janeiro de 1922.",
         "A seção antes chamada «Fora da cronologia» passa a «Sem posição cronológica»; obras com data conhecida, como A maré, entram na era correspondente sem receber capítulo do Volume I.",
         "Caderno de Eva permanece como arco secundário, fora dos 19 capítulos do Volume I e sem data de universo estabelecida; sua sequência editorial separa a memória narrativa da folha de prova.",
-        "A primeira saída: A feira não perguntou meu nome → Nota da banca de papelaria; sequência editorial independente do Volume I, com ambas as peças situadas em 1996 na cronologia.",
+        "A primeira saída: A feira não perguntou meu nome → Nota da banca de papelaria → O voo que deixei em branco → Folha do caderno azul; quatro posições editoriais, fora dos 19 capítulos do Volume I. As duas novas peças registram o retorno adulto sem data de universo e não cartografam a rota.",
         "Intervalos de Lamu: A sala dos onze minutos → Caderno de marcha da oficina; sequência independente do Volume I, em 1998, ligada ao Atlas da Cidade Velha de Lamu.",
         "A era de 1998 recebe Intervalos de Lamu sem alterar a ordem editorial do Volume I.",
         "Vozes de Barracas: Depois do terceiro toque → Transcrição da primeira mensagem guardada; sequência lateral de Elena Roldán e Nélida em 4 de outubro de 1997, ligada a A rua que cabia na margem e fora dos 19 capítulos do Volume I.",
         "Continuação do testemunho de Eithne: O som que ficou na margem → Correção à margem. A narrativa e a folha ficam sem posição cronológica, não acrescentam aptidões ao Bestiário e não afirmam que o lamento tenha atravessado o mar.",
-        "Caderno das Travessias: A letra de Hideo → Folha de treino de Hideo; 23 de janeiro de 1922, Otaru. A nova narrativa ocupa a quarta posição editorial da série e o documento a quinta; ambos entram na cronologia do universo, mas permanecem fora dos 19 capítulos aprovados do Volume I."
+        "Caderno das Travessias: A letra de Hideo → Folha de treino de Hideo; 23 de janeiro de 1922, Otaru. A nova narrativa ocupa a quarta posição editorial da série e o documento a quinta; ambos entram na cronologia do universo, mas permanecem fora dos 19 capítulos aprovados do Volume I.",
+        "O retorno adulto da menina do sapato vermelho é narrado pela filha; a folha do caderno azul registra duas figuras e deixa o trajeto sem representação. A data, a identidade nominal da filha e o motivo do choro continuam em aberto."
       ],
       "reading_order_chapters": 19,
       "chronology_items": 30,
-      "unplaced_items": 35
+      "unplaced_items": 37
     },
     "react_atlas": {
       "route": "src/routes/atlas.tsx",
       "source": "atlas.json → src/data/atlas-fallback.json → src/lib/atlas-canon.ts + src/data/atlas.ts → src/routes/atlas.tsx",
-      "status": "O Atlas React integra 13 lugares canônicos. A ficha do Pasaje de la Calandria foi enriquecida com o episódio doméstico de Elena em 4 de outubro de 1997 e com a visita de Nélida; o lugar, o marcador esquemático, a porta fechada e a ausência de coordenadas permanecem inalterados.",
+      "status": "O Atlas React integra 13 lugares canônicos. A ficha do Jardim das Coisas Esquecidas foi aprofundada com o retorno adulto, a perspectiva da filha e a folha do caderno azul; o marcador permanece simbólico, sem coordenadas ou rota.",
       "place_id": "pasaje-calandria",
       "linked_entry": "2026-11-09-a-rua-que-cabia-na-margem",
       "cartographic_status": "provisório; a porta do fundo e qualquer ligação com Umbra ou Sonhar permanecem sem confirmação",
@@ -1092,7 +1120,8 @@
         "Jardim das Coisas Esquecidas integrado como décimo segundo lugar canônico, mapeado ao marcador preexistente entre:jardim; histórico, limites, habitantes, obras e fontes históricas são exibidos sem inventar coordenadas.",
         "Cidade Velha de Lamu integrada como décimo terceiro lugar canônico, ligada aos dois manuscritos de Intervalos de Lamu; a posição no painel é esquemática e não corresponde a coordenadas geográficas.",
         "Pasaje de la Calandria: ficha atualizada com a residência de Elena, o contestador doméstico e a mensagem de Nélida em 4/10/1997. A gravação não acrescenta rota, coordenada nem evidência sobre o espaço além da porta.",
-        "Zona portuária de Otaru: a ficha existente passa a registrar a experiência temporária de Nao como copista e a folha de treino de Hideo em 23/01/1922. O marcador continua aproximado; escritório, cais e armazém exatos permanecem não identificados."
+        "Zona portuária de Otaru: a ficha existente passa a registrar a experiência temporária de Nao como copista e a folha de treino de Hideo em 23/01/1922. O marcador continua aproximado; escritório, cais e armazém exatos permanecem não identificados.",
+        "Jardim das Coisas Esquecidas: a atualização de 29/11/2026 liga O voo que deixei em branco e Folha do caderno azul à ficha existente. O retorno não recebe data de universo, e o desenho não é tratado como mapa ou prova independente."
       ],
       "place_ids": [
         "casa-de-pedra-do-lago",
@@ -1114,9 +1143,11 @@
         "2026-11-23-a-feira-nao-perguntou-meu-nome",
         "2026-11-23-nota-da-banca-de-papelaria",
         "2026-10-21-a-saida-que-nao-era-minha",
-        "2026-10-14-1142"
+        "2026-10-14-1142",
+        "2026-11-29-o-voo-que-deixei-em-branco",
+        "2026-11-29-folha-do-caderno-azul"
       ],
-      "additional_cartographic_status": "O marcador entre:jardim já existia e conserva sua posição esquemática. O registro canônico documenta o jardim e uma travessia ficcional de 1996; não mapeia o caminho até Salvador nem transforma o portão em portal estável.",
+      "additional_cartographic_status": "O marcador entre:jardim conserva posição esquemática. O registro documenta a travessia ficcional de 1996 e o retorno adulto sem data; a folha desenhada pela filha não fornece caminho, coordenadas ou prova de portal permanente.",
       "latest_place_id": "cidade-velha-de-lamu",
       "latest_linked_entries": [
         "2026-11-28-a-letra-de-hideo",
@@ -1125,7 +1156,7 @@
       "latest_cartographic_status": "Lugar histórico documentado; o episódio de 1998 é ficcional, a oficina e a sala não têm endereço identificado e o marcador não representa latitude, longitude, distância ou rota."
     },
     "reading_order_chapters": 19,
-    "chronology_items": 28,
-    "unplaced_items": 35
+    "chronology_items": 30,
+    "unplaced_items": 37
   }
 }
