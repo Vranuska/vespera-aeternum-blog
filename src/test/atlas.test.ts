@@ -88,14 +88,19 @@ describe("Atlas — cosmologia do Entre", () => {
       .toContain("Reconstituição ilustrativa");
   });
 
-  it("mantém as referências de contos ligadas a manuscritos existentes", () => {
+  it("mantém referências de contos e documentos ligadas a obras existentes", () => {
     const ids = new Set(entries.map((entry) => entry.id));
     const references = canonicalAtlas.places
       .flatMap((place) => place.connections)
       .map((connection) => connection.route)
-      .filter((route) => route.startsWith("conto:"))
-      .map((route) => route.slice("conto:".length));
+      .filter((route) => route.startsWith("conto:") || route.startsWith("documento:"))
+      .map((route) => route.slice(route.indexOf(":") + 1));
     expect(references.every((id) => ids.has(id))).toBe(true);
+    const garden = enrichAtlasPlace("entre", findPlace("entre", "jardim")!);
+    expect(garden.references?.map((item) => item.route)).toEqual(
+      expect.arrayContaining(["conto:2026-11-29-o-voo-que-deixei-em-branco", "documento:2026-11-29-folha-do-caderno-azul"]),
+    );
+    expect(garden.works).toEqual(expect.arrayContaining(["2026-11-29-o-voo-que-deixei-em-branco", "2026-11-29-folha-do-caderno-azul"]));
     expect(canonicalAtlas.places.filter((place) => place.image)).toHaveLength(11);
   });
 
