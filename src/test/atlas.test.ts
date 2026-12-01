@@ -64,6 +64,15 @@ describe("Atlas — cosmologia do Entre", () => {
       ]),
     );
     expect(atlasPlaceLocation("oficina-augusto-calado")).toEqual({ mapa: "mortais", local: "oficina-calado" });
+
+    const aldeia = enrichAtlasPlace("mortais", findPlace("mortais", "aldeia")!);
+    expect(aldeia.history?.some((item) => /sete famílias/.test(item))).toBe(true);
+    expect(aldeia.history?.some((item) => /varal/.test(item))).toBe(true);
+    expect(aldeia.inhabitants?.some((item) => /mãe de Mateus, lavadeira/.test(item))).toBe(true);
+    expect(aldeia.works).toEqual(expect.arrayContaining(["2026-12-01-a-altura-das-camisas", "2026-12-01-apontamento-do-caderno-da-lavadeira"]));
+    expect(aldeia.references?.map((item) => item.route)).toEqual(
+      expect.arrayContaining(["conto:2026-12-01-a-altura-das-camisas", "documento:2026-12-01-apontamento-do-caderno-da-lavadeira"]),
+    );
   });
 
   it("apresenta as onze pranchas canônicas, incluindo Otaru, Hakodate, o Pasaje e a oficina de Alcântara", () => {

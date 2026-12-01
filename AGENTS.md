@@ -27,8 +27,8 @@
 ## Integridade de dados e do Atlas
 - Manter `src/data/bestiary-fallback.json` sincronizado com `bestiario.json` do repositório literário; apenas registros abertos em `entries` recebem dossiê completo, enquanto `mentions` permanecem menções.
 - Manter `src/data/atlas-fallback.json` sincronizado com `atlas.json`; `src/lib/atlas-canon.ts` enriquece a geometria ilustrativa do React com imagens, história, leis, habitantes, referências e fontes históricas, sem inventar rotas ou mapas internos. O Jardim das Coisas Esquecidas usa o marcador preexistente entre:jardim; sua posição é simbólica e não cria coordenadas.
-- Manter src/data/entries-fallback.json sincronizado com o arquivo canônico entries.json (67 obras em 29/11/2026); a cópia local só é usada quando a leitura remota falha.
-- Manter src/data/editorial-fallback.json sincronizado com editorial/indice-romance-mosaico.json (19 capítulos, 30 itens cronológicos e 37 sem posição cronológica em 29/11/2026).
+- Manter src/data/entries-fallback.json sincronizado com o arquivo canônico entries.json (69 obras em 01/12/2026); a cópia local só é usada quando a leitura remota falha.
+- Manter src/data/editorial-fallback.json sincronizado com editorial/indice-romance-mosaico.json (19 capítulos, 30 itens cronológicos e 39 sem posição cronológica em 01/12/2026).
 - O catálogo de filtros deve incluir todos os gêneros, coleções e temas declarados no arquivo canônico; novas coleções precisam ser navegáveis na Bibliotheca.
 - `related_entries` é vínculo editorial explícito: os IDs devem existir em `entries.json`, o leitor respeita relações nos dois sentidos e a semelhança de personagens é apenas um complemento.
 - O prerender estático usa snapshots locais sincronizados; o navegador atualiza os dados a partir do repositório canônico após a hidratação. Não introduzir espera de rede por manuscrito durante o build.
@@ -40,3 +40,8 @@
 - Confirmar explicitamente que cada commit do workspace Lovable chegou ao repositório GitHub e que o deploy público corresponde ao commit esperado. Preview, commit e produção são estados distintos.
 
 - A primeira saída tem quatro posições editoriais: a memória da Feira de São Joaquim, a nota ficcional da banca, o relato da filha no retorno adulto e a folha do caderno azul. As duas últimas não recebem data do universo nem rota; a ficha do Jardim permanece simbólica.
+
+## Continuidade da aldeia de padre Tomás — 1º de dezembro de 2026
+- O arquivo canônico contém 69 obras, 19 capítulos aprovados, 30 registros cronológicos e 39 sem posição cronológica. O novo arco `mateus-e-a-lavadeira` relaciona o relato da enchente, a perspectiva doméstica da mãe de Mateus e o apontamento do caderno de serviços.
+- A mãe permanece sem nome, a casa sem endereço e o período interno sem data precisa. A ficha da aldeia corrige o total da enchente para sete famílias conforme a correção expressa no manuscrito e recebe as duas novas referências; não foi criado marcador.
+- Manter os fallbacks de entradas, índice e Atlas sincronizados com o repositório literário. Bestiário e geometria do Atlas não recebem novas entidades por este ciclo.

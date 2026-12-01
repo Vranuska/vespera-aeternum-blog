@@ -171,4 +171,7 @@ export const WORK_META: Record<string, WorkMeta> = {
 
   "2026-11-29-o-voo-que-deixei-em-branco": { genres: ["conto", "memória", "romance-mosaico"], collection: "A primeira saída", themes: ["família", "memória material", "identidade", "autonomia", "maternidade"], characters: ["a-menina-do-sapato-vermelho"], series: { id: "primeira-saida", title: "A primeira saída", position: 3 }, author: "Filha da menina do sapato vermelho" },
   "2026-11-29-folha-do-caderno-azul": { genres: ["documento", "fragmento", "romance-mosaico"], collection: "A primeira saída", themes: ["documentos", "testemunho", "família", "memória material", "identidade"], characters: ["a-menina-do-sapato-vermelho"], series: { id: "primeira-saida", title: "A primeira saída", position: 4 }, author: "Filha da menina do sapato vermelho" },
+
+  "2026-12-01-a-altura-das-camisas": { genres: ["conto", "ficção literária", "romance-mosaico"], collection: M, themes: ["trabalho feminino", "trabalho", "família", "infância", "reparação", "memória material"], characters: ["mateus", "padre-tomas", "ithariel", "mãe de Mateus"] },
+  "2026-12-01-apontamento-do-caderno-da-lavadeira": { genres: ["documento", "fragmento", "romance-mosaico"], collection: F, themes: ["documentos", "trabalho feminino", "testemunho", "memória material", "família"], characters: ["mateus", "mãe de Mateus"] },
 };

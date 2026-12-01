@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "title": "Atlas dos Domínios",
   "introduction": "Um mapa de lugares lembrados, visitados ou apenas mencionados. As fronteiras não são inventadas para preencher o papel: quando o manuscrito não descreve uma região, o Atlas registra a lacuna.",
   "map_image": {
@@ -119,18 +119,22 @@
       "image_alt": "Aldeia pequena com igreja e torre de sino junto a um rio sob chuva.",
       "history": [
         "A aldeia possui uma igreja, sacristia, torre de sino, ponte e rua do moinho. O nome e a localização geográfica não foram informados.",
-        "Num novembro de ano incerto, uma tempestade fez o rio subir e inundar as casas mais baixas. O sino tocou antes de a correnteza alcançar a rua do moinho, dando a seis famílias tempo para fugir.",
-        "A escada da torre havia cedido no mês anterior e a subida estava interditada quando Ithariel chegou para investigar o toque."
+        "O sino tocou antes que a correnteza alcançasse a rua do moinho. O relato menciona primeiro seis famílias e corrige o total para sete, incluindo a família da irmã de Dona Lídia, abrigada em sua casa.",
+        "A escada da torre havia cedido no mês anterior e a subida estava interditada quando Ithariel chegou para investigar o toque.",
+        "Mateus, de doze anos no relato, tocou o sino com uma barra de ferro depois de encontrar aberta a porta da torre; a narrativa não identifica quem deixou a porta aberta.",
+        "Meses depois, durante o retorno de Ithariel, o arcanjo entrega pregos a Mateus. O menino usa parte deles e madeira reaproveitada para montar um varal na casa da mãe, lavadeira; o endereço da residência não foi registrado."
       ],
       "laws": [
         "A torre estava interditada por risco estrutural; não há prova de que o sino tenha tocado por ação sobrenatural.",
-        "O texto preserva a possibilidade de um gesto humano, sem revelar imediatamente quem subiu à torre."
+        "O texto preserva a possibilidade de um gesto humano, sem revelar imediatamente quem subiu à torre.",
+        "O relato atribui o toque do sino à ação de Mateus com uma barra de ferro; a investigação de Ithariel não encontrou intervenção superior, sem pretender provar a inexistência de toda causa desconhecida."
       ],
       "inhabitants": [
         "Padre Tomás, responsável pela paróquia.",
         "Mateus, menino de doze anos que ajudou a reparar os danos.",
         "Dona Beatriz e os moradores que atravessaram a enchente.",
-        "Ithariel, visitante celestial que investigou o toque do sino."
+        "Ithariel, visitante celestial que investigou o toque do sino.",
+        "A mãe de Mateus, lavadeira; nome e residência não registrados."
       ],
       "connections": [
         {
@@ -144,12 +148,22 @@
         {
           "label": "O demônio errado",
           "route": "conto:arquivo-o-demonio-errado-v1"
+        },
+        {
+          "label": "A altura das camisas",
+          "route": "conto:2026-12-01-a-altura-das-camisas"
+        },
+        {
+          "label": "Apontamento do caderno da lavadeira",
+          "route": "documento:2026-12-01-apontamento-do-caderno-da-lavadeira"
         }
       ],
       "source_entry_ids": [
         "aldeia-o-arcanjo-que-chegou-tarde-para-um-milagre-v1",
         "aldeia-o-vestido-vermelho-e-as-penas-do-bispo",
-        "arquivo-o-demonio-errado-v1"
+        "arquivo-o-demonio-errado-v1",
+        "2026-12-01-a-altura-das-camisas",
+        "2026-12-01-apontamento-do-caderno-da-lavadeira"
       ]
     },
     {

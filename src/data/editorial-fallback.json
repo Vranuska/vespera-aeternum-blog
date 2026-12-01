@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -616,6 +616,18 @@
       "title": "Folha do caderno azul",
       "publication_label": "29 de novembro de 2026 · folha ficcional sem data do universo",
       "universe_chronology": "indeterminada / documento do retorno adulto; ano, dia e trajeto não estabelecidos"
+    },
+    {
+      "entry_id": "2026-12-01-a-altura-das-camisas",
+      "title": "A altura das camisas",
+      "publication_label": "1º de dezembro de 2026 · narrativa posterior à segunda visita de Ithariel; data do universo não conservada",
+      "universe_chronology": "indeterminada / alguns meses depois da enchente; ano, dia e endereço da casa não registrados"
+    },
+    {
+      "entry_id": "2026-12-01-apontamento-do-caderno-da-lavadeira",
+      "title": "Apontamento do caderno da lavadeira",
+      "publication_label": "1º de dezembro de 2026 · folha ficcional sem data interna",
+      "universe_chronology": "indeterminada / registro da construção do varal após a segunda visita de Ithariel; data exata não conservada"
     }
   ],
   "continuity_notes": {
@@ -1003,6 +1015,32 @@
           }
         ],
         "planned_use": "Se o fio retornar, fazê-lo por meio de outro testemunho ou de uma consequência documental concreta. Não atribuir nome ao viajante, não presumir destino ou parentesco além dos quatro filhos, não dizer que Eithne foi ouvida depois da margem e não ampliar suas aptidões."
+      },
+      {
+        "id": "mateus-e-a-lavadeira",
+        "seeded_in": [
+          "aldeia-o-arcanjo-que-chegou-tarde-para-um-milagre-v1",
+          "arquivo-santa-paciencia-padre-tomas-v1"
+        ],
+        "note": "Em A santa paciência do padre Tomás, a mãe de Mateus aparece como lavadeira; em O arcanjo que chegou tarde para um milagre, o menino de doze anos toca o sino da aldeia com uma barra de ferro e depois pede pregos a Ithariel. A altura das camisas desenvolve a consequência doméstica desse pedido: parte dos pregos serve para construir um varal na casa da mãe. O apontamento do caderno registra a perspectiva dela. A mulher permanece sem nome, a casa sem endereço e a data interna sem precisão.",
+        "editorial_sequence": [
+          {
+            "position": 1,
+            "entry_id": "aldeia-o-arcanjo-que-chegou-tarde-para-um-milagre-v1",
+            "reason": "O relato de Vespera apresenta a enchente, a ação de Mateus, a investigação de Ithariel e o pedido posterior de pregos."
+          },
+          {
+            "position": 2,
+            "entry_id": "2026-12-01-a-altura-das-camisas",
+            "reason": "A narrativa desloca o foco para a mãe de Mateus e mostra o uso doméstico dos pregos, sem reduzir o menino ao episódio do sino."
+          },
+          {
+            "position": 3,
+            "entry_id": "2026-12-01-apontamento-do-caderno-da-lavadeira",
+            "reason": "O caderno da lavadeira registra o trabalho pelo ponto de vista de quem o recebeu e delimita a origem e os limites da anotação."
+          }
+        ],
+        "planned_use": "Preservar o nome, a idade, a história e a morada da mãe como lacunas. Não supor que a torre foi reparada ou reaberta, não associar os pregos a uma propriedade sobrenatural e não transformar o gesto de Mateus em obrigação de continuar arriscando a vida."
       }
     ]
   },

@@ -67,9 +67,18 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(37);
+    expect(outside).toHaveLength(39);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
+    expect(outside).toContain("2026-12-01-a-altura-das-camisas");
+    expect(outside).toContain("2026-12-01-apontamento-do-caderno-da-lavadeira");
+    const arc = fallback.continuity_notes.secondary_arcs.find((item) => item.id === "mateus-e-a-lavadeira");
+    expect(arc?.seeded_in).toEqual(["aldeia-o-arcanjo-que-chegou-tarde-para-um-milagre-v1", "arquivo-santa-paciencia-padre-tomas-v1"]);
+    expect(arc?.editorial_sequence.map((item) => item.entry_id)).toEqual([
+      "aldeia-o-arcanjo-que-chegou-tarde-para-um-milagre-v1",
+      "2026-12-01-a-altura-das-camisas",
+      "2026-12-01-apontamento-do-caderno-da-lavadeira",
+    ]);
     expect(outside).not.toContain("2026-11-10-a-mare-nao-assina-recibos");
   });
   it("mantém o Caderno de Eva como arco secundário sem data de universo inventada", () => {

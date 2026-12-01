@@ -36,3 +36,7 @@ O arquivo canônico agora contém 65 obras. *A letra de Hideo* e *Folha de trein
 ## A primeira saída — atualização de 29 de novembro de 2026
 
 O arquivo canônico agora contém 67 obras: 30 com posição cronológica e 37 sem posição cronológica. A sequência A primeira saída passa a quatro posições, com *O voo que deixei em branco* e *Folha do caderno azul* nos lugares 3 e 4. O Volume I mantém seus 19 capítulos; o Atlas aprofunda a ficha existente do Jardim das Coisas Esquecidas sem adicionar rota ou coordenadas.
+
+## A altura das camisas — atualização de 1º de dezembro de 2026
+
+O arquivo canônico agora contém 69 obras: 30 com posição cronológica e 39 sem posição cronológica. *A altura das camisas* e *Apontamento do caderno da lavadeira* desenvolvem a consequência doméstica dos pregos que Ithariel trouxe a Mateus meses depois da enchente. As duas peças ficam fora da cronologia precisa e fora dos 19 capítulos aprovados. A ficha existente da aldeia foi aprofundada e a contagem de famílias corrigida conforme o próprio manuscrito; não foi criado endereço, marcador, rota ou criatura. A composição Reforged não foi alterada.
