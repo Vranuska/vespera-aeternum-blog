@@ -106,8 +106,8 @@ describe("Arquivo e ordem editorial", () => {
   });
   it("usa cópia fiel de segurança em erro remoto", async () => {
     const works = await loadWorks(async () => { throw new Error("offline"); });
-    expect(works[0]?.id).toBe("2026-12-01-a-altura-das-camisas");
-    expect(works[1]?.id).toBe("2026-12-01-apontamento-do-caderno-da-lavadeira");
+    expect(works[0]?.id).toBe("2026-12-03-a-palavra-que-nao-era-promessa");
+    expect(works[1]?.id).toBe("2026-12-03-folha-de-leitura-de-cecilia");
     expect(works[0]?.series).toBeUndefined();
     expect(works[1]?.series).toBeUndefined();
     expect(works[0]?.characters).toEqual(["mateus", "padre-tomas", "ithariel", "mãe de Mateus"]);
