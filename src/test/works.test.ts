@@ -110,10 +110,10 @@ describe("Arquivo e ordem editorial", () => {
     expect(works[1]?.id).toBe("2026-12-03-folha-de-leitura-de-cecilia");
     expect(works[0]?.series).toBeUndefined();
     expect(works[1]?.series).toBeUndefined();
-    expect(works[0]?.characters).toEqual(["mateus", "padre-tomas", "ithariel", "mãe de Mateus"]);
-    expect(works[1]?.characters).toEqual(["mateus", "mãe de Mateus", "ithariel"]);
+    expect(works[0]?.characters).toEqual(["Cecília Lobo", "Marta", "irmã de Cecília"]);
+    expect(works[1]?.characters).toEqual(["Cecília Lobo", "Marta"]);
     expect(manuscriptAttribution(works[0]!)).toEqual({ type: "none" });
-    expect(manuscriptAttribution(works[1]!)).toEqual({ type: "author", name: "Mãe de Mateus" });
+    expect(manuscriptAttribution(works[1]!)).toEqual({ type: "author", name: "Cecília Lobo" });
     expect(relatedWorks(works, "2026-12-01-a-altura-das-camisas").some((work) => work.id === "aldeia-o-arcanjo-que-chegou-tarde-para-um-milagre-v1")).toBe(true);
     expect(relatedWorks(works, "2026-12-01-apontamento-do-caderno-da-lavadeira").some((work) => work.id === "2026-12-01-a-altura-das-camisas")).toBe(true);
     expect(works[2]?.id).toBe("2026-11-29-o-voo-que-deixei-em-branco");
