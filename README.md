@@ -40,3 +40,8 @@ O arquivo canônico agora contém 67 obras: 30 com posição cronológica e 37 s
 ## A altura das camisas — atualização de 1º de dezembro de 2026
 
 O arquivo canônico agora contém 69 obras: 30 com posição cronológica e 39 sem posição cronológica. *A altura das camisas* e *Apontamento do caderno da lavadeira* desenvolvem a consequência doméstica dos pregos que Ithariel trouxe a Mateus meses depois da enchente. As duas peças ficam fora da cronologia precisa e fora dos 19 capítulos aprovados. A ficha existente da aldeia foi aprofundada e a contagem de famílias corrigida conforme o próprio manuscrito; não foi criado endereço, marcador, rota ou criatura. A composição Reforged não foi alterada.
+
+
+## Ciclo de Braga — atualização de 3 de dezembro de 2026
+
+O arquivo canônico agora contém 71 obras: 32 com posição cronológica e 39 sem posição cronológica. *A palavra que não era promessa* e *Folha de leitura de Cecília Lobo* acompanham Cecília depois da venda do exemplar de *Só* a Eulália Vale e situam uma primeira lição em Braga, em 9 de janeiro de 1899. O Atlas registra a cidade em escala ampla, sem endereço ou coordenadas da residência ficcional. O Volume I mantém seus 19 capítulos; a ordem editorial e a cronologia continuam separadas. A composição Reforged não foi alterada.
