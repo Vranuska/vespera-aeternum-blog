@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-03",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -208,6 +208,22 @@
       "label": "22 de dezembro de 1898 · Eulália compra o exemplar anotado de Só que conservará até a livraria de 1926",
       "precision": "day",
       "after": "2026-10-28-o-lugar-onde-a-agua-ferve"
+    },
+    {
+      "entry_id": "2026-12-03-a-palavra-que-nao-era-promessa",
+      "title": "A palavra que não era promessa",
+      "time": "1899-01-09",
+      "label": "9 de janeiro de 1899 · Cecília Lobo inicia uma lição particular em Braga; a frase trazida por Marta não identifica quem promete voltar",
+      "precision": "day",
+      "after": "2026-11-03-a-balanca-de-dois-pratos"
+    },
+    {
+      "entry_id": "2026-12-03-folha-de-leitura-de-cecilia",
+      "title": "Folha de leitura de Cecília Lobo",
+      "time": "1899-01-09",
+      "label": "9 de janeiro de 1899 · anotação da primeira lição e da cópia de duas palavras",
+      "precision": "day",
+      "after": "2026-12-03-a-palavra-que-nao-era-promessa"
     },
     {
       "entry_id": "2026-11-10-a-mare-nao-assina-recibos",
@@ -656,7 +672,8 @@
       "portões construídos sem magia, anonimato e o direito de atravessar sem ser acompanhado",
       "relógios ajustados por convenção humana, intervalos concedidos e a diferença entre a hora do mostrador e o horário de uma sala",
       "sons lembrados sem continuidade causal: a diferença entre ouvir um lamento, recordar seu timbre e conhecer sua origem",
-      "A letra aprendida sem ser escrita pela mão de outra pessoa: orientação, autoria e limites do testemunho."
+      "A letra aprendida sem ser escrita pela mão de outra pessoa: orientação, autoria e limites do testemunho.",
+      "frases de regresso sem assinatura; leitura que distingue o texto escrito do acontecimento prometido"
     ],
     "open_threads": [
       {
@@ -1041,6 +1058,28 @@
           }
         ],
         "planned_use": "Preservar o nome, a idade, a história e a morada da mãe como lacunas. Não supor que a torre foi reparada ou reaberta, não associar os pregos a uma propriedade sobrenatural e não transformar o gesto de Mateus em obrigação de continuar arriscando a vida."
+      },
+      {
+        "id": "cecilia-braga",
+        "seeded_in": [
+          "2026-11-03-a-balanca-de-dois-pratos",
+          "2026-12-03-a-palavra-que-nao-era-promessa",
+          "2026-12-03-folha-de-leitura-de-cecilia"
+        ],
+        "note": "Cecília Lobo vendeu livros a Eulália Vale em Porto, em 22/12/1898, e partiu para Braga antes do fim daquele ano, onde a irmã lhe ofereceu um quarto. Em 9/01/1899, recebe Marta para uma primeira lição particular. A menina traz a frase «Amanhã volto», sem assinatura ou destinatário; Cecília ensina-a a ler as palavras sem confirmar quem as escreveu ou se alguém regressará. A folha de leitura registra a aula, não a autoria nem o cumprimento da frase.",
+        "editorial_sequence": [
+          {
+            "position": 1,
+            "entry_id": "2026-12-03-a-palavra-que-nao-era-promessa",
+            "reason": "A narrativa acompanha Cecília em Braga e dá consequência à sua partida do Porto sem transformar a venda do livro em perda ou reconciliação."
+          },
+          {
+            "position": 2,
+            "entry_id": "2026-12-03-folha-de-leitura-de-cecilia",
+            "reason": "A anotação de aula acrescenta um registro material e delimita o que se sabe sobre a frase trazida por Marta."
+          }
+        ],
+        "planned_use": "Se o fio continuar, partir de uma consequência concreta das aulas ou da vida de Cecília em Braga. Não identificar o autor da frase, não presumir que o regresso ocorreu, não inventar a morada da irmã nem transformar a lição numa escola formal."
       }
     ]
   },
@@ -1056,6 +1095,7 @@
         "1886",
         "1891",
         "1898",
+        "1899",
         "1921",
         "1922",
         "1926",
@@ -1067,7 +1107,7 @@
         "fora"
       ],
       "behavior": "Pontos interativos por era; inscrições reveladas por cursor ou foco; páginas de cada ano agrupadas por mês; acesso alternativo por botões para toque e teclado. O índice tradicional de todos os diários permanece disponível.",
-      "status": "A Constelação reúne as eras documentadas de 1886 a 1998; os ciclos independentes de 1996 e 1998 permanecem fora dos 19 capítulos do Volume I."
+      "status": "A Constelação reúne as eras documentadas de 1886 a 1999; os ciclos independentes permanecem fora dos 19 capítulos do Volume I."
     },
     "pending_sections": [],
     "implemented_sections": [
@@ -1116,7 +1156,7 @@
     "react_portal": {
       "route": "src/routes/index.tsx",
       "source": "editorial/indice-romance-mosaico.json → src/lib/editorial.ts → src/components/vespera/Constellation.tsx",
-      "status": "Em 29/11/2026, o portal mantém a composição Reforged aprovada. O arquivo reúne 30 registros cronológicos, 37 obras sem posição cronológica e 19 capítulos aprovados. A sequência lateral A primeira saída passa a quatro peças: a lembrança da feira, a nota da banca, o relato da filha e a folha do caderno azul.",
+      "status": "Em 03/12/2026, o portal mantém a composição Reforged aprovada. O arquivo reúne 32 registros cronológicos, 39 obras sem posição cronológica e 19 capítulos aprovados.",
       "features": [
         "hero Reforged preservado",
         "anéis lentos e frase central",
@@ -1137,16 +1177,17 @@
         "Vozes de Barracas: Depois do terceiro toque → Transcrição da primeira mensagem guardada; sequência lateral de Elena Roldán e Nélida em 4 de outubro de 1997, ligada a A rua que cabia na margem e fora dos 19 capítulos do Volume I.",
         "Continuação do testemunho de Eithne: O som que ficou na margem → Correção à margem. A narrativa e a folha ficam sem posição cronológica, não acrescentam aptidões ao Bestiário e não afirmam que o lamento tenha atravessado o mar.",
         "Caderno das Travessias: A letra de Hideo → Folha de treino de Hideo; 23 de janeiro de 1922, Otaru. A nova narrativa ocupa a quarta posição editorial da série e o documento a quinta; ambos entram na cronologia do universo, mas permanecem fora dos 19 capítulos aprovados do Volume I.",
-        "O retorno adulto da menina do sapato vermelho é narrado pela filha; a folha do caderno azul registra duas figuras e deixa o trajeto sem representação. A data, a identidade nominal da filha e o motivo do choro continuam em aberto."
+        "O retorno adulto da menina do sapato vermelho é narrado pela filha; a folha do caderno azul registra duas figuras e deixa o trajeto sem representação. A data, a identidade nominal da filha e o motivo do choro continuam em aberto.",
+        "Cecília Lobo em Braga: A palavra que não era promessa → Folha de leitura de Cecília Lobo; sequência lateral de 9 de janeiro de 1899, posterior à venda do exemplar de Só, sem atribuir autoria ou cumprimento à frase trazida por Marta."
       ],
       "reading_order_chapters": 19,
-      "chronology_items": 30,
-      "unplaced_items": 37
+      "chronology_items": 32,
+      "unplaced_items": 39
     },
     "react_atlas": {
       "route": "src/routes/atlas.tsx",
       "source": "atlas.json → src/data/atlas-fallback.json → src/lib/atlas-canon.ts + src/data/atlas.ts → src/routes/atlas.tsx",
-      "status": "O Atlas React integra 13 lugares canônicos. A ficha do Jardim das Coisas Esquecidas foi aprofundada com o retorno adulto, a perspectiva da filha e a folha do caderno azul; o marcador permanece simbólico, sem coordenadas ou rota.",
+      "status": "O Atlas React integra 14 lugares canônicos. Braga é registrada em escala de cidade; a casa da irmã de Cecília permanece sem endereço e sem coordenadas.",
       "place_id": "pasaje-calandria",
       "linked_entry": "2026-11-09-a-rua-que-cabia-na-margem",
       "cartographic_status": "provisório; a porta do fundo e qualquer ligação com Umbra ou Sonhar permanecem sem confirmação",
@@ -1174,7 +1215,8 @@
         "oficina-augusto-calado",
         "hakodate-porto-de-hakodate",
         "jardim-das-coisas-esquecidas",
-        "cidade-velha-de-lamu"
+        "cidade-velha-de-lamu",
+        "braga-quarto-sem-endereco"
       ],
       "additional_place_id": "jardim-das-coisas-esquecidas",
       "additional_linked_entries": [
@@ -1186,15 +1228,15 @@
         "2026-11-29-folha-do-caderno-azul"
       ],
       "additional_cartographic_status": "O marcador entre:jardim conserva posição esquemática. O registro documenta a travessia ficcional de 1996 e o retorno adulto sem data; a folha desenhada pela filha não fornece caminho, coordenadas ou prova de portal permanente.",
-      "latest_place_id": "cidade-velha-de-lamu",
+      "latest_place_id": "braga-quarto-sem-endereco",
       "latest_linked_entries": [
-        "2026-11-28-a-letra-de-hideo",
-        "2026-11-28-folha-de-treino-de-hideo"
+        "2026-12-03-a-palavra-que-nao-era-promessa",
+        "2026-12-03-folha-de-leitura-de-cecilia"
       ],
-      "latest_cartographic_status": "Lugar histórico documentado; o episódio de 1998 é ficcional, a oficina e a sala não têm endereço identificado e o marcador não representa latitude, longitude, distância ou rota."
+      "latest_cartographic_status": "Braga é uma cidade histórica documentada; a residência e a aula são ficcionais. O Atlas não fixa endereço, coordenadas ou percurso."
     },
     "reading_order_chapters": 19,
-    "chronology_items": 30,
-    "unplaced_items": 37
+    "chronology_items": 32,
+    "unplaced_items": 39
   }
 }
