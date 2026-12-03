@@ -15,6 +15,7 @@ const CANONICAL_IDS: Record<string, string> = {
   "mortais:otaru": "otaru-porto-de-otaru",
   "mortais:hakodate": "hakodate-porto-de-hakodate",
   "mortais:lamu": "cidade-velha-de-lamu",
+  "mortais:braga": "braga-quarto-sem-endereco",
   "mortais:oficina-calado": "oficina-augusto-calado",
   "entre:jardim": "jardim-das-coisas-esquecidas",
 };
