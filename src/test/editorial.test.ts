@@ -88,8 +88,8 @@ describe("Índice editorial", () => {
       "2026-12-03-a-palavra-que-nao-era-promessa",
       "2026-12-03-folha-de-leitura-de-cecilia",
     ]);
-    expect(index.editorial_reading_order.chapters.map((item) => item.entry_id)).not.toContain("2026-12-03-a-palavra-que-nao-era-promessa");
-    expect(index.universe_chronology.some((item) => item.entry_id === "2026-12-03-a-palavra-que-nao-era-promessa" && item.time === "1899-01-09")).toBe(true);
+    expect(index.chapters.map((item) => item.entry_id)).not.toContain("2026-12-03-a-palavra-que-nao-era-promessa");
+    expect(index.chronology.some((item) => item.entry_id === "2026-12-03-a-palavra-que-nao-era-promessa" && item.time === "1899-01-09")).toBe(true);
   });
   it("mantém o Caderno de Eva como arco secundário sem data de universo inventada", () => {
     const story = "2026-11-20-as-estrelas-do-lado-de-dentro";
