@@ -83,7 +83,7 @@ describe("Índice editorial", () => {
     expect(outside).not.toContain("2026-11-10-a-mare-nao-assina-recibos");
   });
   it("mantém Cecília em Braga como arco lateral, com narrativa antes do documento", () => {
-    const arc = index.continuity_notes.secondary_arcs.find((item) => item.id === "cecilia-braga");
+    const arc = fallback.continuity_notes.secondary_arcs.find((item) => item.id === "cecilia-braga");
     expect(arc?.editorial_sequence.map((item) => item.entry_id)).toEqual([
       "2026-12-03-a-palavra-que-nao-era-promessa",
       "2026-12-03-folha-de-leitura-de-cecilia",
