@@ -174,4 +174,8 @@ export const WORK_META: Record<string, WorkMeta> = {
 
   "2026-12-01-a-altura-das-camisas": { genres: ["conto", "ficção literária", "romance-mosaico"], collection: M, themes: ["trabalho feminino", "trabalho", "família", "infância", "reparação", "memória material"], characters: ["mateus", "padre-tomas", "ithariel", "mãe de Mateus"] },
   "2026-12-01-apontamento-do-caderno-da-lavadeira": { genres: ["documento", "fragmento", "romance-mosaico"], collection: F, themes: ["documentos", "trabalho feminino", "testemunho", "memória material", "família"], characters: ["mateus", "mãe de Mateus"] },
+
+  "2026-12-03-a-palavra-que-nao-era-promessa": { genres: ["conto", "ficção literária", "romance-mosaico"], collection: M, themes: ["leitura", "promessas", "autonomia", "trabalho feminino", "memória material"], characters: ["cecilia-lobo", "marta"] },
+  "2026-12-03-folha-de-leitura-de-cecilia": { genres: ["documento", "fragmento", "romance-mosaico"], collection: F, themes: ["documentos", "leitura", "testemunho", "memória material"], characters: ["cecilia-lobo", "marta"], author: "Cecília Lobo" },
+
 };
