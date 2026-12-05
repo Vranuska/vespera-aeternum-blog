@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -408,6 +408,22 @@
       "label": "1998 · caderno de oficina registra a regulagem solicitada por Hawa, a supervisão de Salim e a assinatura de Amina",
       "precision": "year",
       "after": "2026-11-25-a-sala-dos-onze-minutos"
+    },
+    {
+      "entry_id": "2026-12-04-o-peso-da-margem-vermelha",
+      "title": "O peso da margem vermelha",
+      "time": "1922-01-24",
+      "label": "24 de janeiro de 1922 · Hideo busca a folha de treino; Nao mantém sem rubrica uma correção de peso no livro de conferência",
+      "precision": "day",
+      "after": "2026-11-28-a-letra-de-hideo"
+    },
+    {
+      "entry_id": "2026-12-04-nota-de-guarda-da-folha-de-hideo",
+      "title": "Nota de guarda da folha de Hideo",
+      "time": "1922-01-24",
+      "label": "24 de janeiro de 1922 · registro da devolução da folha de treino a Hideo",
+      "precision": "day",
+      "after": "2026-12-04-o-peso-da-margem-vermelha"
     }
   ],
   "unplaced_archive": [
@@ -1080,6 +1096,38 @@
           }
         ],
         "planned_use": "Se o fio continuar, partir de uma consequência concreta das aulas ou da vida de Cecília em Braga. Não identificar o autor da frase, não presumir que o regresso ocorreu, não inventar a morada da irmã nem transformar a lição numa escola formal."
+      },
+      {
+        "id": "caderno-das-travessias-otaru",
+        "seeded_in": [
+          "2026-11-10-a-mare-nao-assina-recibos",
+          "2026-11-28-a-letra-de-hideo",
+          "2026-11-28-folha-de-treino-de-hideo"
+        ],
+        "note": "Em 24/01/1922, Hideo busca a folha que Nao guardou temporariamente. No mesmo dia, Nao se recusa a copiar uma correção de peso sem rubrica no livro de conferência. O trabalho temporário prossegue, mas não resolve a suspensão anterior nem o resultado da prova de escrituração.",
+        "editorial_sequence": [
+          {
+            "position": 1,
+            "entry_id": "2026-11-28-a-letra-de-hideo",
+            "reason": "Apresenta o novo trabalho temporário de Nao e a prática de escrita de Hideo."
+          },
+          {
+            "position": 2,
+            "entry_id": "2026-11-28-folha-de-treino-de-hideo",
+            "reason": "Registra materialmente a tentativa de escrita e seus limites."
+          },
+          {
+            "position": 3,
+            "entry_id": "2026-12-04-o-peso-da-margem-vermelha",
+            "reason": "Mostra a devolução da folha e uma consequência profissional distinta para Nao."
+          },
+          {
+            "position": 4,
+            "entry_id": "2026-12-04-nota-de-guarda-da-folha-de-hideo",
+            "reason": "Registra a custódia e a devolução sem transformar o papel em documento civil."
+          }
+        ],
+        "planned_use": "Não presumir o resultado da prova, o fim da suspensão, a contratação permanente, o nome da menina ou o conteúdo de futuras tentativas."
       }
     ]
   },
@@ -1178,10 +1226,11 @@
         "Continuação do testemunho de Eithne: O som que ficou na margem → Correção à margem. A narrativa e a folha ficam sem posição cronológica, não acrescentam aptidões ao Bestiário e não afirmam que o lamento tenha atravessado o mar.",
         "Caderno das Travessias: A letra de Hideo → Folha de treino de Hideo; 23 de janeiro de 1922, Otaru. A nova narrativa ocupa a quarta posição editorial da série e o documento a quinta; ambos entram na cronologia do universo, mas permanecem fora dos 19 capítulos aprovados do Volume I.",
         "O retorno adulto da menina do sapato vermelho é narrado pela filha; a folha do caderno azul registra duas figuras e deixa o trajeto sem representação. A data, a identidade nominal da filha e o motivo do choro continuam em aberto.",
-        "Cecília Lobo em Braga: A palavra que não era promessa → Folha de leitura de Cecília Lobo; sequência lateral de 9 de janeiro de 1899, posterior à venda do exemplar de Só, sem atribuir autoria ou cumprimento à frase trazida por Marta."
+        "Cecília Lobo em Braga: A palavra que não era promessa → Folha de leitura de Cecília Lobo; sequência lateral de 9 de janeiro de 1899, posterior à venda do exemplar de Só, sem atribuir autoria ou cumprimento à frase trazida por Marta.",
+        "Caderno das Travessias: O peso da margem vermelha → Nota de guarda da folha de Hideo; 24 de janeiro de 1922, Otaru. A narrativa avança a custódia da folha e registra uma divergência de peso sem rubrica; não resolve a suspensão profissional de Nao."
       ],
       "reading_order_chapters": 19,
-      "chronology_items": 32,
+      "chronology_items": 34,
       "unplaced_items": 39
     },
     "react_atlas": {
