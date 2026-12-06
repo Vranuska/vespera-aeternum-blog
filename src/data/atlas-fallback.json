@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-06",
   "title": "Atlas dos Domínios",
   "introduction": "Um mapa de lugares lembrados, visitados ou apenas mencionados. As fronteiras não são inventadas para preencher o papel: quando o manuscrito não descreve uma região, o Atlas registra a lacuna.",
   "map_image": {
@@ -403,7 +403,9 @@
         "No início do século XX, Otaru era um importante porto comercial do norte do Japão. Parte das mercadorias era transferida entre navios ancorados na baía e os armazéns da margem por meio de barcaças.",
         "Em 1921, as obras de aterro que deram origem ao canal ainda estavam em andamento. O projeto iniciado em 1914 foi concluído em 1923 e criou uma via de água de aproximadamente quarenta metros de largura, oferecendo espaço adicional de atracação às barcaças.",
         "Em 23 de janeiro de 1922, Nao Sakamoto inicia uma experiência de duas semanas como copista num pequeno escritório de carga próximo à zona portuária, sem endereço ou nome empresarial identificados. Hideo, colega do cais, pratica numa folha nova a escrita do nome da filha, usando um modelo escrito pela mulher e uma única marca de orientação feita por Nao.",
-        "A folha de treino é deixada temporariamente com Nao. O documento não identifica a menina nem comprova que ela tenha visto o papel; a experiência de trabalho de Nao não resolve sua suspensão anterior ou o resultado de sua prova."
+        "A folha de treino é deixada temporariamente com Nao. O documento não identifica a menina nem comprova que ela tenha visto o papel; a experiência de trabalho de Nao não resolve sua suspensão anterior ou o resultado de sua prova.",
+        "Em 24 de janeiro de 1922, Hideo busca a folha de treino que Nao guardara temporariamente. No escritório, Nao registra uma divergência de peso sem rubrica no livro de conferência e deixa a correção pendente; o episódio não identifica a carga nem o responsável pela alteração.",
+        "Em 25 de janeiro de 1922, o encarregado comunica verbalmente que o peso corrigido foi confirmado, mas não apresenta rubrica do conferente. Nao prepara uma cópia que distingue a informação verbal da validação assinada e mantém o fechamento em aberto; não se identifica a carga nem se comprova erro ou fraude."
       ],
       "laws": [
         "Nenhuma lei sobrenatural, passagem entre domínios ou ocorrência extraordinária é estabelecida para este lugar.",
@@ -427,12 +429,32 @@
         {
           "label": "Folha de treino de Hideo",
           "route": "documento:2026-11-28-folha-de-treino-de-hideo"
+        },
+        {
+          "label": "O peso da margem vermelha",
+          "route": "conto:2026-12-04-o-peso-da-margem-vermelha"
+        },
+        {
+          "label": "Nota de guarda da folha de Hideo",
+          "route": "documento:2026-12-04-nota-de-guarda-da-folha-de-hideo"
+        },
+        {
+          "label": "O espaço reservado ao conferente",
+          "route": "conto:2026-12-05-o-espaco-reservado-ao-conferente"
+        },
+        {
+          "label": "Cópia de conferência — folha devolvida sem rubrica",
+          "route": "documento:2026-12-05-copia-de-conferencia-sem-rubrica"
         }
       ],
       "source_entry_ids": [
         "2026-11-10-a-mare-nao-assina-recibos",
         "2026-11-28-a-letra-de-hideo",
-        "2026-11-28-folha-de-treino-de-hideo"
+        "2026-11-28-folha-de-treino-de-hideo",
+        "2026-12-04-o-peso-da-margem-vermelha",
+        "2026-12-04-nota-de-guarda-da-folha-de-hideo",
+        "2026-12-05-o-espaco-reservado-ao-conferente",
+        "2026-12-05-copia-de-conferencia-sem-rubrica"
       ],
       "historical_sources": [
         {
@@ -626,13 +648,15 @@
       "history": [
         "A Cidade Velha de Lamu fica na Ilha de Lamu, junto à costa do Quênia, cerca de 350 km ao norte de Mombasa. A UNESCO a descreve como o mais antigo e mais bem preservado assentamento suaíli da África Oriental, habitado continuamente por mais de 700 anos.",
         "A forma urbana tradicional inclui ruas estreitas e sinuosas, pátios interiores, varandas e portas de madeira entalhada. As construções tradicionais usam pedra coralina e madeira de mangue.",
-        "A Cidade Velha foi inscrita na Lista do Patrimônio Mundial da UNESCO em 2001."
+        "A Cidade Velha foi inscrita na Lista do Patrimônio Mundial da UNESCO em 2001.",
+        "Em episódio posterior, Hawa confia temporariamente a chave da sala de leitura a Zahra durante uma ausência não explicada. Zahra mantém a sala aberta e devolve a chave na manhã seguinte; o dia e o mês não foram conservados."
       ],
       "laws": [
         "O marcador no painel do Mundo dos Mortais é esquemático. Não representa coordenadas geográficas, distância, escala cartográfica ou rota.",
         "A oficina de Salim e a sala de leitura de Hawa são ficcionais. Nenhuma rua, número, casa ou endereço foi identificado.",
         "Os onze minutos são uma convenção humana de funcionamento da sala. Não constituem uma regra sobrenatural, alteração da cronologia, portal ou manipulação do tempo.",
-        "A presença de Vespera é relatada por Amina. O ciclo não estabelece intervenção sobrenatural nem amplia as regras do Entre."
+        "A presença de Vespera é relatada por Amina. O ciclo não estabelece intervenção sobrenatural nem amplia as regras do Entre.",
+        "A custódia temporária da chave é um acordo humano entre Hawa e Zahra. Não cria direito permanente de acesso, cópia da chave ou alteração da natureza do lugar."
       ],
       "inhabitants": [
         "Amina — reparadora de relógios; no episódio ficcional de 1998, conclui sua primeira reparação assinada em nome próprio.",
@@ -643,7 +667,9 @@
       ],
       "source_entry_ids": [
         "2026-11-25-a-sala-dos-onze-minutos",
-        "2026-11-25-caderno-de-marcha"
+        "2026-11-25-caderno-de-marcha",
+        "2026-12-06-a-chave-que-voltou-antes-da-manha",
+        "2026-12-06-registro-temporario-de-custodia-da-chave"
       ],
       "connections": [
         {
@@ -653,6 +679,14 @@
         {
           "label": "Caderno de marcha da oficina",
           "route": "conto:2026-11-25-caderno-de-marcha"
+        },
+        {
+          "label": "A chave que voltou antes da manhã",
+          "route": "conto:2026-12-06-a-chave-que-voltou-antes-da-manha"
+        },
+        {
+          "label": "Registro temporário de custódia da chave",
+          "route": "conto:2026-12-06-registro-temporario-de-custodia-da-chave"
         }
       ],
       "historical_sources": [
