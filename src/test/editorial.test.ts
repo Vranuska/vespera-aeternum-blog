@@ -68,7 +68,7 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(39);
+    expect(outside).toHaveLength(41);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
     expect(outside).toContain("2026-12-01-a-altura-das-camisas");
