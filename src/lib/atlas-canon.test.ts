@@ -43,7 +43,7 @@ describe("atlasPlaceLocation", () => {
   it("enriquece a Cidade Velha de Lamu sem inventar coordenadas ou um edifício", () => {
     const marker = MAPS.mortais.places.find((place) => place.id === "lamu")!;
     const place = enrichAtlasPlace("mortais", marker);
-    expect(place.works).toEqual(["2026-11-25-a-sala-dos-onze-minutos", "2026-11-25-caderno-de-marcha"]);
+    expect(place.works).toEqual(["2026-11-25-a-sala-dos-onze-minutos", "2026-11-25-caderno-de-marcha", "2026-12-06-a-chave-que-voltou-antes-da-manha", "2026-12-06-registro-temporario-de-custodia-da-chave"]);
     expect(place.historicalSources?.some((source) => source.url === "https://whc.unesco.org/en/list/1055/")).toBe(true);
     expect(place.laws?.some((law) => /não representa coordenadas geográficas/i.test(law))).toBe(true);
     expect(atlasPlaceLocation("cidade-velha-de-lamu")).toEqual({ mapa: "mortais", local: "lamu" });
@@ -56,6 +56,10 @@ describe("atlasPlaceLocation", () => {
       "2026-11-10-a-mare-nao-assina-recibos",
       "2026-11-28-a-letra-de-hideo",
       "2026-11-28-folha-de-treino-de-hideo",
+      "2026-12-04-o-peso-da-margem-vermelha",
+      "2026-12-04-nota-de-guarda-da-folha-de-hideo",
+      "2026-12-05-o-espaco-reservado-ao-conferente",
+      "2026-12-05-copia-de-conferencia-sem-rubrica",
     ]);
     expect(place.historicalSources?.map((source) => source.url)).toEqual(
       expect.arrayContaining([
