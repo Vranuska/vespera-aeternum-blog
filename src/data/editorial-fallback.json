@@ -1252,7 +1252,7 @@
     "react_portal": {
       "route": "src/routes/index.tsx",
       "source": "editorial/indice-romance-mosaico.json → src/lib/editorial.ts → src/components/vespera/Constellation.tsx",
-      "status": "Em 03/12/2026, o portal mantém a composição Reforged aprovada. O arquivo reúne 32 registros cronológicos, 39 obras sem posição cronológica e 19 capítulos aprovados.",
+      "status": "Em 06/12/2026, o portal mantém a composição Reforged aprovada. O arquivo contém 36 registros cronológicos, 41 obras sem posição cronológica e 19 capítulos aprovados; as ordens editorial e cronológica permanecem separadas.",
       "features": [
         "hero Reforged preservado",
         "anéis lentos e frase central",
@@ -1333,7 +1333,7 @@
       "latest_cartographic_status": "Braga é uma cidade histórica documentada; a residência e a aula são ficcionais. O Atlas não fixa endereço, coordenadas ou percurso."
     },
     "reading_order_chapters": 19,
-    "chronology_items": 32,
-    "unplaced_items": 39
+    "chronology_items": 36,
+    "unplaced_items": 41
   }
 }
