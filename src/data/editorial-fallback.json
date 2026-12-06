@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-06",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -427,6 +427,18 @@
     }
   ],
   "unplaced_archive": [
+    {
+      "entry_id": "2026-12-06-a-chave-que-voltou-antes-da-manha",
+      "title": "A chave que voltou antes da manhã",
+      "publication_label": "6 de dezembro de 2026 · memória de Amina em 1998, posterior à reparação do relógio; dia e mês não conservados",
+      "universe_chronology": "1998; episódio posterior a A sala dos onze minutos, sem dia, mês ou hora registrados"
+    },
+    {
+      "entry_id": "2026-12-06-registro-temporario-de-custodia-da-chave",
+      "title": "Registro temporário de custódia da chave",
+      "publication_label": "6 de dezembro de 2026 · anotação ficcional de custódia em Lamu, 1998; dia e mês não conservados",
+      "universe_chronology": "1998; registro da custódia temporária e devolução da chave na manhã seguinte, sem data exata"
+    },
     {
       "entry_id": "2026-10-15-a-colher-que-me-venceu",
       "title": "A colher que me venceu",
@@ -990,7 +1002,7 @@
           "2026-11-25-a-sala-dos-onze-minutos",
           "2026-11-25-caderno-de-marcha"
         ],
-        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina.",
+        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina. Em episódio posterior, Hawa confia temporariamente a chave da sala a Zahra durante uma ausência não explicada; Zahra mantém a sala aberta e devolve a chave na manhã seguinte. Amina registra a custódia sem inventar horários.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1001,9 +1013,19 @@
             "position": 2,
             "entry_id": "2026-11-25-caderno-de-marcha",
             "reason": "O caderno de oficina acrescenta o registro técnico, a instrução de regulagem e os limites da anotação sobre a visitante."
+          },
+          {
+            "position": 3,
+            "entry_id": "2026-12-06-a-chave-que-voltou-antes-da-manha",
+            "reason": "A narrativa acompanha Amina quando a confiança de Hawa permite que Zahra responda temporariamente pela sala; a chave retorna na manhã seguinte."
+          },
+          {
+            "position": 4,
+            "entry_id": "2026-12-06-registro-temporario-de-custodia-da-chave",
+            "reason": "A anotação de custódia registra a saída e a devolução da chave e delimita os horários e motivos que não foram observados."
           }
         ],
-        "planned_use": "Retomar Amina ou a sala apenas se surgir uma escolha profissional ou comunitária concreta. Não transformar os onze minutos em lei sobrenatural, não fixar endereço e não presumir que Vespera interveio no mecanismo."
+        "planned_use": "Retomar Amina, Zahra ou a sala apenas se surgir uma consequência concreta da confiança ou do trabalho. Não transformar os onze minutos em lei sobrenatural, não fixar endereço, não presumir nova custódia da chave e não explicar a ausência de Hawa sem manuscrito que a estabeleça."
       },
       {
         "id": "elena-nelida",
