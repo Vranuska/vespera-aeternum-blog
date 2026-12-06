@@ -445,6 +445,14 @@
         {
           "label": "Cópia de conferência — folha devolvida sem rubrica",
           "route": "documento:2026-12-05-copia-de-conferencia-sem-rubrica"
+        },
+        {
+          "label": "Nota de guarda da folha de Hideo",
+          "route": "conto:2026-12-04-nota-de-guarda-da-folha-de-hideo"
+        },
+        {
+          "label": "Cópia de conferência — folha devolvida sem rubrica",
+          "route": "conto:2026-12-05-copia-de-conferencia-sem-rubrica"
         }
       ],
       "source_entry_ids": [
