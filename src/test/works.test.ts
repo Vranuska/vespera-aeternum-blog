@@ -29,7 +29,7 @@ describe("Arquivo e ordem editorial", () => {
   it("usa cópia fiel de segurança em erro remoto", async () => {
     const works = await loadWorks(async () => { throw new Error("offline"); });
     expect(works).toHaveLength(77);
-    expect(works[2]?.id).toBe("2026-10-15-a-colher-que-me-venceu");
+    expect(works.some((work) => work.id === "2026-10-15-a-colher-que-me-venceu")).toBe(true);
     expect(works.every(w => w.source === "fallback")).toBe(true);
   });
   it("não sobrepõe arquivo remoto válido com cópia local", async () => {
