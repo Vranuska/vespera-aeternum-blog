@@ -424,6 +424,22 @@
       "label": "24 de janeiro de 1922 · registro da devolução da folha de treino a Hideo",
       "precision": "day",
       "after": "2026-12-04-o-peso-da-margem-vermelha"
+    },
+    {
+      "entry_id": "2026-12-05-o-espaco-reservado-ao-conferente",
+      "title": "O espaço reservado ao conferente",
+      "time": "1922-01-25",
+      "label": "25 de janeiro de 1922 · Nao prepara uma cópia com confirmação verbal e mantém aberta a linha da rubrica",
+      "precision": "day",
+      "after": "2026-12-04-o-peso-da-margem-vermelha"
+    },
+    {
+      "entry_id": "2026-12-05-copia-de-conferencia-sem-rubrica",
+      "title": "Cópia de conferência — folha devolvida sem rubrica",
+      "time": "1922-01-25",
+      "label": "25 de janeiro de 1922 · registro da cópia que distingue comunicação verbal de validação assinada",
+      "precision": "day",
+      "after": "2026-12-05-o-espaco-reservado-ao-conferente"
     }
   ],
   "unplaced_archive": [
@@ -1126,7 +1142,7 @@
           "2026-11-28-a-letra-de-hideo",
           "2026-11-28-folha-de-treino-de-hideo"
         ],
-        "note": "Em 24/01/1922, Hideo busca a folha que Nao guardou temporariamente. No mesmo dia, Nao se recusa a copiar uma correção de peso sem rubrica no livro de conferência. O trabalho temporário prossegue, mas não resolve a suspensão anterior nem o resultado da prova de escrituração.",
+        "note": "Em 24/01/1922, Hideo busca a folha que Nao guardou temporariamente. No mesmo dia, Nao se recusa a copiar uma correção de peso sem rubrica no livro de conferência. O trabalho temporário prossegue, mas não resolve a suspensão anterior nem o resultado da prova de escrituração. Em 25/01/1922, Nao prepara uma cópia com confirmação verbal e deixa aberta a rubrica; o registro documental dessa cópia não resolve a suspensão nem o resultado da prova.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1147,9 +1163,19 @@
             "position": 4,
             "entry_id": "2026-12-04-nota-de-guarda-da-folha-de-hideo",
             "reason": "Registra a custódia e a devolução sem transformar o papel em documento civil."
+          },
+          {
+            "position": 5,
+            "entry_id": "2026-12-05-o-espaco-reservado-ao-conferente",
+            "reason": "Mostra a consequência seguinte da correção sem rubrica, distinguindo comunicação verbal de responsabilidade assinada."
+          },
+          {
+            "position": 6,
+            "entry_id": "2026-12-05-copia-de-conferencia-sem-rubrica",
+            "reason": "Registra a cópia de conferência e seus limites documentais, sem provar fraude ou erro de peso."
           }
         ],
-        "planned_use": "Não presumir o resultado da prova, o fim da suspensão, a contratação permanente, o nome da menina ou o conteúdo de futuras tentativas."
+        "planned_use": "Não presumir o resultado da prova, o fim da suspensão, a contratação permanente, o nome da menina ou o conteúdo de futuras tentativas; a guia sem rubrica permanece pendente até novo testemunho ou documento."
       }
     ]
   },
