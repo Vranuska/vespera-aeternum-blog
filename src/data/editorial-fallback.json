@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -395,6 +395,22 @@
       "after": "2026-11-26-depois-do-terceiro-toque"
     },
     {
+      "entry_id": "2026-12-07-a-mesa-para-quem-chegou",
+      "title": "A mesa para quem chegou",
+      "time": "1997-10-05",
+      "label": "5 de outubro de 1997 · Elena, Nélida e Ofelia almoçam em Barracas; Ofelia entrega uma fotografia antiga do turno",
+      "precision": "day",
+      "after": "2026-11-26-transcricao-da-primeira-mensagem"
+    },
+    {
+      "entry_id": "2026-12-07-verso-da-fotografia-do-turno",
+      "title": "Verso da fotografia do turno",
+      "time": "1997-10-05",
+      "label": "5 de outubro de 1997 · transcrição da inscrição no verso da fotografia recebida por Elena",
+      "precision": "day",
+      "after": "2026-12-07-a-mesa-para-quem-chegou"
+    },
+    {
       "entry_id": "2026-11-25-a-sala-dos-onze-minutos",
       "title": "A sala dos onze minutos",
       "time": "1998",
@@ -717,7 +733,8 @@
       "relógios ajustados por convenção humana, intervalos concedidos e a diferença entre a hora do mostrador e o horário de uma sala",
       "sons lembrados sem continuidade causal: a diferença entre ouvir um lamento, recordar seu timbre e conhecer sua origem",
       "A letra aprendida sem ser escrita pela mão de outra pessoa: orientação, autoria e limites do testemunho.",
-      "frases de regresso sem assinatura; leitura que distingue o texto escrito do acontecimento prometido"
+      "frases de regresso sem assinatura; leitura que distingue o texto escrito do acontecimento prometido",
+      "fotografias de trabalho sem data: rostos reconhecidos por convivência, não por legenda completa"
     ],
     "open_threads": [
       {
@@ -915,8 +932,30 @@
         "seeded_in": [
           "2026-11-09-a-rua-que-cabia-na-margem"
         ],
-        "note": "Micaela Funes trabalha no arquivo cartográfico de Barracas. Elena Roldán, antiga telefonista, vive junto ao Pasaje de la Calandria e conserva a memória do uso da passagem. A relação entre ambas começa com a verificação de um traçado antigo; a confiança ainda é recente. Em 4 de outubro de 1997, a casa de Elena recebe Nélida, antiga colega do serviço telefônico; a cópia do mapa deixada por Micaela continua guardada na residência. A nova sequência não altera a custódia da chave nem o estado da porta.",
-        "planned_use": "Retomar a vida profissional e social das duas mulheres apenas quando houver consequência concreta. A sequência de Elena com Nélida não autoriza abrir a porta, explicar a estrela ou atribuir ao mapa um uso sobrenatural."
+        "note": "Micaela Funes trabalha no arquivo cartográfico de Barracas. Elena Roldán, antiga telefonista, vive junto ao Pasaje de la Calandria e conserva a memória do uso da passagem. A relação entre ambas começa com a verificação de um traçado antigo; a confiança ainda é recente. Em 4 de outubro de 1997, a casa de Elena recebe Nélida, antiga colega do serviço telefônico; a cópia do mapa deixada por Micaela continua guardada na residência. A nova sequência não altera a custódia da chave nem o estado da porta. Em 5 de outubro de 1997, Elena almoça com Nélida e Ofelia, antiga colega de trabalho; recebe de Ofelia uma fotografia sem data do turno da tarde, cuja inscrição no verso nomeia as três. A fotografia passa à custódia pessoal de Elena. O encontro não altera a porta, a chave ou a cartografia do Pasaje.",
+        "planned_use": "Retomar a vida profissional e social de Micaela e Elena apenas quando houver consequência concreta. A fotografia permite acompanhar a história de Elena fora da casa, mas não identifica data, fotógrafo ou local da imagem. A sequência não autoriza abrir a porta, explicar a estrela ou atribuir ao mapa um uso sobrenatural.",
+        "editorial_sequence": [
+          {
+            "position": 1,
+            "entry_id": "2026-11-26-depois-do-terceiro-toque",
+            "reason": "A instalação do contestador e o convite gravado iniciam a sequência."
+          },
+          {
+            "position": 2,
+            "entry_id": "2026-11-26-transcricao-da-primeira-mensagem",
+            "reason": "A transcrição preserva o convite e seus limites documentais."
+          },
+          {
+            "position": 3,
+            "entry_id": "2026-12-07-a-mesa-para-quem-chegou",
+            "reason": "O almoço acontece; Ofelia entrega a Elena uma fotografia antiga do turno."
+          },
+          {
+            "position": 4,
+            "entry_id": "2026-12-07-verso-da-fotografia-do-turno",
+            "reason": "A inscrição no verso é transcrita sem atribuir data ou autoria."
+          }
+        ]
       },
       {
         "id": "registros-na-margem",
@@ -1284,7 +1323,7 @@
     "react_atlas": {
       "route": "src/routes/atlas.tsx",
       "source": "atlas.json → src/data/atlas-fallback.json → src/lib/atlas-canon.ts + src/data/atlas.ts → src/routes/atlas.tsx",
-      "status": "O Atlas React integra 14 lugares canônicos. Braga é registrada em escala de cidade; a casa da irmã de Cecília permanece sem endereço e sem coordenadas.",
+      "status": "O Atlas React integra 14 lugares canônicos. Braga é registrada em escala de cidade; a casa da irmã de Cecília permanece sem endereço e sem coordenadas. A ficha do Pasaje também registra o encontro social de Elena em 5 de outubro de 1997 e a custódia inicial da fotografia, sem criar novo marcador.",
       "place_id": "pasaje-calandria",
       "linked_entry": "2026-11-09-a-rua-que-cabia-na-margem",
       "cartographic_status": "provisório; a porta do fundo e qualquer ligação com Umbra ou Sonhar permanecem sem confirmação",
@@ -1297,7 +1336,8 @@
         "Cidade Velha de Lamu integrada como décimo terceiro lugar canônico, ligada aos dois manuscritos de Intervalos de Lamu; a posição no painel é esquemática e não corresponde a coordenadas geográficas.",
         "Pasaje de la Calandria: ficha atualizada com a residência de Elena, o contestador doméstico e a mensagem de Nélida em 4/10/1997. A gravação não acrescenta rota, coordenada nem evidência sobre o espaço além da porta.",
         "Zona portuária de Otaru: a ficha existente passa a registrar a experiência temporária de Nao como copista e a folha de treino de Hideo em 23/01/1922. O marcador continua aproximado; escritório, cais e armazém exatos permanecem não identificados.",
-        "Jardim das Coisas Esquecidas: a atualização de 29/11/2026 liga O voo que deixei em branco e Folha do caderno azul à ficha existente. O retorno não recebe data de universo, e o desenho não é tratado como mapa ou prova independente."
+        "Jardim das Coisas Esquecidas: a atualização de 29/11/2026 liga O voo que deixei em branco e Folha do caderno azul à ficha existente. O retorno não recebe data de universo, e o desenho não é tratado como mapa ou prova independente.",
+        "Pasaje de la Calandria: a ficha registra o almoço de Elena com Nélida e Ofelia em 5/10/1997 e a fotografia antiga entregue a Elena. O café, a data da fotografia e o fotógrafo não são identificados; nenhuma rota ou ligação com outro plano é acrescentada."
       ],
       "place_ids": [
         "casa-de-pedra-do-lago",
