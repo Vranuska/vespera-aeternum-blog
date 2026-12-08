@@ -1337,7 +1337,7 @@
     "react_portal": {
       "route": "src/routes/index.tsx",
       "source": "editorial/indice-romance-mosaico.json → src/lib/editorial.ts → src/components/vespera/Constellation.tsx",
-      "status": "Em 06/12/2026, o portal mantém a composição Reforged aprovada. O arquivo contém 36 registros cronológicos, 41 obras sem posição cronológica e 19 capítulos aprovados; as ordens editorial e cronológica permanecem separadas.",
+      "status": "O portal React mantém a composição Reforged aprovada. O arquivo canônico contém 81 obras, 40 registros cronológicos, 41 sem posição cronológica e 19 capítulos aprovados. Vozes de Barracas agora possui seis posições editoriais, separadas da cronologia do universo.",
       "features": [
         "hero Reforged preservado",
         "anéis lentos e frase central",
@@ -1360,11 +1360,12 @@
         "Caderno das Travessias: A letra de Hideo → Folha de treino de Hideo; 23 de janeiro de 1922, Otaru. A nova narrativa ocupa a quarta posição editorial da série e o documento a quinta; ambos entram na cronologia do universo, mas permanecem fora dos 19 capítulos aprovados do Volume I.",
         "O retorno adulto da menina do sapato vermelho é narrado pela filha; a folha do caderno azul registra duas figuras e deixa o trajeto sem representação. A data, a identidade nominal da filha e o motivo do choro continuam em aberto.",
         "Cecília Lobo em Braga: A palavra que não era promessa → Folha de leitura de Cecília Lobo; sequência lateral de 9 de janeiro de 1899, posterior à venda do exemplar de Só, sem atribuir autoria ou cumprimento à frase trazida por Marta.",
-        "Caderno das Travessias: O peso da margem vermelha → Nota de guarda da folha de Hideo; 24 de janeiro de 1922, Otaru. A narrativa avança a custódia da folha e registra uma divergência de peso sem rubrica; não resolve a suspensão profissional de Nao."
+        "Caderno das Travessias: O peso da margem vermelha → Nota de guarda da folha de Hideo; 24 de janeiro de 1922, Otaru. A narrativa avança a custódia da folha e registra uma divergência de peso sem rubrica; não resolve a suspensão profissional de Nao.",
+        "Vozes de Barracas: O envelope que não tocou a fotografia → Envelope de guarda da fotografia do turno; 6/10/1997. Elena adia a reprodução e guarda a imagem em invólucro doméstico; a decisão não data a fotografia nem identifica a chamada sem mensagem."
       ],
       "reading_order_chapters": 19,
-      "chronology_items": 34,
-      "unplaced_items": 39
+      "chronology_items": 40,
+      "unplaced_items": 41
     },
     "react_atlas": {
       "route": "src/routes/atlas.tsx",
