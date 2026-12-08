@@ -8967,5 +8967,106 @@
         "A custódia posterior à guarda inicial de Elena não está registrada."
       ]
     }
+  },
+  {
+    "id": "2026-12-08-o-envelope-que-nao-tocou-a-fotografia",
+    "title": "O envelope que não tocou a fotografia",
+    "date": "8 de dezembro de 2026 · Barracas, Buenos Aires · segunda-feira, 6 de outubro de 1997",
+    "place": "Barracas, Buenos Aires, Argentina · residência de Elena Roldán",
+    "paragraphs": [
+      "*Barracas, Buenos Aires · segunda-feira, 6 de outubro de 1997*",
+      "*Conto lateral de Vozes de Barracas · terceira pessoa limitada a Elena Roldán*",
+      "Elena e Nélida examinam a fotografia entregue por Ofelia. Nélida propõe uma cópia; Elena prefere preservar o original sem escrever nele. As duas preparam um envelope doméstico, e a fotografia permanece sob a guarda de Elena.",
+      "Elena decide não reproduzir a imagem naquele dia. Nélida aceita a decisão e ajuda a preparar um invólucro simples. A inscrição fica no envelope, não na fotografia.",
+      "A chamada sem mensagem no final não é identificada e não é atribuída a Ofelia nem às antigas colegas."
+    ],
+    "genres": [
+      "conto",
+      "ficção literária",
+      "romance-mosaico"
+    ],
+    "collection": "Ciclo das Inacabadas",
+    "themes": [
+      "memória material",
+      "custódia",
+      "amizade",
+      "autonomia",
+      "limites do testemunho"
+    ],
+    "characters": [
+      "elena-roldan",
+      "nelida",
+      "ofelia"
+    ],
+    "series": {
+      "id": "vozes-de-barracas",
+      "title": "Vozes de Barracas",
+      "position": 4
+    },
+    "author": "Vespera Aeternum",
+    "related_entries": [
+      "2026-12-07-a-mesa-para-quem-chegou",
+      "2026-12-07-verso-da-fotografia-do-turno",
+      "2026-11-26-depois-do-terceiro-toque"
+    ],
+    "editorial": {
+      "arc": "Vozes de Barracas",
+      "chronology": "1997-10-06; dia seguinte ao almoço em que Ofelia entregou a fotografia",
+      "point_of_view": "terceira pessoa limitada — Elena Roldán",
+      "archive_status": "canon",
+      "unresolved": [
+        "A fotografia continua sem data, fotógrafo e local exato.",
+        "Não se sabe se a imagem será reproduzida ou emprestada depois de 6 de outubro.",
+        "A chamada sem mensagem não foi identificada."
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-envelope-de-guarda-da-fotografia",
+    "title": "Envelope de guarda da fotografia do turno",
+    "date": "8 de dezembro de 2026 · documento ficcional · Barracas, Buenos Aires, 6 de outubro de 1997",
+    "place": "Barracas, Buenos Aires, Argentina · residência de Elena Roldán",
+    "paragraphs": [
+      "*Anotação doméstica de Elena Roldán · 6 de outubro de 1997*",
+      "Envelope branco adaptado para guardar a fotografia entregue por Ofelia no almoço de 5 de outubro. Duas folhas de papel vegetal envolvem a imagem; a aba permanece solta.",
+      "Inscrição externa: «Fotografia recebida de Ofelia. 5 de outubro de 1997.» «Não escrever no verso da fotografia.»",
+      "O registro documenta a consulta de Nélida e a decisão de Elena de não reproduzir a fotografia naquele dia. Não atesta restauração, estabilização da dobra ou conservação posterior."
+    ],
+    "genres": [
+      "documento",
+      "arquivo ficcional"
+    ],
+    "collection": "Ciclo das Inacabadas",
+    "themes": [
+      "documento",
+      "custódia",
+      "memória material",
+      "proveniência"
+    ],
+    "characters": [
+      "elena-roldan",
+      "nelida",
+      "ofelia"
+    ],
+    "author": "Arquivo de Vespera Aeternum",
+    "series": {
+      "id": "vozes-de-barracas",
+      "title": "Vozes de Barracas",
+      "position": 5
+    },
+    "related_entries": [
+      "2026-12-08-o-envelope-que-nao-tocou-a-fotografia",
+      "2026-12-07-verso-da-fotografia-do-turno"
+    ],
+    "editorial": {
+      "arc": "Vozes de Barracas",
+      "chronology": "1997-10-06; anotação doméstica posterior ao almoço de 5 de outubro",
+      "archive_status": "canon",
+      "document_type": "invólucro e nota de custódia",
+      "limits": [
+        "O papel vegetal não é certificado como material de conservação.",
+        "Não há prova de reprodução, restauração ou custódia posterior."
+      ]
+    }
   }
 ]
