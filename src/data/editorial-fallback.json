@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -411,6 +411,22 @@
       "after": "2026-12-07-a-mesa-para-quem-chegou"
     },
     {
+      "entry_id": "2026-12-08-o-envelope-que-nao-tocou-a-fotografia",
+      "title": "O envelope que não tocou a fotografia",
+      "time": "1997-10-06",
+      "label": "6 de outubro de 1997 · Elena e Nélida preparam um envelope doméstico para a fotografia; a reprodução é adiada",
+      "precision": "day",
+      "after": "2026-12-07-a-mesa-para-quem-chegou"
+    },
+    {
+      "entry_id": "2026-12-08-envelope-de-guarda-da-fotografia",
+      "title": "Envelope de guarda da fotografia do turno",
+      "time": "1997-10-06",
+      "label": "6 de outubro de 1997 · nota externa do envelope registra recebimento e instrução de não escrever na fotografia",
+      "precision": "day",
+      "after": "2026-12-08-o-envelope-que-nao-tocou-a-fotografia"
+    },
+    {
       "entry_id": "2026-11-25-a-sala-dos-onze-minutos",
       "title": "A sala dos onze minutos",
       "time": "1998",
@@ -734,7 +750,8 @@
       "sons lembrados sem continuidade causal: a diferença entre ouvir um lamento, recordar seu timbre e conhecer sua origem",
       "A letra aprendida sem ser escrita pela mão de outra pessoa: orientação, autoria e limites do testemunho.",
       "frases de regresso sem assinatura; leitura que distingue o texto escrito do acontecimento prometido",
-      "fotografias de trabalho sem data: rostos reconhecidos por convivência, não por legenda completa"
+      "fotografias de trabalho sem data: rostos reconhecidos por convivência, não por legenda completa",
+      "invólucros domésticos, instruções escritas fora do objeto e a diferença entre preservar uma imagem e explicar o que ela mostra"
     ],
     "open_threads": [
       {
@@ -879,6 +896,15 @@
         ],
         "note": "Hideo conserva a intenção de escrever por conta própria o nome da filha. Em 23 de janeiro de 1922, sua mulher fornece um modelo e Nao orienta apenas uma mudança de direção do traço; a última tentativa é de Hideo. O nome, a idade e a escolaridade da menina permanecem desconhecidos; não há prova de que ela tenha visto a folha.",
         "reveal_plan": "Retomar somente se a escrita tiver consequência concreta para Hideo ou para a família. Não inventar o nome, a idade, a escolaridade ou uma reação da menina; não transformar a folha em certificado de alfabetização."
+      },
+      {
+        "key": "elena-photograph-envelope",
+        "seeded_in": [
+          "2026-12-08-o-envelope-que-nao-tocou-a-fotografia",
+          "2026-12-08-envelope-de-guarda-da-fotografia"
+        ],
+        "note": "Elena guarda a fotografia recebida de Ofelia num envelope branco com papel vegetal. Nélida sugeriu reprodução; Elena adiou. A inscrição está no envelope, não no verso da fotografia. A chamada sem mensagem ao fim do dia não foi identificada.",
+        "reveal_plan": "Retomar apenas se a imagem for consultada, reproduzida ou transferida por decisão explícita. Não inventar fotógrafo, data, local ou pessoa responsável pela chamada."
       }
     ],
     "secondary_arcs": [
@@ -1089,7 +1115,7 @@
           "2026-11-26-depois-do-terceiro-toque",
           "2026-11-26-transcricao-da-primeira-mensagem"
         ],
-        "note": "Elena Roldán trabalhou trinta e um anos como telefonista e mora junto ao Pasaje de la Calandria. Em 4 de outubro de 1997, Nélida, antiga colega sem sobrenome ou biografia estabelecidos, visita a residência e ajuda a instalar um contestador de segunda mão. Uma mensagem gravada convida Elena para um almoço no dia seguinte, às duas, no café onde paravam depois do turno; Nélida diz ter falado com outras três colegas. Elena aceita por telefone. O café, as outras mulheres e o que aconteceu depois não são identificados.",
+        "note": "Elena Roldán trabalhou trinta e um anos como telefonista e mora junto ao Pasaje de la Calandria. Em 4 de outubro de 1997, Nélida, antiga colega sem sobrenome ou biografia estabelecidos, visita a residência e ajuda a instalar um contestador de segunda mão. Uma mensagem gravada convida Elena para um almoço no dia seguinte, às duas, no café onde paravam depois do turno; Nélida diz ter falado com outras três colegas. Elena aceita por telefone. O café, as outras mulheres e o que aconteceu depois não são identificados. Em 6 de outubro, Nélida examina a fotografia na casa de Elena e sugere uma reprodução; Elena decide não copiá-la naquele dia. As duas preparam um envelope doméstico, com inscrição externa e sem escrita no verso da imagem. A chamada sem mensagem ouvida depois não é identificada.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1100,9 +1126,29 @@
             "position": 2,
             "entry_id": "2026-11-26-transcricao-da-primeira-mensagem",
             "reason": "A transcrição preserva a voz de Nélida e delimita o conteúdo e os limites da prova."
+          },
+          {
+            "position": 3,
+            "entry_id": "2026-12-07-a-mesa-para-quem-chegou",
+            "reason": "O almoço reúne Elena, Nélida e Ofelia e transfere a fotografia para a custódia de Elena."
+          },
+          {
+            "position": 4,
+            "entry_id": "2026-12-07-verso-da-fotografia-do-turno",
+            "reason": "O verso preserva a legenda, mas não identifica data, fotógrafo ou sala."
+          },
+          {
+            "position": 5,
+            "entry_id": "2026-12-08-o-envelope-que-nao-tocou-a-fotografia",
+            "reason": "A narrativa desenvolve a custódia da fotografia e a decisão de Elena de preservar o original sem reproduzi-lo imediatamente."
+          },
+          {
+            "position": 6,
+            "entry_id": "2026-12-08-envelope-de-guarda-da-fotografia",
+            "reason": "O invólucro e sua inscrição registram a decisão material e delimitam o que a guarda doméstica não comprova."
           }
         ],
-        "planned_use": "Uma continuação deve nascer do almoço ou de uma necessidade própria de Elena e Nélida. Não presumir que o almoço ocorreu, não inventar os nomes das outras colegas ou o café e não transformar a fita ou o contestador em objeto sobrenatural. A porta do Pasaje continua fechada."
+        "planned_use": "Se o fio continuar, partir de uma consequência concreta da decisão sobre a fotografia ou de uma ação autônoma de Elena, Nélida ou Ofelia. Não atribuir a chamada sem mensagem a pessoa específica, não datar a imagem e não ligar a fotografia à porta do Pasaje."
       },
       {
         "id": "eithne-family-traveler",
