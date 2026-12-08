@@ -45,3 +45,8 @@ O arquivo canônico agora contém 69 obras: 30 com posição cronológica e 39 s
 ## Ciclo de Braga — atualização de 3 de dezembro de 2026
 
 O arquivo canônico agora contém 71 obras: 32 com posição cronológica e 39 sem posição cronológica. *A palavra que não era promessa* e *Folha de leitura de Cecília Lobo* acompanham Cecília depois da venda do exemplar de *Só* a Eulália Vale e situam uma primeira lição em Braga, em 9 de janeiro de 1899. O Atlas registra a cidade em escala ampla, sem endereço ou coordenadas da residência ficcional. O Volume I mantém seus 19 capítulos; a ordem editorial e a cronologia continuam separadas. A composição Reforged não foi alterada.
+
+
+## Vozes de Barracas — atualização de 8 de dezembro de 2026
+
+O arquivo canônico contém 81 obras: 40 registros cronológicos e 41 sem posição cronológica. *O envelope que não tocou a fotografia* e *Envelope de guarda da fotografia do turno* ocupam as posições editoriais 5 e 6 de Vozes de Barracas, após o almoço e o verso da fotografia. A ficha existente do Pasaje foi aprofundada sem novo marcador. Os fallbacks de entradas, índice e Atlas foram sincronizados. A composição Reforged não foi alterada. Build, testes, deploy e inspeção visual pública ainda dependem de confirmação independente.
