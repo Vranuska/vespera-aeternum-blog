@@ -60,6 +60,8 @@ describe("atlasPlaceLocation", () => {
       "2026-12-04-nota-de-guarda-da-folha-de-hideo",
       "2026-12-05-o-espaco-reservado-ao-conferente",
       "2026-12-05-copia-de-conferencia-sem-rubrica",
+      "2026-12-09-a-rubrica-de-recebimento",
+      "2026-12-09-talao-de-ressalva",
     ]);
     expect(place.historicalSources?.map((source) => source.url)).toEqual(
       expect.arrayContaining([
