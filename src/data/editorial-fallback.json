@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -472,6 +472,22 @@
       "label": "25 de janeiro de 1922 · registro da cópia que distingue comunicação verbal de validação assinada",
       "precision": "day",
       "after": "2026-12-05-o-espaco-reservado-ao-conferente"
+    },
+    {
+      "entry_id": "2026-12-09-a-rubrica-de-recebimento",
+      "title": "A rubrica de recebimento",
+      "time": "1922-01-26",
+      "label": "26 de janeiro de 1922 · Nao distingue recebimento de cópia e validação de peso; a linha permanece pendente",
+      "precision": "day",
+      "after": "2026-12-05-o-espaco-reservado-ao-conferente"
+    },
+    {
+      "entry_id": "2026-12-09-talao-de-ressalva",
+      "title": "Talão de ressalva — comunicação recebida, conferência não encerrada",
+      "time": "1922-01-26",
+      "label": "26 de janeiro de 1922 · talão registra recebimento sem validar o peso corrigido",
+      "precision": "day",
+      "after": "2026-12-09-a-rubrica-de-recebimento"
     }
   ],
   "unplaced_archive": [
@@ -751,7 +767,8 @@
       "A letra aprendida sem ser escrita pela mão de outra pessoa: orientação, autoria e limites do testemunho.",
       "frases de regresso sem assinatura; leitura que distingue o texto escrito do acontecimento prometido",
       "fotografias de trabalho sem data: rostos reconhecidos por convivência, não por legenda completa",
-      "invólucros domésticos, instruções escritas fora do objeto e a diferença entre preservar uma imagem e explicar o que ela mostra"
+      "invólucros domésticos, instruções escritas fora do objeto e a diferença entre preservar uma imagem e explicar o que ela mostra",
+      "assinaturas que confirmam recebimento sem validar conteúdo; folhas que podem sair de casa sem serem transformadas em certificados"
     ],
     "open_threads": [
       {
@@ -1227,7 +1244,7 @@
           "2026-11-28-a-letra-de-hideo",
           "2026-11-28-folha-de-treino-de-hideo"
         ],
-        "note": "Em 24/01/1922, Hideo busca a folha que Nao guardou temporariamente. No mesmo dia, Nao se recusa a copiar uma correção de peso sem rubrica no livro de conferência. O trabalho temporário prossegue, mas não resolve a suspensão anterior nem o resultado da prova de escrituração. Em 25/01/1922, Nao prepara uma cópia com confirmação verbal e deixa aberta a rubrica; o registro documental dessa cópia não resolve a suspensão nem o resultado da prova.",
+        "note": "Em 24/01/1922, Hideo busca a folha que Nao guardou temporariamente. No mesmo dia, Nao se recusa a copiar uma correção de peso sem rubrica no livro de conferência. O trabalho temporário prossegue, mas não resolve a suspensão anterior nem o resultado da prova de escrituração. Em 25/01/1922, Nao prepara uma cópia com confirmação verbal e deixa aberta a rubrica; o registro documental dessa cópia não resolve a suspensão nem o resultado da prova. Em 26/01/1922, uma cópia retorna com assinatura de recebimento, mas sem validação do peso. Nao registra a diferença em talão próprio; a pendência permanece. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1258,9 +1275,19 @@
             "position": 6,
             "entry_id": "2026-12-05-copia-de-conferencia-sem-rubrica",
             "reason": "Registra a cópia de conferência e seus limites documentais, sem provar fraude ou erro de peso."
+          },
+          {
+            "position": 7,
+            "entry_id": "2026-12-09-a-rubrica-de-recebimento",
+            "reason": "A narrativa distingue a assinatura de recebimento da validação técnica e dá consequência documental à linha que Nao manteve aberta; a tentativa de escrita de Hideo avança sem revelar o nome da menina."
+          },
+          {
+            "position": 8,
+            "entry_id": "2026-12-09-talao-de-ressalva",
+            "reason": "O talão preserva a distinção administrativa e delimita o alcance da assinatura, sem provar o peso ou o destino da carga."
           }
         ],
-        "planned_use": "Não presumir o resultado da prova, o fim da suspensão, a contratação permanente, o nome da menina ou o conteúdo de futuras tentativas; a guia sem rubrica permanece pendente até novo testemunho ou documento."
+        "planned_use": "A linha de conferência continua pendente; a prova de escrituração e a suspensão anterior de Nao não foram resolvidas. Hideo ainda não entregou a folha à filha. Não inventar o nome da menina, a carga, o navio, o cais, o resultado da prova ou a contratação permanente."
       }
     ]
   },
