@@ -50,3 +50,8 @@ O arquivo canônico agora contém 71 obras: 32 com posição cronológica e 39 s
 ## Vozes de Barracas — atualização de 8 de dezembro de 2026
 
 O arquivo canônico contém 81 obras: 40 registros cronológicos e 41 sem posição cronológica. *O envelope que não tocou a fotografia* e *Envelope de guarda da fotografia do turno* ocupam as posições editoriais 5 e 6 de Vozes de Barracas, após o almoço e o verso da fotografia. A ficha existente do Pasaje foi aprofundada sem novo marcador. Os fallbacks de entradas, índice e Atlas foram sincronizados. A composição Reforged não foi alterada. Build, testes, deploy e inspeção visual pública ainda dependem de confirmação independente.
+
+
+## Caderno das Travessias — atualização de 9 de dezembro de 2026
+
+O arquivo canônico contém 83 obras e 42 registros cronológicos. *A rubrica de recebimento* e *Talão de ressalva — comunicação recebida, conferência não encerrada* ocupam as posições 7 e 8 do Caderno das Travessias, em 26 de janeiro de 1922, em Otaru. Nao registra que a cópia foi recebida sem transformar a assinatura em validação do peso; a linha permanece pendente. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue. A ficha existente da zona portuária de Otaru foi aprofundada sem novo marcador, endereço ou cais identificado. A composição Reforged não foi alterada.
