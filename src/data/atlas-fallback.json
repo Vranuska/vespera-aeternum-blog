@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "title": "Atlas dos Domínios",
   "introduction": "Um mapa de lugares lembrados, visitados ou apenas mencionados. As fronteiras não são inventadas para preencher o papel: quando o manuscrito não descreve uma região, o Atlas registra a lacuna.",
   "map_image": {
@@ -430,7 +430,8 @@
         "Em 23 de janeiro de 1922, Nao Sakamoto inicia uma experiência de duas semanas como copista num pequeno escritório de carga próximo à zona portuária, sem endereço ou nome empresarial identificados. Hideo, colega do cais, pratica numa folha nova a escrita do nome da filha, usando um modelo escrito pela mulher e uma única marca de orientação feita por Nao.",
         "A folha de treino é deixada temporariamente com Nao. O documento não identifica a menina nem comprova que ela tenha visto o papel; a experiência de trabalho de Nao não resolve sua suspensão anterior ou o resultado de sua prova.",
         "Em 24 de janeiro de 1922, Hideo busca a folha de treino que Nao guardara temporariamente. No escritório, Nao registra uma divergência de peso sem rubrica no livro de conferência e deixa a correção pendente; o episódio não identifica a carga nem o responsável pela alteração.",
-        "Em 25 de janeiro de 1922, o encarregado comunica verbalmente que o peso corrigido foi confirmado, mas não apresenta rubrica do conferente. Nao prepara uma cópia que distingue a informação verbal da validação assinada e mantém o fechamento em aberto; não se identifica a carga nem se comprova erro ou fraude."
+        "Em 25 de janeiro de 1922, o encarregado comunica verbalmente que o peso corrigido foi confirmado, mas não apresenta rubrica do conferente. Nao prepara uma cópia que distingue a informação verbal da validação assinada e mantém o fechamento em aberto; não se identifica a carga nem se comprova erro ou fraude.",
+        "Em 26 de janeiro de 1922, uma cópia da guia retorna ao escritório com assinatura de recebimento, mas sem rubrica de conferência. Nao registra a diferença num talão de ressalva; a validação do peso permanece pendente. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha."
       ],
       "laws": [
         "Nenhuma lei sobrenatural, passagem entre domínios ou ocorrência extraordinária é estabelecida para este lugar.",
@@ -478,6 +479,14 @@
         {
           "label": "Cópia de conferência — folha devolvida sem rubrica",
           "route": "conto:2026-12-05-copia-de-conferencia-sem-rubrica"
+        },
+        {
+          "label": "A rubrica de recebimento",
+          "route": "conto:2026-12-09-a-rubrica-de-recebimento"
+        },
+        {
+          "label": "Talão de ressalva — comunicação recebida, conferência não encerrada",
+          "route": "documento:2026-12-09-talao-de-ressalva"
         }
       ],
       "source_entry_ids": [
@@ -487,7 +496,9 @@
         "2026-12-04-o-peso-da-margem-vermelha",
         "2026-12-04-nota-de-guarda-da-folha-de-hideo",
         "2026-12-05-o-espaco-reservado-ao-conferente",
-        "2026-12-05-copia-de-conferencia-sem-rubrica"
+        "2026-12-05-copia-de-conferencia-sem-rubrica",
+        "2026-12-09-a-rubrica-de-recebimento",
+        "2026-12-09-talao-de-ressalva"
       ],
       "historical_sources": [
         {
