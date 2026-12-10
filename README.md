@@ -55,3 +55,8 @@ O arquivo canônico contém 81 obras: 40 registros cronológicos e 41 sem posiç
 ## Caderno das Travessias — atualização de 9 de dezembro de 2026
 
 O arquivo canônico contém 83 obras e 42 registros cronológicos. *A rubrica de recebimento* e *Talão de ressalva — comunicação recebida, conferência não encerrada* ocupam as posições 7 e 8 do Caderno das Travessias, em 26 de janeiro de 1922, em Otaru. Nao registra que a cópia foi recebida sem transformar a assinatura em validação do peso; a linha permanece pendente. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue. A ficha existente da zona portuária de Otaru foi aprofundada sem novo marcador, endereço ou cais identificado. A composição Reforged não foi alterada.
+
+
+## Caderno das Travessias — atualização de 10 de dezembro de 2026
+
+O arquivo canônico contém 85 obras e 44 registros cronológicos. *O nome dito em voz alta* e *Nota de guarda da saudação de Hideo* ocupam as posições 9 e 10 da sequência lateral do Caderno das Travessias, em 27 de janeiro de 1922. Hideo relata ter lido a saudação à filha e dito o nome sem olhar para a folha; o nome e o texto integral não são transcritos. A ficha existente da zona portuária de Otaru foi aprofundada, sem endereço residencial ou novo marcador. O Volume I permanece com 19 capítulos. Os fallbacks de entradas, índice e Atlas foram sincronizados; a expectativa do teste offline foi atualizada para 85 obras.
