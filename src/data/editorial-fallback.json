@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -488,6 +488,22 @@
       "label": "26 de janeiro de 1922 · talão registra recebimento sem validar o peso corrigido",
       "precision": "day",
       "after": "2026-12-09-a-rubrica-de-recebimento"
+    },
+    {
+      "entry_id": "2026-12-10-o-nome-dito-em-voz-alta",
+      "title": "O nome dito em voz alta",
+      "time": "1922-01-27",
+      "label": "27 de janeiro de 1922 · Hideo relata a Nao que leu a saudação à filha e disse o nome em voz alta; a folha permanece com a menina, sem o nome escrito",
+      "precision": "day",
+      "after": "2026-12-09-a-rubrica-de-recebimento"
+    },
+    {
+      "entry_id": "2026-12-10-nota-de-guarda-da-saudacao-de-hideo",
+      "title": "Nota de guarda da saudação de Hideo",
+      "time": "1922-01-27",
+      "label": "27 de janeiro de 1922 · nota doméstica atribuída a Hideo registra a leitura em voz alta e a guarda da folha pela filha",
+      "precision": "day",
+      "after": "2026-12-10-o-nome-dito-em-voz-alta"
     }
   ],
   "unplaced_archive": [
