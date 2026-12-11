@@ -65,3 +65,6 @@ O arquivo canônico contém 85 obras e 44 registros cronológicos. *O nome dito 
 ## Intervalos de Lamu — atualização de 11 de dezembro de 2026
 
 O arquivo canônico contém 87 obras. *A costura que não apagou a primeira* e *Nota de reparo da capa de tecido* ampliam a sequência editorial declarada de Intervalos de Lamu, nas posições 5 e 6, em 1998 sem dia ou mês conservados. Zahra reforça dois pontos da capa de um volume da sala de Hawa; a costura anterior permanece visível e sua autoria não é presumida. O Atlas aprofunda o marcador existente da Cidade Velha de Lamu. Os fallbacks de entradas, índice editorial e Atlas foram sincronizados; as expectativas de regressão acompanham as 87 obras e a cronologia revisada. O Volume I permanece com 19 capítulos.
+
+
+**Publicação de 11 de dezembro de 2026:** os snapshots de 87 obras, índice editorial e Atlas foram validados; os testes de regressão, o build prerenderizado e o deploy GitHub Pages concluíram com sucesso no [workflow nº 177](https://github.com/Vranuska/vespera-aeternum/actions/runs/48775833572). A inspeção visual pública e a sincronização do editor Lovable continuam pendentes de verificação independente.
