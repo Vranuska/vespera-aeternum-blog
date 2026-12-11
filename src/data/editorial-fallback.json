@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -504,21 +504,41 @@
       "label": "27 de janeiro de 1922 · nota doméstica atribuída a Hideo registra a leitura em voz alta e a guarda da folha pela filha",
       "precision": "day",
       "after": "2026-12-10-o-nome-dito-em-voz-alta"
-    }
-  ],
-  "unplaced_archive": [
+    },
     {
       "entry_id": "2026-12-06-a-chave-que-voltou-antes-da-manha",
       "title": "A chave que voltou antes da manhã",
-      "publication_label": "6 de dezembro de 2026 · memória de Amina em 1998, posterior à reparação do relógio; dia e mês não conservados",
-      "universe_chronology": "1998; episódio posterior a A sala dos onze minutos, sem dia, mês ou hora registrados"
+      "time": "1998",
+      "label": "1998 · Zahra mantém a sala de leitura durante a ausência de Hawa e devolve a chave na manhã seguinte; dia e mês não conservados",
+      "precision": "year",
+      "after": "2026-11-25-caderno-de-marcha"
     },
     {
       "entry_id": "2026-12-06-registro-temporario-de-custodia-da-chave",
       "title": "Registro temporário de custódia da chave",
-      "publication_label": "6 de dezembro de 2026 · anotação ficcional de custódia em Lamu, 1998; dia e mês não conservados",
-      "universe_chronology": "1998; registro da custódia temporária e devolução da chave na manhã seguinte, sem data exata"
+      "time": "1998",
+      "label": "1998 · anotação de Amina sobre a saída e a devolução da chave; hora não observada",
+      "precision": "year",
+      "after": "2026-12-06-a-chave-que-voltou-antes-da-manha"
     },
+    {
+      "entry_id": "2026-12-11-a-costura-que-nao-apagou-a-primeira",
+      "title": "A costura que não apagou a primeira",
+      "time": "1998",
+      "label": "1998 · Zahra reforça dois pontos da capa de um volume da sala de Hawa; a costura anterior é preservada",
+      "precision": "year",
+      "after": "2026-12-06-registro-temporario-de-custodia-da-chave"
+    },
+    {
+      "entry_id": "2026-12-11-nota-de-reparo-da-capa-de-tecido",
+      "title": "Nota de reparo da capa de tecido",
+      "time": "1998",
+      "label": "1998 · nota de Amina registra o reparo limitado da capa, sem identificar o livro ou a costura anterior",
+      "precision": "year",
+      "after": "2026-12-11-a-costura-que-nao-apagou-a-primeira"
+    }
+  ],
+  "unplaced_archive": [
     {
       "entry_id": "2026-10-15-a-colher-que-me-venceu",
       "title": "A colher que me venceu",
