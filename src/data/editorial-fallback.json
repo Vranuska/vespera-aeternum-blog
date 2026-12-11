@@ -804,7 +804,8 @@
       "frases de regresso sem assinatura; leitura que distingue o texto escrito do acontecimento prometido",
       "fotografias de trabalho sem data: rostos reconhecidos por convivência, não por legenda completa",
       "invólucros domésticos, instruções escritas fora do objeto e a diferença entre preservar uma imagem e explicar o que ela mostra",
-      "assinaturas que confirmam recebimento sem validar conteúdo; folhas que podem sair de casa sem serem transformadas em certificados"
+      "assinaturas que confirmam recebimento sem validar conteúdo; folhas que podem sair de casa sem serem transformadas em certificados",
+      "costuras visíveis, reparos parciais e a diferença entre conservar uma marca e fingir que nada se rompeu"
     ],
     "open_threads": [
       {
@@ -1136,7 +1137,7 @@
           "2026-11-25-a-sala-dos-onze-minutos",
           "2026-11-25-caderno-de-marcha"
         ],
-        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina. Em episódio posterior, Hawa confia temporariamente a chave da sala a Zahra durante uma ausência não explicada; Zahra mantém a sala aberta e devolve a chave na manhã seguinte. Amina registra a custódia sem inventar horários.",
+        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina. Em episódio posterior, Hawa confia temporariamente a chave da sala a Zahra durante uma ausência não explicada; Zahra mantém a sala aberta e devolve a chave na manhã seguinte. Amina registra a custódia sem inventar horários. Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala, mantendo visível a costura anterior. Amina registra o serviço; o título do livro, a autoria do primeiro reparo e a duração do novo ponto permanecem desconhecidos.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1157,9 +1158,19 @@
             "position": 4,
             "entry_id": "2026-12-06-registro-temporario-de-custodia-da-chave",
             "reason": "A anotação de custódia registra a saída e a devolução da chave e delimita os horários e motivos que não foram observados."
+          },
+          {
+            "position": 5,
+            "entry_id": "2026-12-11-a-costura-que-nao-apagou-a-primeira",
+            "reason": "Amina acompanha Zahra no reparo limitado da capa; a costura antiga permanece visível e a responsabilidade pelo livro continua com Hawa."
+          },
+          {
+            "position": 6,
+            "entry_id": "2026-12-11-nota-de-reparo-da-capa-de-tecido",
+            "reason": "A nota de serviço distingue os dois pontos reforçados da restauração integral que não ocorreu e preserva a lacuna sobre a costura anterior."
           }
         ],
-        "planned_use": "Retomar Amina, Zahra ou a sala apenas se surgir uma consequência concreta da confiança ou do trabalho. Não transformar os onze minutos em lei sobrenatural, não fixar endereço, não presumir nova custódia da chave e não explicar a ausência de Hawa sem manuscrito que a estabeleça."
+        "planned_use": "Retomar Amina, Zahra ou a sala apenas se surgir uma consequência concreta da confiança ou do trabalho. Não transformar os onze minutos em lei sobrenatural, não fixar endereço, não presumir nova custódia da chave, não explicar a ausência de Hawa sem manuscrito que a estabeleça e não atribuir autoria ou idade à costura antiga."
       },
       {
         "id": "elena-nelida",
