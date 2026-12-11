@@ -60,3 +60,8 @@ O arquivo canônico contém 83 obras e 42 registros cronológicos. *A rubrica de
 ## Caderno das Travessias — atualização de 10 de dezembro de 2026
 
 O arquivo canônico contém 85 obras e 44 registros cronológicos. *O nome dito em voz alta* e *Nota de guarda da saudação de Hideo* ampliam lateralmente o Caderno das Travessias, sem número de capítulo ou posição formal de série, em 27 de janeiro de 1922. Hideo relata ter lido a saudação à filha e dito o nome sem olhar para a folha; o nome e o texto integral não são transcritos. A ficha existente da zona portuária de Otaru foi aprofundada, sem endereço residencial ou novo marcador. O Volume I permanece com 19 capítulos. Os fallbacks de entradas, índice e Atlas foram sincronizados; a expectativa do teste offline foi atualizada para 85 obras.
+
+
+## Intervalos de Lamu — atualização de 11 de dezembro de 2026
+
+O arquivo canônico contém 87 obras. *A costura que não apagou a primeira* e *Nota de reparo da capa de tecido* ampliam a sequência editorial declarada de Intervalos de Lamu, nas posições 5 e 6, em 1998 sem dia ou mês conservados. Zahra reforça dois pontos da capa de um volume da sala de Hawa; a costura anterior permanece visível e sua autoria não é presumida. O Atlas aprofunda o marcador existente da Cidade Velha de Lamu. Os fallbacks de entradas e Atlas foram sincronizados; o Volume I permanece com 19 capítulos.
