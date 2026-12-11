@@ -68,7 +68,7 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(41);
+    expect(outside).toHaveLength(39);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
     expect(outside).toContain("2026-12-01-a-altura-das-camisas");
@@ -90,6 +90,19 @@ describe("Índice editorial", () => {
     ]);
     expect(index.chapters.map((item) => item.entry_id)).not.toContain("2026-12-03-a-palavra-que-nao-era-promessa");
     expect(index.chronology.some((item) => item.entry_id === "2026-12-03-a-palavra-que-nao-era-promessa" && item.time === "1899-01-09")).toBe(true);
+  });
+  it("mantém Intervalos de Lamu como sequência lateral, sem ampliar o Volume I", () => {
+    const arc = fallback.continuity_notes.secondary_arcs.find((item) => item.id === "intervalos-de-lamu");
+    expect(arc?.editorial_sequence.map((item) => item.entry_id)).toEqual([
+      "2026-11-25-a-sala-dos-onze-minutos",
+      "2026-11-25-caderno-de-marcha",
+      "2026-12-06-a-chave-que-voltou-antes-da-manha",
+      "2026-12-06-registro-temporario-de-custodia-da-chave",
+      "2026-12-11-a-costura-que-nao-apagou-a-primeira",
+      "2026-12-11-nota-de-reparo-da-capa-de-tecido",
+    ]);
+    expect(index.chapters.map((item) => item.entry_id)).not.toContain("2026-12-11-a-costura-que-nao-apagou-a-primeira");
+    expect(index.chronology.find((item) => item.entry_id === "2026-12-11-a-costura-que-nao-apagou-a-primeira")?.time).toBe("1998");
   });
   it("mantém o Caderno de Eva como arco secundário sem data de universo inventada", () => {
     const story = "2026-11-20-as-estrelas-do-lado-de-dentro";
