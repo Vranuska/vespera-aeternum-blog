@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "title": "Atlas dos Domínios",
   "introduction": "Um mapa de lugares lembrados, visitados ou apenas mencionados. As fronteiras não são inventadas para preencher o papel: quando o manuscrito não descreve uma região, o Atlas registra a lacuna.",
   "map_image": {
@@ -706,14 +706,16 @@
         "A Cidade Velha de Lamu fica na Ilha de Lamu, junto à costa do Quênia, cerca de 350 km ao norte de Mombasa. A UNESCO a descreve como o mais antigo e mais bem preservado assentamento suaíli da África Oriental, habitado continuamente por mais de 700 anos.",
         "A forma urbana tradicional inclui ruas estreitas e sinuosas, pátios interiores, varandas e portas de madeira entalhada. As construções tradicionais usam pedra coralina e madeira de mangue.",
         "A Cidade Velha foi inscrita na Lista do Patrimônio Mundial da UNESCO em 2001.",
-        "Em episódio posterior, Hawa confia temporariamente a chave da sala de leitura a Zahra durante uma ausência não explicada. Zahra mantém a sala aberta e devolve a chave na manhã seguinte; o dia e o mês não foram conservados."
+        "Em episódio posterior, Hawa confia temporariamente a chave da sala de leitura a Zahra durante uma ausência não explicada. Zahra mantém a sala aberta e devolve a chave na manhã seguinte; o dia e o mês não foram conservados.",
+        "Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala de leitura de Hawa. A costura antiga é mantida; o título do livro e a autoria do primeiro reparo não são conhecidos."
       ],
       "laws": [
         "O marcador no painel do Mundo dos Mortais é esquemático. Não representa coordenadas geográficas, distância, escala cartográfica ou rota.",
         "A oficina de Salim e a sala de leitura de Hawa são ficcionais. Nenhuma rua, número, casa ou endereço foi identificado.",
         "Os onze minutos são uma convenção humana de funcionamento da sala. Não constituem uma regra sobrenatural, alteração da cronologia, portal ou manipulação do tempo.",
         "A presença de Vespera é relatada por Amina. O ciclo não estabelece intervenção sobrenatural nem amplia as regras do Entre.",
-        "A custódia temporária da chave é um acordo humano entre Hawa e Zahra. Não cria direito permanente de acesso, cópia da chave ou alteração da natureza do lugar."
+        "A custódia temporária da chave é um acordo humano entre Hawa e Zahra. Não cria direito permanente de acesso, cópia da chave ou alteração da natureza do lugar.",
+        "O reparo da capa é uma intervenção humana limitada: Zahra reforça dois pontos sem restaurar integralmente o volume nem assumir a custódia do acervo."
       ],
       "inhabitants": [
         "Amina — reparadora de relógios; no episódio ficcional de 1998, conclui sua primeira reparação assinada em nome próprio.",
@@ -726,7 +728,9 @@
         "2026-11-25-a-sala-dos-onze-minutos",
         "2026-11-25-caderno-de-marcha",
         "2026-12-06-a-chave-que-voltou-antes-da-manha",
-        "2026-12-06-registro-temporario-de-custodia-da-chave"
+        "2026-12-06-registro-temporario-de-custodia-da-chave",
+        "2026-12-11-a-costura-que-nao-apagou-a-primeira",
+        "2026-12-11-nota-de-reparo-da-capa-de-tecido"
       ],
       "connections": [
         {
@@ -744,6 +748,14 @@
         {
           "label": "Registro temporário de custódia da chave",
           "route": "conto:2026-12-06-registro-temporario-de-custodia-da-chave"
+        },
+        {
+          "label": "A costura que não apagou a primeira",
+          "route": "conto:2026-12-11-a-costura-que-nao-apagou-a-primeira"
+        },
+        {
+          "label": "Nota de reparo da capa de tecido",
+          "route": "conto:2026-12-11-nota-de-reparo-da-capa-de-tecido"
         }
       ],
       "historical_sources": [
