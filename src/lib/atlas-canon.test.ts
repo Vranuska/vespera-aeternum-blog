@@ -43,7 +43,7 @@ describe("atlasPlaceLocation", () => {
   it("enriquece a Cidade Velha de Lamu sem inventar coordenadas ou um edifício", () => {
     const marker = MAPS.mortais.places.find((place) => place.id === "lamu")!;
     const place = enrichAtlasPlace("mortais", marker);
-    expect(place.works).toEqual(["2026-11-25-a-sala-dos-onze-minutos", "2026-11-25-caderno-de-marcha", "2026-12-06-a-chave-que-voltou-antes-da-manha", "2026-12-06-registro-temporario-de-custodia-da-chave"]);
+    expect(place.works).toEqual(["2026-11-25-a-sala-dos-onze-minutos", "2026-11-25-caderno-de-marcha", "2026-12-06-a-chave-que-voltou-antes-da-manha", "2026-12-06-registro-temporario-de-custodia-da-chave", "2026-12-11-a-costura-que-nao-apagou-a-primeira", "2026-12-11-nota-de-reparo-da-capa-de-tecido"]);
     expect(place.historicalSources?.some((source) => source.url === "https://whc.unesco.org/en/list/1055/")).toBe(true);
     expect(place.laws?.some((law) => /não representa coordenadas geográficas/i.test(law))).toBe(true);
     expect(atlasPlaceLocation("cidade-velha-de-lamu")).toEqual({ mapa: "mortais", local: "lamu" });
@@ -62,6 +62,8 @@ describe("atlasPlaceLocation", () => {
       "2026-12-05-copia-de-conferencia-sem-rubrica",
       "2026-12-09-a-rubrica-de-recebimento",
       "2026-12-09-talao-de-ressalva",
+      "2026-12-10-o-nome-dito-em-voz-alta",
+      "2026-12-10-nota-de-guarda-da-saudacao-de-hideo",
     ]);
     expect(place.historicalSources?.map((source) => source.url)).toEqual(
       expect.arrayContaining([
