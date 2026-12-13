@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-13",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -536,6 +536,22 @@
       "label": "1998 · nota de Amina registra o reparo limitado da capa, sem identificar o livro ou a costura anterior",
       "precision": "year",
       "after": "2026-12-11-a-costura-que-nao-apagou-a-primeira"
+    },
+    {
+      "entry_id": "2026-12-13-o-livro-que-saiu-da-prateleira",
+      "title": "O livro que saiu da prateleira",
+      "time": "1998",
+      "label": "1998 · Hawa empresta o volume de capa azul-acinzentada a uma leitora não identificada; devolução não observada",
+      "precision": "year",
+      "after": "2026-12-11-nota-de-reparo-da-capa-de-tecido"
+    },
+    {
+      "entry_id": "2026-12-13-registro-de-saida-de-um-volume",
+      "title": "Registro de saída de um volume",
+      "time": "1998",
+      "label": "1998 · registro de saída do volume após o reparo; não há anotação de devolução",
+      "precision": "year",
+      "after": "2026-12-13-o-livro-que-saiu-da-prateleira"
     }
   ],
   "unplaced_archive": [
@@ -1135,9 +1151,11 @@
         "id": "intervalos-de-lamu",
         "seeded_in": [
           "2026-11-25-a-sala-dos-onze-minutos",
-          "2026-11-25-caderno-de-marcha"
+          "2026-11-25-caderno-de-marcha",
+          "2026-12-13-o-livro-que-saiu-da-prateleira",
+          "2026-12-13-registro-de-saida-de-um-volume"
         ],
-        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina. Em episódio posterior, Hawa confia temporariamente a chave da sala a Zahra durante uma ausência não explicada; Zahra mantém a sala aberta e devolve a chave na manhã seguinte. Amina registra a custódia sem inventar horários. Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala, mantendo visível a costura anterior. Amina registra o serviço; o título do livro, a autoria do primeiro reparo e a duração do novo ponto permanecem desconhecidos.",
+        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina. Em episódio posterior, Hawa confia temporariamente a chave da sala a Zahra durante uma ausência não explicada; Zahra mantém a sala aberta e devolve a chave na manhã seguinte. Amina registra a custódia sem inventar horários. Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala, mantendo visível a costura anterior. Amina registra o serviço; o título do livro, a autoria do primeiro reparo e a duração do novo ponto permanecem desconhecidos. Em episódio posterior ao reparo, Hawa empresta o volume de capa azul-acinzentada a uma leitora cujo nome não foi informado. A saída é registrada; a devolução permanece sem observação. O empréstimo não altera a custódia da sala nem prova perda do livro.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1168,9 +1186,19 @@
             "position": 6,
             "entry_id": "2026-12-11-nota-de-reparo-da-capa-de-tecido",
             "reason": "A nota de serviço distingue os dois pontos reforçados da restauração integral que não ocorreu e preserva a lacuna sobre a costura anterior."
+          },
+          {
+            "position": 7,
+            "entry_id": "2026-12-13-o-livro-que-saiu-da-prateleira",
+            "reason": "Amina acompanha o primeiro empréstimo do volume depois do reparo; a leitora não informa o nome e a devolução permanece em aberto."
+          },
+          {
+            "position": 8,
+            "entry_id": "2026-12-13-registro-de-saida-de-um-volume",
+            "reason": "O registro materializa a saída do volume e explicita que não há título, nome ou devolução observada."
           }
         ],
-        "planned_use": "Retomar Amina, Zahra ou a sala apenas se surgir uma consequência concreta da confiança ou do trabalho. Não transformar os onze minutos em lei sobrenatural, não fixar endereço, não presumir nova custódia da chave, não explicar a ausência de Hawa sem manuscrito que a estabeleça e não atribuir autoria ou idade à costura antiga."
+        "planned_use": "Se o fio continuar, fazê-lo por uma consequência concreta do empréstimo ou por um novo registro independente. Não inventar o nome da leitora, o título do volume, a data ou o resultado da devolução. Não transformar a ausência de registro em prova de perda, roubo ou intervenção sobrenatural. Não atribuir endereço à sala nem alterar a convenção dos onze minutos."
       },
       {
         "id": "elena-nelida",

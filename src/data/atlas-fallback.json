@@ -707,7 +707,8 @@
         "A forma urbana tradicional inclui ruas estreitas e sinuosas, pátios interiores, varandas e portas de madeira entalhada. As construções tradicionais usam pedra coralina e madeira de mangue.",
         "A Cidade Velha foi inscrita na Lista do Patrimônio Mundial da UNESCO em 2001.",
         "Em episódio posterior, Hawa confia temporariamente a chave da sala de leitura a Zahra durante uma ausência não explicada. Zahra mantém a sala aberta e devolve a chave na manhã seguinte; o dia e o mês não foram conservados.",
-        "Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala de leitura de Hawa. A costura antiga é mantida; o título do livro e a autoria do primeiro reparo não são conhecidos."
+        "Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala de leitura de Hawa. A costura antiga é mantida; o título do livro e a autoria do primeiro reparo não são conhecidos.",
+        "Em episódio posterior ao reparo da capa, Hawa empresta o volume azul-acinzentado a uma leitora não identificada. A saída é registrada em 1998; a devolução não foi observada nem presumida."
       ],
       "laws": [
         "O marcador no painel do Mundo dos Mortais é esquemático. Não representa coordenadas geográficas, distância, escala cartográfica ou rota.",
@@ -715,7 +716,8 @@
         "Os onze minutos são uma convenção humana de funcionamento da sala. Não constituem uma regra sobrenatural, alteração da cronologia, portal ou manipulação do tempo.",
         "A presença de Vespera é relatada por Amina. O ciclo não estabelece intervenção sobrenatural nem amplia as regras do Entre.",
         "A custódia temporária da chave é um acordo humano entre Hawa e Zahra. Não cria direito permanente de acesso, cópia da chave ou alteração da natureza do lugar.",
-        "O reparo da capa é uma intervenção humana limitada: Zahra reforça dois pontos sem restaurar integralmente o volume nem assumir a custódia do acervo."
+        "O reparo da capa é uma intervenção humana limitada: Zahra reforça dois pontos sem restaurar integralmente o volume nem assumir a custódia do acervo.",
+        "O registro de empréstimo descreve uma saída, não prova perda, furto ou retenção. A leitora permanece sem nome e o destino do volume não foi identificado."
       ],
       "inhabitants": [
         "Amina — reparadora de relógios; no episódio ficcional de 1998, conclui sua primeira reparação assinada em nome próprio.",
@@ -730,7 +732,9 @@
         "2026-12-06-a-chave-que-voltou-antes-da-manha",
         "2026-12-06-registro-temporario-de-custodia-da-chave",
         "2026-12-11-a-costura-que-nao-apagou-a-primeira",
-        "2026-12-11-nota-de-reparo-da-capa-de-tecido"
+        "2026-12-11-nota-de-reparo-da-capa-de-tecido",
+        "2026-12-13-o-livro-que-saiu-da-prateleira",
+        "2026-12-13-registro-de-saida-de-um-volume"
       ],
       "connections": [
         {
@@ -756,6 +760,14 @@
         {
           "label": "Nota de reparo da capa de tecido",
           "route": "conto:2026-12-11-nota-de-reparo-da-capa-de-tecido"
+        },
+        {
+          "label": "O livro que saiu da prateleira",
+          "route": "conto:2026-12-13-o-livro-que-saiu-da-prateleira"
+        },
+        {
+          "label": "Registro de saída de um volume",
+          "route": "documento:2026-12-13-registro-de-saida-de-um-volume"
         }
       ],
       "historical_sources": [
