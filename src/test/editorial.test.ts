@@ -68,7 +68,7 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(39);
+    expect(outside).toHaveLength(41);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
     expect(outside).toContain("2026-12-01-a-altura-das-camisas");
@@ -100,6 +100,10 @@ describe("Índice editorial", () => {
       "2026-12-06-registro-temporario-de-custodia-da-chave",
       "2026-12-11-a-costura-que-nao-apagou-a-primeira",
       "2026-12-11-nota-de-reparo-da-capa-de-tecido",
+      "2026-12-13-o-livro-que-saiu-da-prateleira",
+      "2026-12-13-registro-de-saida-de-um-volume",
+      "2026-12-14-o-livro-que-regressou-sem-testemunha",
+      "2026-12-14-aditamento-de-devolucao-do-volume",
     ]);
     expect(index.chapters.map((item) => item.entry_id)).not.toContain("2026-12-11-a-costura-que-nao-apagou-a-primeira");
     expect(index.chronology.find((item) => item.entry_id === "2026-12-11-a-costura-que-nao-apagou-a-primeira")?.time).toBe("1998");
