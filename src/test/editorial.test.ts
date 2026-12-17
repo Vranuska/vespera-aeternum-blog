@@ -104,6 +104,9 @@ describe("Índice editorial", () => {
       "2026-12-13-registro-de-saida-de-um-volume",
       "2026-12-14-o-livro-que-regressou-sem-testemunha",
       "2026-12-14-aditamento-de-devolucao-do-volume",
+      "2026-12-17-a-capa-nao-e-o-livro",
+      "2026-12-17-ficha-de-observacao-exterior",
+      "2026-12-17-caderno-de-emprestimos-de-hawa",
     ]);
     expect(index.chapters.map((item) => item.entry_id)).not.toContain("2026-12-11-a-costura-que-nao-apagou-a-primeira");
     expect(index.chronology.find((item) => item.entry_id === "2026-12-11-a-costura-que-nao-apagou-a-primeira")?.time).toBe("1998");
