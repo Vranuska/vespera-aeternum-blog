@@ -9996,5 +9996,193 @@
         "A devolução não implica que a leitura tenha sido concluída."
       ]
     }
+  },
+  {
+    "id": "2026-12-17-a-capa-nao-e-o-livro",
+    "title": "A capa não é o livro",
+    "date": "17 de dezembro de 2026 · memória de 1998 · posterior à devolução do volume, sem dia ou mês conservados",
+    "place": "Cidade Velha de Lamu, Quênia · oficina ficcional de Salim",
+    "paragraphs": [
+      "# A capa não é o livro",
+      "*Cidade Velha de Lamu, Quênia · 1998 · memória de Amina; posterior à devolução do volume, sem dia ou mês conservados*",
+      "Hawa trouxe o livro à oficina numa manhã em que Salim ainda não tinha aberto as janelas. Segurava-o pela parte de baixo, mantendo a capa afastada do avental.",
+      "— Não conserto livros — disse Salim.\n— Não pedi que consertasse.",
+      "Hawa pousou o volume azul-acinzentado sobre um pano.\n— A menina devolveu. Quero saber se devo escrever que está inteiro.",
+      "Salim empurrou os óculos para cima do nariz.\n— Se não abriu, não sabe.\n— Eu abri.\n— E examinou?",
+      "A pergunta não era uma acusação, mas tinha a forma de uma.",
+      "Os dois pontos de Zahra estavam firmes à primeira vista. A linha nova atravessava a dobra sem esconder a antiga. Havia uma marca clara onde o livro estivera na prateleira, mas isso não dizia nada sobre as páginas. Nem a capa dizia.",
+      "— Posso olhar — falei.\nSalim virou-se para mim.\n— Olhar não é examinar.\n— Eu sei.\n— Então não escreva como se soubesse.",
+      "Abri a capa devagar. Não forcei a dobra. Vi a primeira folha, depois algumas páginas próximas da frente e do meio. Não contei o volume. Não percorri cada caderno. Não procurei marcas de leitura, porque não saberia dizer se uma dobra era antiga ou recente. Fechei-o.",
+      "— A capa está sem rasgo visível. Os dois pontos permanecem. Mas não posso escrever que o livro está inteiro.",
+      "Hawa assentiu, como se a frase tivesse sido a resposta que esperava e, ainda assim, não a que desejava.\n— O que pode escrever?\nPeguei uma folha de serviço. Minha mão já conhecia o formato das notas de relógio: entrada, estado, trabalho, saída. O livro não tinha mecanismo, mas a ficha não precisava fingir que tinha.",
+      "— Posso registrar o que vi.\n— E o que não viu?\n— Também.",
+      "Escrevi: capa azul-acinzentada; dois pontos de reforço visíveis; sem rasgo exterior observado; exame parcial; páginas não contadas; integridade interna não confirmada. Hawa leu por cima do meu ombro. Não pediu que eu apagasse a última linha.",
+      "— Isso parece pior do que está — disse.\n— Parece menos do que não sei.",
+      "Ela passou os dedos pela borda, sem tocar nos pontos.\n— A menina não terminou.\n— Eu sei.\n— Não sabe por que trouxe de volta.\n— Não.",
+      "Hawa olhou para mim. Não havia dureza no rosto, mas havia uma pergunta que não queria virar pergunta.\n— Você anotaria isso?\n— Se a senhora quiser.\n— Não. Ela disse que não terminou. Isso basta.",
+      "A ficha ficou sobre a bancada, sem assinatura de Hawa. Não era uma ordem de serviço, e eu não tinha feito reparo algum. Salim pediu que a guardasse na pasta de trabalhos sem intervenção. A pasta era fina. Até aquele dia, quase tudo nela tinha sido anotado por causa de uma peça que não pudéramos substituir.",
+      "Hawa levou o livro de volta. Não pediu uma cópia da ficha. Eu a acompanhei até a porta, e ela me disse que o colocaria na prateleira, mas não imediatamente. Queria primeiro limpar o espaço.",
+      "Quando regressou à sala, o livro estava sobre a mesa. A menina não voltou naquela manhã. Amina não recebeu notícia dela. Não sei se Hawa escreveu mais alguma coisa no caderno, nem se a ficha da oficina foi guardada junto aos registros de relógios ou se acabou entre folhas soltas.",
+      "Salim fechou a pasta.\n— Um livro não é um relógio.\n— Não.\n— Não pode medir o que falta.\n— Não.",
+      "Ele esperou que eu acrescentasse alguma coisa. Não acrescentei. Naquela tarde, a ficha ficou no arquivo da oficina. O livro ficou com Hawa. E a palavra inteiro, que antes cabia numa linha sem esforço, passou a exigir mais espaço do que o papel oferecia."
+    ],
+    "genres": [
+      "conto",
+      "ficção literária",
+      "romance-mosaico"
+    ],
+    "collection": "Intervalos de Lamu",
+    "themes": [
+      "limites do testemunho",
+      "conservação",
+      "circulação de livros",
+      "ofício",
+      "registro"
+    ],
+    "characters": [
+      "amina",
+      "hawa",
+      "salim",
+      "zahra",
+      "leitora não identificada"
+    ],
+    "author": "Amina",
+    "series": {
+      "id": "intervalos-de-lamu",
+      "title": "Intervalos de Lamu",
+      "position": 11
+    },
+    "related_entries": [
+      "2026-12-17-ficha-de-observacao-exterior",
+      "2026-12-17-caderno-de-emprestimos-de-hawa",
+      "2026-12-14-o-livro-que-regressou-sem-testemunha",
+      "2026-12-14-aditamento-de-devolucao-do-volume"
+    ],
+    "editorial": {
+      "arc": "Intervalos de Lamu",
+      "chronology": "1998; posterior à devolução, sem dia ou mês conservados",
+      "point_of_view": "primeira pessoa — Amina",
+      "archive_status": "canon",
+      "unresolved": [
+        "Título, autoria e estado integral do volume desconhecidos.",
+        "A leitora não informou por que devolveu o livro sem terminá-lo.",
+        "Não se sabe se a ficha foi incorporada ao caderno de Hawa."
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-ficha-de-observacao-exterior",
+    "title": "Ficha de observação exterior do volume azul-acinzentado",
+    "date": "17 de dezembro de 2026 · documento ficcional · Lamu, Quênia, 1998; posterior à devolução, sem dia ou mês conservados",
+    "place": "Oficina ficcional de Salim, Cidade Velha de Lamu",
+    "paragraphs": [
+      "# Ficha de observação exterior do volume azul-acinzentado",
+      "*Oficina ficcional de Salim · Cidade Velha de Lamu, Quênia · 1998 · posterior à devolução; dia e mês não conservados*  \n*Anotação de Amina · consulta solicitada por Hawa · sem serviço de reparo*",
+      "**Objeto:** volume de capa de tecido azul-acinzentado, pertencente à sala de leitura doméstica fictícia de Hawa.",
+      "**Motivo:** descrever condições exteriores após a devolução, sem declarar integridade total.",
+      "**Observações:** capa sem rasgo exterior observado; dois pontos de reforço próximos à dobra permanecem no lugar; linha nova não cobre nem apaga a costura anterior. Consulta limitada à capa e a algumas páginas acessíveis sem forçar a abertura. Não houve contagem integral, exame de todos os cadernos ou avaliação especializada.",
+      "**Conclusão:** o estado exterior observado permite registrar que a capa permanece utilizável à inspeção limitada. Não permite declarar o volume inteiro, restaurado ou livre de defeitos internos.",
+      "**Declarações atribuídas a Hawa:** a leitora devolveu o volume e disse não ter terminado a leitura. Não foi anotada razão adicional.",
+      "**Serviço executado:** nenhum. O volume não foi reparado nem alterado na oficina.",
+      "## Proveniência e limites",
+      "Documento ficcional criado a partir de *A capa não é o livro*. Não é registro histórico real de uma oficina em Lamu.",
+      "Comprova dentro do ciclo que Amina descreveu uma consulta exterior limitada e recusou atestar o que não examinou. Sugere que a devolução levou Hawa a buscar uma descrição mais cuidadosa. Não permite concluir título, autoria, leitura feita, identidade da leitora, estado de todas as páginas ou durabilidade futura da costura."
+    ],
+    "genres": [
+      "documento ficcional",
+      "registro",
+      "romance-mosaico"
+    ],
+    "collection": "Intervalos de Lamu",
+    "themes": [
+      "prova material",
+      "limites do exame",
+      "conservação"
+    ],
+    "characters": [
+      "amina",
+      "hawa",
+      "salim"
+    ],
+    "author": "Amina",
+    "series": {
+      "id": "intervalos-de-lamu",
+      "title": "Intervalos de Lamu",
+      "position": 12
+    },
+    "related_entries": [
+      "2026-12-17-a-capa-nao-e-o-livro",
+      "2026-12-17-caderno-de-emprestimos-de-hawa",
+      "2026-12-14-aditamento-de-devolucao-do-volume"
+    ],
+    "editorial": {
+      "arc": "Intervalos de Lamu",
+      "chronology": "1998; posterior à devolução, sem data diária",
+      "point_of_view": "registro de oficina atribuído a Amina",
+      "archive_status": "canon",
+      "unresolved": [
+        "O exame não abrangeu o interior completo do volume.",
+        "A ficha não possui assinatura de Hawa nem comprova incorporação ao caderno."
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-caderno-de-emprestimos-de-hawa",
+    "title": "Caderno de empréstimos de Hawa",
+    "date": "17 de dezembro de 2026 · ficha de catálogo ficcional · Lamu, Quênia, objeto descrito em 1998",
+    "place": "Sala de leitura doméstica fictícia de Hawa, Cidade Velha de Lamu",
+    "paragraphs": [
+      "# Catálogo de objeto: caderno de empréstimos de Hawa",
+      "*Intervalos de Lamu · Cidade Velha de Lamu, Quênia · objeto ficcional de 1998*",
+      "**Tipo:** registro doméstico de circulação de livros  \n**Custódia conhecida:** Hawa, responsável pela sala de leitura doméstica ficcional  \n**Estado canônico:** descrito por narrativas e documentos ficcionais; sem representação material completa",
+      "## Função",
+      "O caderno registra movimentos de saída e devolução. Não transforma promessa de retorno em garantia, nem exige que a identidade seja preenchida quando não foi informada. A linha copiada por Amina descreve um volume de capa azul-acinzentada sem título; o aditamento de Hawa registra a devolução sem acrescentar nome ou data diária.",
+      "## Fatos estabelecidos\n- Hawa mantém um caderno de empréstimos na sala de leitura.\n- Um volume azul-acinzentado foi emprestado em 1998 a uma leitora não identificada.\n- A devolução foi posteriormente registrada por Hawa; Amina não a presenciou.\n- A leitora declarou que não havia terminado o livro.\n- A consulta posterior de Amina descreveu apenas condições exteriores e páginas parcialmente acessíveis.",
+      "## Inferências limitadas",
+      "O caderno permite acompanhar a circulação sem identificar a leitora. A lacuna do nome é uma escolha de registro no episódio, não prova de anonimato absoluto nem de segredo entre as personagens.",
+      "## Lacunas preservadas",
+      "Título, autoria, número de páginas, data diária de empréstimo e devolução, identidade e residência da leitora, motivo da leitura interrompida, estado integral da encadernação, futuro empréstimo e conteúdo completo do caderno.",
+      "## Limites",
+      "O caderno não é objeto mágico, mapa, contrato ou prova de intervenção de Vespera. Os onze minutos do relógio permanecem convenção humana independente. A sala e a oficina são ficcionais; nenhum endereço específico é estabelecido."
+    ],
+    "genres": [
+      "catálogo",
+      "arquivo",
+      "romance-mosaico"
+    ],
+    "collection": "Intervalos de Lamu",
+    "themes": [
+      "custódia",
+      "circulação",
+      "identidade não registrada",
+      "limites documentais"
+    ],
+    "characters": [
+      "hawa",
+      "amina",
+      "leitora não identificada"
+    ],
+    "author": "Arquivo editorial",
+    "series": {
+      "id": "intervalos-de-lamu",
+      "title": "Intervalos de Lamu",
+      "position": 13
+    },
+    "related_entries": [
+      "2026-12-17-a-capa-nao-e-o-livro",
+      "2026-12-17-ficha-de-observacao-exterior",
+      "2026-12-13-registro-de-saida-de-um-volume",
+      "2026-12-14-aditamento-de-devolucao-do-volume"
+    ],
+    "editorial": {
+      "arc": "Intervalos de Lamu",
+      "chronology": "Objeto em uso em 1998; ficha editorial atualizada em 17 de dezembro de 2026",
+      "point_of_view": "catálogo de objeto, com fatos, inferências e lacunas separados",
+      "archive_status": "canon",
+      "unresolved": [
+        "Não há transcrição integral nem descrição física completa do caderno.",
+        "Não se sabe se Hawa registrou outros empréstimos ou se o volume voltou a circular."
+      ]
+    }
   }
 ]

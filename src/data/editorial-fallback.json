@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-17",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -552,6 +552,30 @@
       "label": "1998 · registro de saída do volume após o reparo; não há anotação de devolução",
       "precision": "year",
       "after": "2026-12-13-o-livro-que-saiu-da-prateleira"
+    },
+    {
+      "entry_id": "2026-12-17-a-capa-nao-e-o-livro",
+      "title": "A capa não é o livro",
+      "time": "1998",
+      "label": "1998; posterior à devolução, sem dia ou mês conservados",
+      "precision": "year",
+      "after": "2026-12-17-ficha-de-observacao-exterior"
+    },
+    {
+      "entry_id": "2026-12-17-ficha-de-observacao-exterior",
+      "title": "Ficha de observação exterior do volume azul-acinzentado",
+      "time": "1998",
+      "label": "1998; posterior à devolução, sem data diária",
+      "precision": "year",
+      "after": "2026-12-17-a-capa-nao-e-o-livro"
+    },
+    {
+      "entry_id": "2026-12-17-caderno-de-emprestimos-de-hawa",
+      "title": "Caderno de empréstimos de Hawa",
+      "time": "1998",
+      "label": "Objeto em uso em 1998; ficha editorial atualizada em 17 de dezembro de 2026",
+      "precision": "year",
+      "after": "2026-12-17-a-capa-nao-e-o-livro"
     }
   ],
   "unplaced_archive": [
@@ -833,7 +857,8 @@
       "fotografias de trabalho sem data: rostos reconhecidos por convivência, não por legenda completa",
       "invólucros domésticos, instruções escritas fora do objeto e a diferença entre preservar uma imagem e explicar o que ela mostra",
       "assinaturas que confirmam recebimento sem validar conteúdo; folhas que podem sair de casa sem serem transformadas em certificados",
-      "costuras visíveis, reparos parciais e a diferença entre conservar uma marca e fingir que nada se rompeu"
+      "costuras visíveis, reparos parciais e a diferença entre conservar uma marca e fingir que nada se rompeu",
+      "consultas limitadas, capas e conteúdo; a diferença entre olhar um objeto e certificar sua integridade"
     ],
     "open_threads": [
       {
@@ -1169,7 +1194,7 @@
           "2026-12-14-o-livro-que-regressou-sem-testemunha",
           "2026-12-14-aditamento-de-devolucao-do-volume"
         ],
-        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina. Em episódio posterior, Hawa confia temporariamente a chave da sala a Zahra durante uma ausência não explicada; Zahra mantém a sala aberta e devolve a chave na manhã seguinte. Amina registra a custódia sem inventar horários. Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala, mantendo visível a costura anterior. Amina registra o serviço; o título do livro, a autoria do primeiro reparo e a duração do novo ponto permanecem desconhecidos. Em episódio posterior ao reparo, Hawa empresta o volume de capa azul-acinzentada a uma leitora cujo nome não foi informado. A saída é registrada; a devolução permanece sem observação. O empréstimo não altera a custódia da sala nem prova perda do livro. Em episódio posterior ao empréstimo, Hawa recebe de volta o volume azul-acinzentado da mesma leitora, ainda não identificada. A menina declara que não terminou a leitura. Hawa registra a devolução sem data diária; Amina não a presencia e permanece sem notícia documentada. O retorno não identifica o título, não comprova a integridade interna do livro e não altera a convenção dos onze minutos.",
+        "note": "Em 1998, Amina conclui sua primeira reparação assinada em nome próprio na oficina de Salim. O relógio da sala de leitura de Hawa permanece onze minutos atrás por convenção explícita, não por defeito de marcha ou intervenção sobrenatural. Uma visitante chamada Vespera é registrada apenas pelo testemunho de Amina. Em episódio posterior, Hawa confia temporariamente a chave da sala a Zahra durante uma ausência não explicada; Zahra mantém a sala aberta e devolve a chave na manhã seguinte. Amina registra a custódia sem inventar horários. Em episódio posterior, Zahra reforça dois pontos rompidos na capa de tecido de um volume da sala, mantendo visível a costura anterior. Amina registra o serviço; o título do livro, a autoria do primeiro reparo e a duração do novo ponto permanecem desconhecidos. Em episódio posterior ao reparo, Hawa empresta o volume de capa azul-acinzentada a uma leitora cujo nome não foi informado. A saída é registrada; a devolução permanece sem observação. O empréstimo não altera a custódia da sala nem prova perda do livro. Em episódio posterior ao empréstimo, Hawa recebe de volta o volume azul-acinzentado da mesma leitora, ainda não identificada. A menina declara que não terminou a leitura. Hawa registra a devolução sem data diária; Amina não a presencia e permanece sem notícia documentada. O retorno não identifica o título, não comprova a integridade interna do livro e não altera a convenção dos onze minutos. Em episódio posterior à devolução, Hawa consulta Amina na oficina de Salim para descrever o estado exterior do volume. Amina registra capa sem rasgo observado, dois pontos de reforço e exame parcial; recusa declarar o livro inteiro. A ficha não é comprovadamente incorporada ao caderno. O catálogo distingue movimentos registrados das lacunas de identidade, título, data diária e integridade interna.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1220,6 +1245,21 @@
             "position": 10,
             "entry_id": "2026-12-14-aditamento-de-devolucao-do-volume",
             "reason": "O aditamento confirma a devolução dentro do arquivo e distingue observação visual, declaração da leitora e lacunas que permanecem."
+          },
+          {
+            "position": 11,
+            "entry_id": "2026-12-17-a-capa-nao-e-o-livro",
+            "reason": "Amina recebe o volume devolvido para consulta limitada e aprende a distinguir a capa do estado integral; o retorno ganha consequência profissional sem revelar título ou identidade."
+          },
+          {
+            "position": 12,
+            "entry_id": "2026-12-17-ficha-de-observacao-exterior",
+            "reason": "A ficha registra observação exterior e limites do exame, sem certificar integridade total."
+          },
+          {
+            "position": 13,
+            "entry_id": "2026-12-17-caderno-de-emprestimos-de-hawa",
+            "reason": "O catálogo consolida a custódia e circulação do caderno de Hawa, separando fatos, inferências e lacunas."
           }
         ],
         "planned_use": "Se o fio continuar, partir de uma consequência concreta do retorno ou de uma nova decisão da leitora, sem inventar nome, título, data diária ou conteúdo do volume. Amina não presenciou a devolução; não presumir que Hawa lhe contou. Não converter os onze minutos em regra sobrenatural nem atribuir endereço à sala."
