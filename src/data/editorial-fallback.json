@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-19",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -576,6 +576,22 @@
       "label": "Objeto em uso em 1998; ficha editorial atualizada em 17 de dezembro de 2026",
       "precision": "year",
       "after": "2026-12-17-a-capa-nao-e-o-livro"
+    },
+    {
+      "entry_id": "2026-12-19-o-papel-que-voltou",
+      "title": "O papel que voltou",
+      "time": "1922-01-28",
+      "label": "28 de janeiro de 1922 · Hideo busca a folha de saudação que Nao guardara temporariamente e diz que tentará escrever outra",
+      "precision": "day",
+      "after": "2026-12-10-o-nome-dito-em-voz-alta"
+    },
+    {
+      "entry_id": "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "title": "Envelope de guarda do papel devolvido",
+      "time": "1922-01-28",
+      "label": "28 de janeiro de 1922 · registro ficcional da devolução do envelope e da folha a Hideo",
+      "precision": "day",
+      "after": "2026-12-19-o-papel-que-voltou"
     }
   ],
   "unplaced_archive": [
@@ -824,6 +840,24 @@
       "title": "Aditamento de devolução do volume azul-acinzentado",
       "publication_label": "14 de dezembro de 2026 · documento ficcional; aditamento de devolução sem data diária",
       "universe_chronology": "1998; posterior ao registro de saída, sem dia ou mês conservados"
+    },
+    {
+      "entry_id": "2026-12-19-o-papel-que-voltou",
+      "title": "O papel que voltou",
+      "publication_label": "19 de dezembro de 2026 · narrativa ficcional; Otaru, 28 de janeiro de 1922",
+      "universe_chronology": "1922-01-28; após a leitura em voz alta da saudação e antes de qualquer nova folha comprovada"
+    },
+    {
+      "entry_id": "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "title": "Envelope de guarda do papel devolvido",
+      "publication_label": "19 de dezembro de 2026 · documento ficcional; Otaru, 28 de janeiro de 1922",
+      "universe_chronology": "1922-01-28; após a leitura em voz alta da saudação e antes de qualquer nova folha comprovada"
+    },
+    {
+      "entry_id": "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "title": "Catálogo de custódia breve: envelope e folha de Hideo",
+      "publication_label": "19 de dezembro de 2026 · ficha de catálogo ficcional; Otaru, janeiro de 1922",
+      "universe_chronology": "Objeto descrito em 1922-01-28; ficha editorial sem evento cronológico independente"
     }
   ],
   "continuity_notes": {
@@ -858,7 +892,8 @@
       "invólucros domésticos, instruções escritas fora do objeto e a diferença entre preservar uma imagem e explicar o que ela mostra",
       "assinaturas que confirmam recebimento sem validar conteúdo; folhas que podem sair de casa sem serem transformadas em certificados",
       "costuras visíveis, reparos parciais e a diferença entre conservar uma marca e fingir que nada se rompeu",
-      "consultas limitadas, capas e conteúdo; a diferença entre olhar um objeto e certificar sua integridade"
+      "consultas limitadas, capas e conteúdo; a diferença entre olhar um objeto e certificar sua integridade",
+      "envelopes de guarda, folhas devolvidas e a diferença entre custódia temporária e arquivo permanente"
     ],
     "open_threads": [
       {
@@ -958,8 +993,25 @@
           "2026-11-18-carta-de-nao-a-sota",
           "2026-11-18-o-primeiro-quarto-em-terra"
         ],
-        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova.",
-        "reveal_plan": "Retomar uma consequência concreta da prova, da suspensão, da correspondência ou do trabalho temporário. Não usar o endereço de Sōta como promessa de retorno, não converter a experiência de copista em carreira permanente e não resolver a investigação por conveniência."
+        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação.",
+        "reveal_plan": "Retomar uma consequência concreta da prova, da suspensão, da correspondência ou do trabalho temporário. Não usar o endereço de Sōta como promessa de retorno, não converter a experiência de copista em carreira permanente e não resolver a investigação por conveniência. A folha devolvida não resolve o fio; não inventar nome, reação da filha ou resultado da nova tentativa.",
+        "editorial_sequence": [
+          {
+            "position": 6,
+            "entry_id": "2026-12-19-o-papel-que-voltou",
+            "reason": "Hideo busca a folha que Nao guardou; a devolução avança a custódia sem revelar o nome da filha."
+          },
+          {
+            "position": 7,
+            "entry_id": "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+            "reason": "O registro acrescenta a perspectiva material da devolução e explicita o que não comprova."
+          },
+          {
+            "position": 8,
+            "entry_id": "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+            "reason": "O catálogo reúne fatos, inferências e lacunas do envelope e da folha sem os converter em prova de reconciliação."
+          }
+        ]
       },
       {
         "key": "eva-footwear",
@@ -1012,6 +1064,16 @@
         ],
         "note": "Elena guarda a fotografia recebida de Ofelia num envelope branco com papel vegetal. Nélida sugeriu reprodução; Elena adiou. A inscrição está no envelope, não no verso da fotografia. A chamada sem mensagem ao fim do dia não foi identificada.",
         "reveal_plan": "Retomar apenas se a imagem for consultada, reproduzida ou transferida por decisão explícita. Não inventar fotógrafo, data, local ou pessoa responsável pela chamada."
+      },
+      {
+        "key": "hideo-returned-sheet",
+        "seeded_in": [
+          "2026-12-19-o-papel-que-voltou",
+          "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+          "2026-12-19-catalogo-envelope-e-folha-de-hideo"
+        ],
+        "note": "Em 28/01/1922, Hideo recebe de volta a folha da saudação que Nao guardara temporariamente. Diz que tentará escrever outra; não há confirmação de nova escrita, entrega ou resposta da filha. O nome dela e o texto da saudação permanecem lacunas.",
+        "reveal_plan": "Retomar somente por consequência concreta; não inventar nome, reação, entrega ou reconciliação."
       }
     ],
     "secondary_arcs": [
