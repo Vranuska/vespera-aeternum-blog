@@ -68,3 +68,12 @@ O arquivo canônico contém 87 obras. *A costura que não apagou a primeira* e *
 
 
 **Publicação de 11 de dezembro de 2026:** os snapshots de 87 obras, índice editorial e Atlas foram validados; os testes de regressão, o build prerenderizado e o deploy GitHub Pages concluíram com sucesso no [workflow nº 177](https://github.com/Vranuska/vespera-aeternum/actions/runs/48775833572). A inspeção visual pública e a sincronização do editor Lovable continuam pendentes de verificação independente.
+
+
+## Ciclo editorial — 19 de dezembro de 2026: O papel que voltou
+
+- [O papel que voltou](arquivo/fragmentos/o-papel-que-voltou.md) — Nao devolve a Hideo a folha de saudação guardada temporariamente; ele diz que tentará escrever outra, sem que a nova escrita ou entrega sejam confirmadas.
+- [Envelope de guarda do papel devolvido](arquivo/fragmentos/envelope-de-guarda-do-papel-devolvido.md) — registro ficcional de custódia, devolução e limites do testemunho.
+- [Catálogo de custódia breve: envelope e folha de Hideo](arquivo/fragmentos/catalogo-envelope-e-folha-de-hideo.md) — ficha de objeto que distingue fatos, inferências e lacunas.
+
+As três entradas ocupam as posições editoriais 6–8 do Caderno das Travessias. A cronologia situa narrativa e documento em 28 de janeiro de 1922, em Otaru; a ficha descreve o objeto sem evento cronológico autônomo. O Atlas aprofunda a ficha existente da zona portuária de Otaru, sem endereço, cais ou coordenadas inventadas. A filha de Hideo permanece sem nome; nova folha e entrega continuam em aberto.
