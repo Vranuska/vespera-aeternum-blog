@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-19",
   "title": "Atlas dos Domínios",
   "introduction": "Um mapa de lugares lembrados, visitados ou apenas mencionados. As fronteiras não são inventadas para preencher o papel: quando o manuscrito não descreve uma região, o Atlas registra a lacuna.",
   "map_image": {
@@ -432,12 +432,14 @@
         "Em 24 de janeiro de 1922, Hideo busca a folha de treino que Nao guardara temporariamente. No escritório, Nao registra uma divergência de peso sem rubrica no livro de conferência e deixa a correção pendente; o episódio não identifica a carga nem o responsável pela alteração.",
         "Em 25 de janeiro de 1922, o encarregado comunica verbalmente que o peso corrigido foi confirmado, mas não apresenta rubrica do conferente. Nao prepara uma cópia que distingue a informação verbal da validação assinada e mantém o fechamento em aberto; não se identifica a carga nem se comprova erro ou fraude.",
         "Em 26 de janeiro de 1922, uma cópia da guia retorna ao escritório com assinatura de recebimento, mas sem rubrica de conferência. Nao registra a diferença num talão de ressalva; a validação do peso permanece pendente. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha.",
-        "Em 27 de janeiro de 1922, Hideo relata a Nao que leu em voz alta a saudação escrita para a filha. Ela pediu que repetisse a leitura e guardou a folha com o espaço do nome ainda em branco. O episódio é situado no escritório de carga não identificado; não estabelece o endereço da residência de Hideo."
+        "Em 27 de janeiro de 1922, Hideo relata a Nao que leu em voz alta a saudação escrita para a filha. Ela pediu que repetisse a leitura e guardou a folha com o espaço do nome ainda em branco. O episódio é situado no escritório de carga não identificado; não estabelece o endereço da residência de Hideo.",
+        "Em 28 de janeiro de 1922, Hideo busca a folha de saudação que Nao guardara temporariamente em envelope pardo. Nao devolve o papel; Hideo diz que tentará escrever outra folha. O episódio não transcreve o nome da filha nem confirma nova escrita ou entrega."
       ],
       "laws": [
         "Nenhuma lei sobrenatural, passagem entre domínios ou ocorrência extraordinária é estabelecida para este lugar.",
         "A narrativa não permite localizar o acidente num cais específico nem situar a barcaça num trecho exato do canal; a posição no mapa permanece simbólica.",
-        "A nota doméstica atribuída a Hideo registra seu próprio relato; não é testemunho independente da conversa com a filha e não transcreve o nome pronunciado."
+        "A nota doméstica atribuída a Hideo registra seu próprio relato; não é testemunho independente da conversa com a filha e não transcreve o nome pronunciado.",
+        "A custódia do envelope e da folha é temporária e humana. O catálogo não estabelece arquivo permanente, propriedade sobrenatural ou endereço específico."
       ],
       "inhabitants": [
         "Nao Sakamoto — funcionária de armazém portuário.",
@@ -498,6 +500,18 @@
         {
           "label": "Nota de guarda da saudação de Hideo",
           "route": "documento:2026-12-10-nota-de-guarda-da-saudacao-de-hideo"
+        },
+        {
+          "label": "O papel que voltou",
+          "route": "conto:2026-12-19-o-papel-que-voltou"
+        },
+        {
+          "label": "Envelope de guarda do papel devolvido",
+          "route": "documento:2026-12-19-envelope-de-guarda-do-papel-devolvido"
+        },
+        {
+          "label": "Catálogo de custódia breve: envelope e folha de Hideo",
+          "route": "catalogo:2026-12-19-catalogo-envelope-e-folha-de-hideo"
         }
       ],
       "source_entry_ids": [
@@ -511,7 +525,10 @@
         "2026-12-09-a-rubrica-de-recebimento",
         "2026-12-09-talao-de-ressalva",
         "2026-12-10-o-nome-dito-em-voz-alta",
-        "2026-12-10-nota-de-guarda-da-saudacao-de-hideo"
+        "2026-12-10-nota-de-guarda-da-saudacao-de-hideo",
+        "2026-12-19-o-papel-que-voltou",
+        "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+        "2026-12-19-catalogo-envelope-e-folha-de-hideo"
       ],
       "historical_sources": [
         {
