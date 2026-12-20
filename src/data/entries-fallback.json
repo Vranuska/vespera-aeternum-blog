@@ -10333,5 +10333,171 @@
       ],
       "point_of_view": "catálogo de objeto; fatos, inferências e lacunas separados"
     }
+  },
+  {
+    "id": "2026-12-20-a-data-que-nao-assinou",
+    "title": "A data que Nao não assinou",
+    "date": "20 de dezembro de 2026 · Otaru, janeiro de 1922",
+    "place": "Otaru, Hokkaido, Japão · balcão e escritório sem endereço identificado",
+    "paragraphs": [
+      "# A data que Nao não assinou",
+      "*Otaru, Hokkaido, Japão · 29 de janeiro de 1922 · terceira pessoa limitada — Nao Sakamoto*",
+      "O papel voltou para a gaveta errada.",
+      "Nao percebeu isso quando abriu o escritório, nem quando separou as guias de carga que tinham chegado durante a noite. Só no meio da manhã, ao procurar o caderno de conferência, encontrou a folha dobrada que usara para anotar os dias da prova de escrituração. Não era um documento oficial. Tinha sido papel de embrulho, limpo de um lado e impresso do outro com uma lista de mercadorias que já não interessava a ninguém.",
+      "Ela o desdobrou. A data da prova estava escrita no alto. Abaixo, uma pequena marca indicava o dia em que perguntara pelo resultado. A linha seguinte permanecia vazia.",
+      "Nao não gostava de linhas vazias. No cais, uma linha sem peso podia esconder um caixote perdido; uma linha sem assinatura podia deixar um homem responsável por uma coisa que não fizera. Mas aquela não era uma guia. Não havia ninguém a quem atribuir o espaço.",
+      "O rapaz do escritório entrou carregando dois livros.",
+      "— O senhor Kuroda pediu que copie estas páginas antes do almoço.",
+      "— Ele pediu ou mandou?",
+      "— Mandou.",
+      "— Então não precisa me dizer que pediu.",
+      "O rapaz deixou os livros na mesa. Nao começou a copiar. A experiência de copista terminaria em poucos dias. Tinham lhe dito que talvez houvesse mais trabalho, caso a escrita fosse legível e os números não precisassem de correção. “Talvez” era uma palavra que os homens do porto usavam quando não queriam registrar uma promessa.",
+      "Ao meio-dia, foi ao balcão onde se recebiam pedidos e avisos. A mulher que cuidava das folhas administrativas reconheceu-a.",
+      "— Ainda não saiu — disse, antes que Nao perguntasse.",
+      "— O resultado?",
+      "— Sim.",
+      "Nao esperou um pouco. A mulher voltou a ordenar os papéis, alinhando as bordas com a palma da mão.",
+      "— Devo voltar amanhã?",
+      "— Pode.",
+      "— Isso significa que amanhã estará pronto?",
+      "A mulher ergueu os olhos.",
+      "— Significa que pode voltar amanhã.",
+      "Nao assentiu. A frase era exata, embora não servisse para coisa alguma.",
+      "Na rua, o vento vinha do mar e empurrava neve velha contra os degraus. Nao parou para ajustar a manga. A mão ferida endurecia no frio; escrevera mais devagar nos últimos dias, mas não errara os números. Conferira cada coluna duas vezes. Não podia fazer mais do que isso.",
+      "Em casa, a mãe perguntou se havia notícia.",
+      "— Ainda não.",
+      "— Talvez tenham perdido.",
+      "— Não perderam. A mulher sabe onde está.",
+      "A mãe serviu o arroz e não insistiu. O terceiro prato continuava guardado. Nao já não olhava para ele todas as noites, mas sabia exatamente em qual prateleira estava.",
+      "Depois do jantar, tirou do bolso a folha de embrulho. Escreveu no espaço vazio: *Perguntar amanhã.* Não pôs ponto final. Dobrou o papel na marca antiga e guardou-o numa caixa junto ao recibo parcial do cais e à cópia do manifesto.",
+      "Não era arquivo. Não queria transformar a espera numa coisa que pudesse ser consultada por outros. Era apenas uma maneira de não voltar a perguntar no mesmo dia, como se a repetição pudesse apressar uma resposta.",
+      "Antes de apagar a lamparina, pensou em Sōta. A carta dele tinha um endereço, embora provisório. Uma pessoa podia escrever para lá e ser encontrada, ao menos durante duas semanas. Nao não sabia se a hospedaria ainda guardaria correspondência depois disso. Também não sabia quando o irmão voltaria a mudar de cidade.",
+      "Pegou uma folha limpa. Começou a escrever que o resultado ainda não chegara, que a experiência no escritório estava perto do fim e que não precisava de dinheiro. Parou antes da última frase. Não queria que a carta parecesse uma prestação de contas, nem que ele recebesse a notícia como pedido de ajuda.",
+      "Dobrou a folha sem terminar.",
+      "Na manhã seguinte, voltaria ao balcão. Se houvesse resposta, a escreveria. Se não houvesse, anotaria a data.",
+      "A neve continuou caindo sobre Otaru. Não cobriu as marcas antigas do cais; apenas tornou mais difícil distingui-las.\n"
+    ],
+    "genres": [
+      "conto",
+      "romance-mosaico",
+      "Caderno das Travessias"
+    ],
+    "author": "terceira pessoa limitada — Nao Sakamoto",
+    "series": {
+      "id": "caderno-das-travessias",
+      "title": "Caderno das Travessias",
+      "position": 9
+    },
+    "related_entries": [
+      "2026-12-19-o-papel-que-voltou",
+      "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "2026-11-18-carta-de-nao-a-sota",
+      "2026-11-18-o-primeiro-quarto-em-terra"
+    ],
+    "editorial": {
+      "arc": "Caderno das Travessias",
+      "chronology": "29 de janeiro de 1922 · Nao consulta o resultado da prova; ainda não há resposta",
+      "archive_status": "canon",
+      "point_of_view": "terceira pessoa limitada — Nao Sakamoto",
+      "unresolved": [
+        "Resultado da prova desconhecido.",
+        "A experiência temporária de copista ainda não tem desfecho.",
+        "A suspensão anterior no cais permanece sem resposta."
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-nota-de-consulta-do-resultado",
+    "title": "Nota de consulta sobre o resultado da prova",
+    "date": "20 de dezembro de 2026 · Otaru, janeiro de 1922",
+    "place": "Otaru, Hokkaido, Japão · balcão e escritório sem endereço identificado",
+    "paragraphs": [
+      "# Nota de consulta sobre o resultado da prova",
+      "*Registro ficcional de Nao Sakamoto · Otaru, Hokkaido, Japão · 29 de janeiro de 1922*",
+      "**Assunto:** consulta presencial sobre o resultado da prova de escrituração  \n**Local:** balcão administrativo não identificado, próximo à zona portuária  \n**Resposta recebida:** “Ainda não saiu.”  \n**Orientação dada:** Nao pode voltar no dia seguinte  \n**Responsável pelo atendimento:** mulher do balcão; nome não registrado",
+      "## O que o registro estabelece dentro do relato",
+      "- Nao compareceu para perguntar pelo resultado da prova.\n- Naquele momento, a resposta recebida foi que o resultado ainda não estava disponível.\n- Foi-lhe permitido retornar no dia seguinte, sem promessa de divulgação.",
+      "## O que apenas sugere",
+      "A prova pode continuar em processamento, ou a informação pode ainda não ter chegado ao balcão. A nota não permite distinguir essas possibilidades.",
+      "## O que não permite concluir",
+      "Não informa aprovação, reprovação, contratação, prazo oficial, nome da instituição, número de inscrição ou classificação. Também não resolve a suspensão anterior de Nao no cais nem confirma a extensão de sua experiência temporária como copista.",
+      "*Ligação narrativa: “A data que Nao não assinou”. Ficha relacionada: “Folha de espera de Nao”.*"
+    ],
+    "genres": [
+      "documento",
+      "arquivo",
+      "romance-mosaico"
+    ],
+    "author": "registro ficcional atribuído a Nao Sakamoto",
+    "series": {
+      "id": "caderno-das-travessias",
+      "title": "Caderno das Travessias",
+      "position": 10
+    },
+    "related_entries": [
+      "2026-12-19-o-papel-que-voltou",
+      "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "2026-11-18-carta-de-nao-a-sota",
+      "2026-11-18-o-primeiro-quarto-em-terra"
+    ],
+    "editorial": {
+      "arc": "Caderno das Travessias",
+      "chronology": "29 de janeiro de 1922 · consulta presencial sem divulgação do resultado",
+      "archive_status": "canon",
+      "point_of_view": "registro ficcional atribuído a Nao Sakamoto",
+      "unresolved": [
+        "Não há resultado, nome institucional ou prazo formal no registro."
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-folha-de-espera-de-nao",
+    "title": "Folha de espera de Nao",
+    "date": "20 de dezembro de 2026 · Otaru, janeiro de 1922",
+    "place": "Otaru, Hokkaido, Japão · balcão e escritório sem endereço identificado",
+    "paragraphs": [
+      "# Folha de espera de Nao",
+      "*Caderno das Travessias · Otaru, Hokkaido, Japão · janeiro de 1922*",
+      "**Categoria:** objeto de uso pessoal, registro informal  \n**Suporte:** folha reaproveitada de papel de embrulho, escrita de um lado  \n**Custódia:** Nao Sakamoto  \n**Estado:** objeto ficcional descrito pela narrativa; não há reprodução material integral",
+      "## Fatos estabelecidos",
+      "- Nao usa uma folha reaproveitada para anotar quando perguntou pelo resultado da prova de escrituração.\n- Em 29 de janeiro, a folha contém a data da prova e uma anotação de consulta; a linha seguinte está vazia até a visita ao balcão.\n- Nao escreve “Perguntar amanhã” depois de receber a informação de que o resultado ainda não saiu.\n- A folha é guardada numa caixa junto a papéis relativos ao trabalho portuário.",
+      "## Inferências limitadas",
+      "O papel ajuda Nao a separar uma espera concreta da repetição diária de uma pergunta. A caixa reúne documentos pessoais de naturezas distintas, mas não constitui um arquivo oficial.",
+      "## Lacunas preservadas",
+      "Resultado da prova, instituição responsável, data da divulgação, número de inscrição, destino final da folha, eventual contratação após a experiência de copista e resposta à suspensão no cais.",
+      "## Limites canônicos",
+      "A folha não é um documento oficial, não comprova aprovação ou reprovação e não tem propriedade sobrenatural. Sua presença na caixa não cria ligação administrativa entre a prova de escrituração e a contestação do manifesto.",
+      "*Entrada relacionada: “A data que Nao não assinou”. Documento relacionado: “Nota de consulta sobre o resultado da prova”.*"
+    ],
+    "genres": [
+      "catalogo",
+      "arquivo",
+      "romance-mosaico"
+    ],
+    "author": "catálogo de objeto; fatos, inferências e lacunas separados",
+    "series": {
+      "id": "caderno-das-travessias",
+      "title": "Caderno das Travessias",
+      "position": 11
+    },
+    "related_entries": [
+      "2026-12-19-o-papel-que-voltou",
+      "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "2026-11-18-carta-de-nao-a-sota",
+      "2026-11-18-o-primeiro-quarto-em-terra"
+    ],
+    "editorial": {
+      "arc": "Caderno das Travessias",
+      "chronology": "29 de janeiro de 1922 · ficha da folha informal de espera de Nao",
+      "archive_status": "canon",
+      "point_of_view": "catálogo de objeto; fatos, inferências e lacunas separados",
+      "unresolved": [
+        "Resultado da prova desconhecido.",
+        "Destino final da folha não registrado."
+      ]
+    }
   }
 ]
