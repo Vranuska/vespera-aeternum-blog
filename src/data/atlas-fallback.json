@@ -433,7 +433,8 @@
         "Em 25 de janeiro de 1922, o encarregado comunica verbalmente que o peso corrigido foi confirmado, mas não apresenta rubrica do conferente. Nao prepara uma cópia que distingue a informação verbal da validação assinada e mantém o fechamento em aberto; não se identifica a carga nem se comprova erro ou fraude.",
         "Em 26 de janeiro de 1922, uma cópia da guia retorna ao escritório com assinatura de recebimento, mas sem rubrica de conferência. Nao registra a diferença num talão de ressalva; a validação do peso permanece pendente. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha.",
         "Em 27 de janeiro de 1922, Hideo relata a Nao que leu em voz alta a saudação escrita para a filha. Ela pediu que repetisse a leitura e guardou a folha com o espaço do nome ainda em branco. O episódio é situado no escritório de carga não identificado; não estabelece o endereço da residência de Hideo.",
-        "Em 28 de janeiro de 1922, Hideo busca a folha de saudação que Nao guardara temporariamente em envelope pardo. Nao devolve o papel; Hideo diz que tentará escrever outra folha. O episódio não transcreve o nome da filha nem confirma nova escrita ou entrega."
+        "Em 28 de janeiro de 1922, Hideo busca a folha de saudação que Nao guardara temporariamente em envelope pardo. Nao devolve o papel; Hideo diz que tentará escrever outra folha. O episódio não transcreve o nome da filha nem confirma nova escrita ou entrega.",
+        "Em 29 de janeiro de 1922, Nao consulta o resultado da prova de escrituração num balcão administrativo não identificado. Informam que ainda não saiu e que pode voltar no dia seguinte. A narrativa não estabelece instituição, aprovação, reprovação ou prazo formal."
       ],
       "laws": [
         "Nenhuma lei sobrenatural, passagem entre domínios ou ocorrência extraordinária é estabelecida para este lugar.",
@@ -512,6 +513,18 @@
         {
           "label": "Catálogo de custódia breve: envelope e folha de Hideo",
           "route": "catalogo:2026-12-19-catalogo-envelope-e-folha-de-hideo"
+        },
+        {
+          "label": "A data que Nao não assinou",
+          "route": "conto:2026-12-20-a-data-que-nao-assinou"
+        },
+        {
+          "label": "Nota de consulta sobre o resultado da prova",
+          "route": "documento:2026-12-20-nota-de-consulta-do-resultado"
+        },
+        {
+          "label": "Folha de espera de Nao",
+          "route": "catalogo:2026-12-20-folha-de-espera-de-nao"
         }
       ],
       "source_entry_ids": [
@@ -528,7 +541,10 @@
         "2026-12-10-nota-de-guarda-da-saudacao-de-hideo",
         "2026-12-19-o-papel-que-voltou",
         "2026-12-19-envelope-de-guarda-do-papel-devolvido",
-        "2026-12-19-catalogo-envelope-e-folha-de-hideo"
+        "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+        "2026-12-20-a-data-que-nao-assinou",
+        "2026-12-20-nota-de-consulta-do-resultado",
+        "2026-12-20-folha-de-espera-de-nao"
       ],
       "historical_sources": [
         {
