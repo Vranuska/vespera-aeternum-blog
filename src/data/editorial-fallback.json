@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -592,6 +592,30 @@
       "label": "28 de janeiro de 1922 · registro ficcional da devolução do envelope e da folha a Hideo",
       "precision": "day",
       "after": "2026-12-19-o-papel-que-voltou"
+    },
+    {
+      "entry_id": "2026-12-20-a-data-que-nao-assinou",
+      "title": "A data que Nao não assinou",
+      "time": "1922-01-29",
+      "label": "29 de janeiro de 1922 · Nao consulta o resultado da prova; o balcão informa que ainda não saiu",
+      "precision": "day",
+      "after": "2026-12-19-o-papel-que-voltou"
+    },
+    {
+      "entry_id": "2026-12-20-nota-de-consulta-do-resultado",
+      "title": "Nota de consulta sobre o resultado da prova",
+      "time": "1922-01-29",
+      "label": "29 de janeiro de 1922 · nota ficcional registra consulta sem resultado divulgado",
+      "precision": "day",
+      "after": "2026-12-20-a-data-que-nao-assinou"
+    },
+    {
+      "entry_id": "2026-12-20-folha-de-espera-de-nao",
+      "title": "Folha de espera de Nao",
+      "time": "1922-01-29",
+      "label": "29 de janeiro de 1922 · catálogo da folha informal de espera de Nao",
+      "precision": "day",
+      "after": "2026-12-20-nota-de-consulta-do-resultado"
     }
   ],
   "unplaced_archive": [
@@ -881,7 +905,8 @@
       "assinaturas que confirmam recebimento sem validar conteúdo; folhas que podem sair de casa sem serem transformadas em certificados",
       "costuras visíveis, reparos parciais e a diferença entre conservar uma marca e fingir que nada se rompeu",
       "consultas limitadas, capas e conteúdo; a diferença entre olhar um objeto e certificar sua integridade",
-      "envelopes de guarda, folhas devolvidas e a diferença entre custódia temporária e arquivo permanente"
+      "envelopes de guarda, folhas devolvidas e a diferença entre custódia temporária e arquivo permanente",
+      "datas anotadas sem assinatura; papéis de espera que não equivalem a decisões administrativas"
     ],
     "open_threads": [
       {
@@ -981,7 +1006,7 @@
           "2026-11-18-carta-de-nao-a-sota",
           "2026-11-18-o-primeiro-quarto-em-terra"
         ],
-        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação.",
+        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação. Em 29 de janeiro, Nao consulta o resultado e recebe apenas a informação de que ainda não saiu; registra a espera numa folha informal. Não há resultado, instituição ou prazo formal.",
         "reveal_plan": "Retomar uma consequência concreta da prova, da suspensão, da correspondência ou do trabalho temporário. Não usar o endereço de Sōta como promessa de retorno, não converter a experiência de copista em carreira permanente e não resolver a investigação por conveniência. A folha devolvida não resolve o fio; não inventar nome, reação da filha ou resultado da nova tentativa.",
         "editorial_sequence": [
           {
@@ -998,6 +1023,21 @@
             "position": 8,
             "entry_id": "2026-12-19-catalogo-envelope-e-folha-de-hideo",
             "reason": "O catálogo reúne fatos, inferências e lacunas do envelope e da folha sem os converter em prova de reconciliação."
+          },
+          {
+            "position": 4,
+            "entry_id": "2026-12-20-a-data-que-nao-assinou",
+            "reason": "A narrativa acompanha Nao em nova consulta, sem inventar o resultado da prova."
+          },
+          {
+            "position": 5,
+            "entry_id": "2026-12-20-nota-de-consulta-do-resultado",
+            "reason": "A nota registra o que foi dito no balcão e explicita os limites da informação."
+          },
+          {
+            "position": 6,
+            "entry_id": "2026-12-20-folha-de-espera-de-nao",
+            "reason": "O catálogo descreve a folha informal, sem convertê-la em documento oficial."
           }
         ]
       },
@@ -1636,7 +1676,14 @@
       "latest_cartographic_status": "Braga é uma cidade histórica documentada; a residência e a aula são ficcionais. O Atlas não fixa endereço, coordenadas ou percurso."
     },
     "reading_order_chapters": 19,
-    "chronology_items": 36,
-    "unplaced_items": 41
+    "chronology_items": 39,
+    "unplaced_items": 41,
+    "latest_place_id": "otaru-porto-de-otaru",
+    "latest_linked_entries": [
+      "2026-12-20-a-data-que-nao-assinou",
+      "2026-12-20-nota-de-consulta-do-resultado",
+      "2026-12-20-folha-de-espera-de-nao"
+    ],
+    "latest_cartographic_status": "Otaru permanece no marcador aproximado existente; consulta e papel informal não identificam prédio, balcão, rua ou coordenadas."
   }
 }
