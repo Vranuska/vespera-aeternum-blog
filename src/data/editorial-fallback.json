@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -1685,5 +1685,13 @@
       "2026-12-20-folha-de-espera-de-nao"
     ],
     "latest_cartographic_status": "Otaru permanece no marcador aproximado existente; consulta e papel informal não identificam prédio, balcão, rua ou coordenadas."
-  }
+  },
+  "latest_place_id": "otaru-porto-de-otaru",
+  "latest_linked_entries": [
+    "2026-12-21-o-nome-que-nao-estava-na-lista",
+    "2026-12-21-aviso-de-encerramento-da-consulta",
+    "2026-12-21-lapis-de-ponta-achatada-de-nao"
+  ],
+  "latest_cartographic_status": "Otaru permanece no marcador aproximado. Em 30/01/1922, Nao descobre que não consta da lista de aprovados e recebe apenas extensão de copista até sexta-feira; não se acrescentam endereço, prédio, rota ou coordenadas.",
+  "chronology_items": 41
 }
