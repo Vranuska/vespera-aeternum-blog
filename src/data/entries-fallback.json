@@ -10499,5 +10499,189 @@
         "Destino final da folha não registrado."
       ]
     }
+  },
+  {
+    "id": "2026-12-21-o-nome-que-nao-estava-na-lista",
+    "title": "O nome que não estava na lista",
+    "date": "21 de dezembro de 2026 · Otaru, 30 de janeiro de 1922",
+    "place": "Otaru, Hokkaido, Japão · balcão administrativo e escritório de carga sem endereço identificado",
+    "paragraphs": [
+      "# O nome que não estava na lista",
+      "*Otaru, Hokkaido, Japão · 30 de janeiro de 1922 · terceira pessoa limitada — Nao Sakamoto*",
+      "A lista estava presa à parede com um prego torto. Nao precisou pedir licença para se aproximar; duas pessoas já tinham lido e saído, uma delas com a folha dobrada no bolso, como se o papel pudesse ser levado sem que ninguém percebesse.",
+      "Ela leu os nomes de cima para baixo. Depois de baixo para cima. O seu não estava entre os aprovados.",
+      "Não procurou uma segunda lista. A mulher do balcão confirmou o que Nao já tinha entendido, sem baixar a voz nem oferecer consolo.",
+      "— Não desta vez.",
+      "— Posso ver a nota?",
+      "A mulher consultou uma folha menor, mas não a entregou.",
+      "— A informação que temos é esta.",
+      "Nao assentiu. Não perguntou quantos pontos faltaram. A pergunta exigiria um número, e a mulher parecia não ter outro papel para mostrar.",
+      "Na rua, o vento atravessava o tecido do casaco. Nao caminhou até o escritório de carga, onde o rapaz já separara os livros que ela deveria copiar. Kuroda examinou uma página e apontou uma coluna.",
+      "— Você pode ficar até sexta. Depois preciso de alguém que esteja aqui todos os dias.",
+      "— Entendi.",
+      "— Seu trabalho está limpo.",
+      "Nao esperou a frase seguinte. Não veio.",
+      "A extensão de quatro dias não era emprego. Era apenas mais quatro dias de escrita, pagos como antes, sem promessa de retorno. Ela aceitou porque precisava do dinheiro e porque os livros ainda estavam sobre a mesa.",
+      "No intervalo, tirou a folha de embrulho da caixa. A anotação *Perguntar amanhã* continuava ali, agora inútil. Não a rasgou. No verso, escreveu a data e, abaixo, que o resultado fora divulgado e seu nome não constava da lista de aprovados. A frase ocupou menos espaço do que a espera.",
+      "Em casa, a mãe não perguntou. Nao colocou o dinheiro da semana sobre a mesa e disse:",
+      "— Não passei.",
+      "A mãe segurou a tigela com as duas mãos.",
+      "— Então você vai fazer outra coisa.",
+      "— Vou terminar o trabalho na sexta.",
+      "— Depois.",
+      "Nao não respondeu. Depois era um lugar sem endereço, parecido com a hospedaria de Sōta quando ele mandara a primeira carta.",
+      "Naquela noite, terminou a carta ao irmão. Não escreveu que estava tudo bem. Também não pediu que voltasse. Contou que a prova terminara, que o resultado não fora favorável e que ainda tinha quatro dias de trabalho no escritório. Acrescentou que a mãe estava bem, embora não soubesse se a frase era verdadeira ou apenas necessária.",
+      "Dobrou a carta e escreveu o endereço provisório de Hakodate. Se a hospedaria ainda estivesse com o nome dele, chegaria. Se não, voltaria como tantas outras coisas.",
+      "Na manhã seguinte, Nao levaria a carta ao correio. Depois copiaria as últimas páginas do livro de carga.",
+      "A lista ficou na parede. O prego torto não caiu."
+    ],
+    "genres": [
+      "conto",
+      "ficção literária",
+      "romance-mosaico"
+    ],
+    "collection": "Caderno das Travessias",
+    "themes": [
+      "trabalho",
+      "espera",
+      "resultado",
+      "precariedade",
+      "família",
+      "correspondência"
+    ],
+    "characters": [
+      "Nao Sakamoto",
+      "Kuroda",
+      "mãe de Nao",
+      "Sōta"
+    ],
+    "author": "terceira pessoa limitada — Nao Sakamoto",
+    "series": {
+      "id": "caderno-das-travessias",
+      "title": "Caderno das Travessias",
+      "position": 12
+    },
+    "related_entries": [
+      "2026-12-20-a-data-que-nao-assinou",
+      "2026-12-20-nota-de-consulta-do-resultado",
+      "2026-12-20-folha-de-espera-de-nao",
+      "2026-12-19-o-papel-que-voltou",
+      "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "2026-12-21-aviso-de-encerramento-da-consulta",
+      "2026-12-21-lapis-de-ponta-achatada-de-nao"
+    ],
+    "editorial": {
+      "arc": "Caderno das Travessias",
+      "chronology": "30 de janeiro de 1922 · divulgação do resultado e extensão temporária de quatro dias de copista",
+      "point_of_view": "terceira pessoa limitada — Nao Sakamoto",
+      "archive_status": "canon",
+      "unresolved": [
+        "A nota individual e os critérios da prova não foram apresentados.",
+        "A instituição e a possibilidade de nova tentativa permanecem desconhecidas.",
+        "O trabalho de Nao termina na sexta-feira; emprego posterior não foi estabelecido.",
+        "A carta a Sōta ainda não foi enviada nem recebida."
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-aviso-de-encerramento-da-consulta",
+    "title": "Aviso de encerramento da consulta e extensão temporária",
+    "date": "21 de dezembro de 2026 · Otaru, 30 de janeiro de 1922",
+    "place": "Otaru, Hokkaido, Japão · balcão e escritório de carga sem endereço identificado",
+    "paragraphs": [
+      "# Aviso de encerramento da consulta e extensão temporária",
+      "*Registro ficcional atribuído a Nao Sakamoto · Otaru, Hokkaido, Japão · 30 de janeiro de 1922*",
+      "**Consulta:** resultado da prova de escrituração  \n**Resposta recebida:** nome de Nao Sakamoto não consta da lista de aprovados consultada  \n**Nota individual:** não apresentada à candidata  \n**Trabalho de copista:** Kuroda informa que Nao poderá permanecer até sexta-feira, para concluir a cópia dos livros já entregues  \n**Natureza da extensão:** temporária; pagamento conforme o serviço anterior  \n**Contratação permanente:** não oferecida  \n**Instituição da prova:** não identificada no registro  \n**Fonte:** relato de Nao; não é certidão oficial nem reprodução da lista",
+      "## O que estabelece dentro do relato",
+      "- A consulta de 30 de janeiro teve resultado disponível.\n- Nao não encontrou seu nome na lista de aprovados e recebeu confirmação verbal de que não passou desta vez.\n- Kuroda permitiu que ela terminasse o serviço de copista até sexta-feira.",
+      "## O que sugere",
+      "O trabalho de Nao foi considerado legível e útil, mas a avaliação profissional do escritório não equivale ao resultado da prova.",
+      "## O que não permite concluir",
+      "Não revela nota, classificação, número de candidatos, critérios, nome oficial da instituição ou possibilidade de nova tentativa. A extensão até sexta-feira não constitui contratação nem promessa de trabalho futuro.",
+      "*Ligação narrativa: “O nome que não estava na lista”. Objeto relacionado: “Lápis de ponta achatada de Nao”.*"
+    ],
+    "genres": [
+      "documento",
+      "arquivo",
+      "romance-mosaico"
+    ],
+    "author": "registro ficcional atribuído a Nao Sakamoto",
+    "series": {
+      "id": "caderno-das-travessias",
+      "title": "Caderno das Travessias",
+      "position": 13
+    },
+    "related_entries": [
+      "2026-12-20-a-data-que-nao-assinou",
+      "2026-12-20-nota-de-consulta-do-resultado",
+      "2026-12-20-folha-de-espera-de-nao",
+      "2026-12-19-o-papel-que-voltou",
+      "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "2026-12-21-o-nome-que-nao-estava-na-lista",
+      "2026-12-21-lapis-de-ponta-achatada-de-nao"
+    ],
+    "editorial": {
+      "arc": "Caderno das Travessias",
+      "chronology": "30 de janeiro de 1922 · resultado da prova disponível; extensão de copista até sexta-feira",
+      "archive_status": "canon",
+      "point_of_view": "registro ficcional atribuído a Nao Sakamoto",
+      "unresolved": [
+        "A nota individual e a instituição não foram identificadas.",
+        "A extensão não constitui contratação permanente."
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-lapis-de-ponta-achatada-de-nao",
+    "title": "Lápis de ponta achatada de Nao",
+    "date": "21 de dezembro de 2026 · Otaru, janeiro de 1922",
+    "place": "Otaru, Hokkaido, Japão · escritório de carga sem endereço identificado",
+    "paragraphs": [
+      "# Lápis de ponta achatada de Nao",
+      "*Caderno das Travessias · Otaru, Hokkaido, Japão · janeiro de 1922*",
+      "**Categoria:** objeto de uso pessoal ligado à escrita  \n**Custódia:** Nao Sakamoto  \n**Descrição:** lápis usado para anotações e cópias; a ponta aparece achatada pelo uso, sem marca ou fabricante identificados  \n**Estado material:** descrito ficcionalmente; não existe reprodução nem exame físico",
+      "## Fatos estabelecidos",
+      "- Nao trabalha temporariamente como copista num escritório de carga próximo à zona portuária.\n- Usa escrita e cópia para tarefas profissionais e mantém anotações pessoais sobre a prova de escrituração.\n- Em 30 de janeiro, registra na folha reaproveitada que o resultado foi divulgado e seu nome não constava da lista de aprovados.",
+      "## Inferência limitada",
+      "O lápis é ferramenta de trabalho e registro, não símbolo oficial de sua avaliação. A ponta achatada pode decorrer do uso repetido; não há informação sobre técnica de afiação ou origem.",
+      "## Lacunas preservadas",
+      "Fabricante, comprimento, madeira, grafite, data de aquisição, destino após o término do serviço temporário e eventual uso em outras folhas.",
+      "## Limites canônicos",
+      "O objeto não possui propriedade sobrenatural, não comprova o resultado da prova e não se liga administrativamente à contestação do manifesto no cais. A ficha descreve um item ficcional, não um artefato histórico identificado.",
+      "*Entrada relacionada: “O nome que não estava na lista”. Documento relacionado: “Aviso de encerramento da consulta e extensão temporária”.*"
+    ],
+    "genres": [
+      "catalogo",
+      "arquivo",
+      "romance-mosaico"
+    ],
+    "author": "catálogo de objeto; fatos, inferências e lacunas separados",
+    "series": {
+      "id": "caderno-das-travessias",
+      "title": "Caderno das Travessias",
+      "position": 14
+    },
+    "related_entries": [
+      "2026-12-20-a-data-que-nao-assinou",
+      "2026-12-20-nota-de-consulta-do-resultado",
+      "2026-12-20-folha-de-espera-de-nao",
+      "2026-12-19-o-papel-que-voltou",
+      "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "2026-12-21-o-nome-que-nao-estava-na-lista",
+      "2026-12-21-aviso-de-encerramento-da-consulta"
+    ],
+    "editorial": {
+      "arc": "Caderno das Travessias",
+      "chronology": "30 de janeiro de 1922 · ficha do lápis de Nao, sem evento cronológico autônomo",
+      "archive_status": "canon",
+      "point_of_view": "catálogo de objeto; fatos, inferências e lacunas separados",
+      "unresolved": [
+        "Destino do lápis após o término do trabalho temporário desconhecido.",
+        "Fabricante e características materiais não estabelecidos."
+      ]
+    }
   }
 ]
