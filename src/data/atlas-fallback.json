@@ -434,13 +434,15 @@
         "Em 26 de janeiro de 1922, uma cópia da guia retorna ao escritório com assinatura de recebimento, mas sem rubrica de conferência. Nao registra a diferença num talão de ressalva; a validação do peso permanece pendente. Hideo mostra uma saudação escrita por sua própria mão, ainda não entregue e sem transcrição do nome da filha.",
         "Em 27 de janeiro de 1922, Hideo relata a Nao que leu em voz alta a saudação escrita para a filha. Ela pediu que repetisse a leitura e guardou a folha com o espaço do nome ainda em branco. O episódio é situado no escritório de carga não identificado; não estabelece o endereço da residência de Hideo.",
         "Em 28 de janeiro de 1922, Hideo busca a folha de saudação que Nao guardara temporariamente em envelope pardo. Nao devolve o papel; Hideo diz que tentará escrever outra folha. O episódio não transcreve o nome da filha nem confirma nova escrita ou entrega.",
-        "Em 29 de janeiro de 1922, Nao consulta o resultado da prova de escrituração num balcão administrativo não identificado. Informam que ainda não saiu e que pode voltar no dia seguinte. A narrativa não estabelece instituição, aprovação, reprovação ou prazo formal."
+        "Em 29 de janeiro de 1922, Nao consulta o resultado da prova de escrituração num balcão administrativo não identificado. Informam que ainda não saiu e que pode voltar no dia seguinte. A narrativa não estabelece instituição, aprovação, reprovação ou prazo formal.",
+        "Em 30 de janeiro de 1922, Nao consulta a lista da prova de escrituração e descobre que seu nome não consta dos aprovados. Kuroda permite que ela conclua o trabalho temporário de copista até sexta-feira; não há oferta de contratação permanente. A narrativa não identifica a instituição, a nota individual ou os critérios."
       ],
       "laws": [
         "Nenhuma lei sobrenatural, passagem entre domínios ou ocorrência extraordinária é estabelecida para este lugar.",
         "A narrativa não permite localizar o acidente num cais específico nem situar a barcaça num trecho exato do canal; a posição no mapa permanece simbólica.",
         "A nota doméstica atribuída a Hideo registra seu próprio relato; não é testemunho independente da conversa com a filha e não transcreve o nome pronunciado.",
-        "A custódia do envelope e da folha é temporária e humana. O catálogo não estabelece arquivo permanente, propriedade sobrenatural ou endereço específico."
+        "A custódia do envelope e da folha é temporária e humana. O catálogo não estabelece arquivo permanente, propriedade sobrenatural ou endereço específico.",
+        "O relato ficcional da lista não é certidão oficial nem reproduz a classificação. A extensão do serviço de copista não comprova contratação permanente."
       ],
       "inhabitants": [
         "Nao Sakamoto — funcionária de armazém portuário.",
@@ -525,6 +527,18 @@
         {
           "label": "Folha de espera de Nao",
           "route": "catalogo:2026-12-20-folha-de-espera-de-nao"
+        },
+        {
+          "label": "O nome que não estava na lista",
+          "route": "conto:2026-12-21-o-nome-que-nao-estava-na-lista"
+        },
+        {
+          "label": "Aviso de encerramento da consulta e extensão temporária",
+          "route": "documento:2026-12-21-aviso-de-encerramento-da-consulta"
+        },
+        {
+          "label": "Lápis de ponta achatada de Nao",
+          "route": "catalogo:2026-12-21-lapis-de-ponta-achatada-de-nao"
         }
       ],
       "source_entry_ids": [
@@ -544,7 +558,10 @@
         "2026-12-19-catalogo-envelope-e-folha-de-hideo",
         "2026-12-20-a-data-que-nao-assinou",
         "2026-12-20-nota-de-consulta-do-resultado",
-        "2026-12-20-folha-de-espera-de-nao"
+        "2026-12-20-folha-de-espera-de-nao",
+        "2026-12-21-o-nome-que-nao-estava-na-lista",
+        "2026-12-21-aviso-de-encerramento-da-consulta",
+        "2026-12-21-lapis-de-ponta-achatada-de-nao"
       ],
       "historical_sources": [
         {
