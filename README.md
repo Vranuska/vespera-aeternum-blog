@@ -77,3 +77,11 @@ O arquivo canônico contém 87 obras. *A costura que não apagou a primeira* e *
 - [Catálogo de custódia breve: envelope e folha de Hideo](arquivo/fragmentos/catalogo-envelope-e-folha-de-hideo.md) — ficha de objeto que distingue fatos, inferências e lacunas.
 
 As três entradas ocupam as posições editoriais 6–8 do Caderno das Travessias. A cronologia situa narrativa e documento em 28 de janeiro de 1922, em Otaru; a ficha descreve o objeto sem evento cronológico autônomo. O Atlas aprofunda a ficha existente da zona portuária de Otaru, sem endereço, cais ou coordenadas inventadas. A filha de Hideo permanece sem nome; nova folha e entrega continuam em aberto.
+
+
+## Ciclo editorial — 21 de dezembro de 2026: O nome que não estava na lista
+
+- [O nome que não estava na lista](https://github.com/Vranuska/vespera-aeternum/blob/main/arquivo/fragmentos/o-nome-que-nao-estava-na-lista.md) — Nao consulta o resultado em 30 de janeiro de 1922 e não consta da lista de aprovados. Kuroda lhe concede apenas quatro dias para concluir a cópia dos livros; a carta a Sōta fica pronta, ainda não enviada.
+- [Aviso de encerramento da consulta e extensão temporária](https://github.com/Vranuska/vespera-aeternum/blob/main/arquivo/fragmentos/aviso-de-encerramento-da-consulta.md) — registro ficcional que distingue o resultado da prova do serviço temporário e explicita os limites do documento.
+- [Lápis de ponta achatada de Nao](https://github.com/Vranuska/vespera-aeternum/blob/main/arquivo/fragmentos/lapis-de-ponta-achatada-de-nao.md) — ficha de objeto de escrita sem fabricante ou destino presumidos.
+- Atlas: atualização da ficha existente de Otaru; sem novo marcador, endereço ou coordenadas. O Volume I mantém 19 capítulos; cronologia e ordem editorial permanecem separadas.
