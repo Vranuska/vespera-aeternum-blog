@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -616,6 +616,38 @@
       "label": "29 de janeiro de 1922 · catálogo da folha informal de espera de Nao",
       "precision": "day",
       "after": "2026-12-20-nota-de-consulta-do-resultado"
+    },
+    {
+      "entry_id": "2026-12-21-o-nome-que-nao-estava-na-lista",
+      "title": "O nome que não estava na lista",
+      "time": "1922-01-30",
+      "label": "30 de janeiro de 1922 · Nao descobre que não consta da lista de aprovados; Kuroda oferece apenas quatro dias para concluir a cópia",
+      "precision": "day",
+      "after": "2026-12-20-a-data-que-nao-assinou"
+    },
+    {
+      "entry_id": "2026-12-21-aviso-de-encerramento-da-consulta",
+      "title": "Aviso de encerramento da consulta e extensão temporária",
+      "time": "1922-01-30",
+      "label": "30 de janeiro de 1922 · registro da divulgação do resultado e extensão temporária de copista; sem nota individual ou certidão oficial",
+      "precision": "day",
+      "after": "2026-12-21-o-nome-que-nao-estava-na-lista"
+    },
+    {
+      "entry_id": "2026-12-22-a-carta-que-nao-pediu-resposta",
+      "title": "A carta que não pediu resposta",
+      "time": "1922-01-31",
+      "label": "31 de janeiro de 1922 · Nao conclui o serviço temporário e envia uma carta a Sōta; entrega ainda não confirmada",
+      "precision": "day",
+      "after": "2026-12-22-a-carta-que-nao-pediu-resposta"
+    },
+    {
+      "entry_id": "2026-12-22-recibo-de-envio-para-hakodate",
+      "title": "Recibo de envio para Hakodate",
+      "time": "1922-01-31",
+      "label": "31 de janeiro de 1922 · apontamento ficcional do envio postal; não comprova entrega",
+      "precision": "day",
+      "after": "2026-12-22-a-carta-que-nao-pediu-resposta"
     }
   ],
   "unplaced_archive": [
@@ -870,6 +902,12 @@
       "title": "Catálogo de custódia breve: envelope e folha de Hideo",
       "publication_label": "19 de dezembro de 2026 · ficha de catálogo ficcional; Otaru, janeiro de 1922",
       "universe_chronology": "Objeto descrito em 1922-01-28; ficha editorial sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-22-catalogo-envelope-de-nao-para-hakodate",
+      "title": "Envelope de Nao para Hakodate",
+      "publication_label": "22 de dezembro de 2026 · ficha de catálogo ficcional do envelope de Nao",
+      "universe_chronology": "Objeto descrito em 1922-01-31; ficha editorial sem evento cronológico independente"
     }
   ],
   "continuity_notes": {
@@ -1676,22 +1714,14 @@
       "latest_cartographic_status": "Braga é uma cidade histórica documentada; a residência e a aula são ficcionais. O Atlas não fixa endereço, coordenadas ou percurso."
     },
     "reading_order_chapters": 19,
-    "chronology_items": 39,
-    "unplaced_items": 41,
+    "chronology_items": 60,
+    "unplaced_items": 42,
     "latest_place_id": "otaru-porto-de-otaru",
     "latest_linked_entries": [
-      "2026-12-20-a-data-que-nao-assinou",
-      "2026-12-20-nota-de-consulta-do-resultado",
-      "2026-12-20-folha-de-espera-de-nao"
+      "2026-12-22-a-carta-que-nao-pediu-resposta",
+      "2026-12-22-recibo-de-envio-para-hakodate",
+      "2026-12-22-catalogo-envelope-de-nao-para-hakodate"
     ],
-    "latest_cartographic_status": "Otaru permanece no marcador aproximado existente; consulta e papel informal não identificam prédio, balcão, rua ou coordenadas."
-  },
-  "latest_place_id": "otaru-porto-de-otaru",
-  "latest_linked_entries": [
-    "2026-12-21-o-nome-que-nao-estava-na-lista",
-    "2026-12-21-aviso-de-encerramento-da-consulta",
-    "2026-12-21-lapis-de-ponta-achatada-de-nao"
-  ],
-  "latest_cartographic_status": "Otaru permanece no marcador aproximado. Em 30/01/1922, Nao descobre que não consta da lista de aprovados e recebe apenas extensão de copista até sexta-feira; não se acrescentam endereço, prédio, rota ou coordenadas.",
-  "chronology_items": 41
+    "latest_cartographic_status": "Otaru permanece no marcador aproximado. Em 31/01/1922, Nao conclui o serviço temporário e envia carta a Sōta em Hakodate; entrega, leitura e resposta não confirmadas. Nenhum endereço ou percurso preciso é acrescentado."
+  }
 }
