@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-22",
   "title": "Atlas dos Domínios",
   "introduction": "Um mapa de lugares lembrados, visitados ou apenas mencionados. As fronteiras não são inventadas para preencher o papel: quando o manuscrito não descreve uma região, o Atlas registra a lacuna.",
   "map_image": {
@@ -435,14 +435,14 @@
         "Em 27 de janeiro de 1922, Hideo relata a Nao que leu em voz alta a saudação escrita para a filha. Ela pediu que repetisse a leitura e guardou a folha com o espaço do nome ainda em branco. O episódio é situado no escritório de carga não identificado; não estabelece o endereço da residência de Hideo.",
         "Em 28 de janeiro de 1922, Hideo busca a folha de saudação que Nao guardara temporariamente em envelope pardo. Nao devolve o papel; Hideo diz que tentará escrever outra folha. O episódio não transcreve o nome da filha nem confirma nova escrita ou entrega.",
         "Em 29 de janeiro de 1922, Nao consulta o resultado da prova de escrituração num balcão administrativo não identificado. Informam que ainda não saiu e que pode voltar no dia seguinte. A narrativa não estabelece instituição, aprovação, reprovação ou prazo formal.",
-        "Em 30 de janeiro de 1922, Nao consulta a lista da prova de escrituração e descobre que seu nome não consta dos aprovados. Kuroda permite que ela conclua o trabalho temporário de copista até sexta-feira; não há oferta de contratação permanente. A narrativa não identifica a instituição, a nota individual ou os critérios."
+        "Em 30 de janeiro de 1922, Nao descobre que não consta da lista de aprovados e recebe extensão temporária para concluir a cópia até sexta-feira. Em 31 de janeiro termina o serviço e envia carta a Sōta para um endereço provisório em Hakodate; o envio não comprova entrega ou resposta."
       ],
       "laws": [
         "Nenhuma lei sobrenatural, passagem entre domínios ou ocorrência extraordinária é estabelecida para este lugar.",
         "A narrativa não permite localizar o acidente num cais específico nem situar a barcaça num trecho exato do canal; a posição no mapa permanece simbólica.",
         "A nota doméstica atribuída a Hideo registra seu próprio relato; não é testemunho independente da conversa com a filha e não transcreve o nome pronunciado.",
         "A custódia do envelope e da folha é temporária e humana. O catálogo não estabelece arquivo permanente, propriedade sobrenatural ou endereço específico.",
-        "O relato ficcional da lista não é certidão oficial nem reproduz a classificação. A extensão do serviço de copista não comprova contratação permanente."
+        "A carta enviada por Nao em 31 de janeiro de 1922 não comprova que Sōta permaneça na hospedaria de Hakodate, que receba ou leia a correspondência. O Atlas não traça rota postal nem identifica endereço."
       ],
       "inhabitants": [
         "Nao Sakamoto — funcionária de armazém portuário.",
@@ -529,16 +529,16 @@
           "route": "catalogo:2026-12-20-folha-de-espera-de-nao"
         },
         {
-          "label": "O nome que não estava na lista",
-          "route": "conto:2026-12-21-o-nome-que-nao-estava-na-lista"
+          "label": "A carta que não pediu resposta",
+          "route": "conto:2026-12-22-a-carta-que-nao-pediu-resposta"
         },
         {
-          "label": "Aviso de encerramento da consulta e extensão temporária",
-          "route": "documento:2026-12-21-aviso-de-encerramento-da-consulta"
+          "label": "Recibo de envio para Hakodate",
+          "route": "documento:2026-12-22-recibo-de-envio-para-hakodate"
         },
         {
-          "label": "Lápis de ponta achatada de Nao",
-          "route": "catalogo:2026-12-21-lapis-de-ponta-achatada-de-nao"
+          "label": "Envelope de Nao para Hakodate",
+          "route": "conto:2026-12-22-catalogo-envelope-de-nao-para-hakodate"
         }
       ],
       "source_entry_ids": [
@@ -559,9 +559,9 @@
         "2026-12-20-a-data-que-nao-assinou",
         "2026-12-20-nota-de-consulta-do-resultado",
         "2026-12-20-folha-de-espera-de-nao",
-        "2026-12-21-o-nome-que-nao-estava-na-lista",
-        "2026-12-21-aviso-de-encerramento-da-consulta",
-        "2026-12-21-lapis-de-ponta-achatada-de-nao"
+        "2026-12-22-a-carta-que-nao-pediu-resposta",
+        "2026-12-22-recibo-de-envio-para-hakodate",
+        "2026-12-22-catalogo-envelope-de-nao-para-hakodate"
       ],
       "historical_sources": [
         {
