@@ -85,3 +85,8 @@ As três entradas ocupam as posições editoriais 6–8 do Caderno das Travessia
 - [Aviso de encerramento da consulta e extensão temporária](https://github.com/Vranuska/vespera-aeternum/blob/main/arquivo/fragmentos/aviso-de-encerramento-da-consulta.md) — registro ficcional que distingue o resultado da prova do serviço temporário e explicita os limites do documento.
 - [Lápis de ponta achatada de Nao](https://github.com/Vranuska/vespera-aeternum/blob/main/arquivo/fragmentos/lapis-de-ponta-achatada-de-nao.md) — ficha de objeto de escrita sem fabricante ou destino presumidos.
 - Atlas: atualização da ficha existente de Otaru; sem novo marcador, endereço ou coordenadas. O Volume I mantém 19 capítulos; cronologia e ordem editorial permanecem separadas.
+
+
+## Caderno das Travessias — atualização de 23 de dezembro de 2026
+
+O arquivo canônico contém 109 obras. *A caixa que não fechava* e *Nota de guarda da caixa de Nao* avançam a cronologia de Otaru para 1º de fevereiro de 1922, após o envio da carta a Sōta. A *Caixa de papéis de Nao Sakamoto* é uma ficha de catálogo, sem evento cronológico autônomo. O ciclo distingue o comprovante postal da cópia de carga e da folha de espera; entrega da carta, verificação do manifesto e nova decisão sobre a prova permanecem sem confirmação. A ficha existente da zona portuária de Otaru foi aprofundada sem novo marcador, endereço ou rota. O Volume I mantém seus 19 capítulos. A composição Reforged não foi alterada.
