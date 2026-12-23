@@ -178,4 +178,9 @@ export const WORK_META: Record<string, WorkMeta> = {
   "2026-12-03-a-palavra-que-nao-era-promessa": { genres: ["conto", "ficção literária", "romance-mosaico"], collection: M, themes: ["leitura", "promessas", "autonomia", "trabalho feminino", "memória material"], characters: ["cecilia-lobo", "marta"] },
   "2026-12-03-folha-de-leitura-de-cecilia": { genres: ["documento", "fragmento", "romance-mosaico"], collection: F, themes: ["documentos", "leitura", "testemunho", "memória material"], characters: ["cecilia-lobo", "marta"], author: "Cecília Lobo" },
 
+
+  "2026-12-23-a-caixa-que-nao-fechava": { genres: ["conto","ficção histórica","romance-mosaico"], collection: "Arquivo das Eras", themes: ["família","correspondência","custódia","prova e registro","vida doméstica","trabalho"], characters: ["Nao Sakamoto","mãe de Nao"], series: { id: "caderno-das-travessias", title: "Caderno das Travessias", position: 18 }, author: "Nao Sakamoto" },
+  "2026-12-23-nota-de-guarda-da-caixa-de-nao": { genres: ["documento","arquivo-das-eras"], collection: "Arquivo das Eras", themes: ["documentos","guarda doméstica","proveniência","limites documentais","família"], characters: ["Nao Sakamoto","mãe de Nao"], series: { id: "caderno-das-travessias", title: "Caderno das Travessias", position: 19 }, author: "Arquivo de Vespera Aeternum" },
+  "2026-12-23-catalogo-caixa-de-papeis-de-nao": { genres: ["catálogo","documento","arquivo-das-eras"], collection: "Arquivo das Eras", themes: ["memória material","custódia","papéis de trabalho","documentos"], characters: ["Nao Sakamoto"], series: { id: "caderno-das-travessias", title: "Caderno das Travessias", position: 20 }, author: "Arquivo de Vespera Aeternum" },
+
 };
