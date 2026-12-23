@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -648,6 +648,22 @@
       "label": "31 de janeiro de 1922 · apontamento ficcional do envio postal; não comprova entrega",
       "precision": "day",
       "after": "2026-12-22-a-carta-que-nao-pediu-resposta"
+    },
+    {
+      "entry_id": "2026-12-23-a-caixa-que-nao-fechava",
+      "title": "A caixa que não fechava",
+      "time": "1922-02-01",
+      "label": "1º de fevereiro de 1922 · Nao organiza os papéis após o fim do trabalho temporário e o envio da carta; a resposta e a conferência permanecem abertas",
+      "precision": "day",
+      "after": "2026-12-22-a-carta-que-nao-pediu-resposta"
+    },
+    {
+      "entry_id": "2026-12-23-nota-de-guarda-da-caixa-de-nao",
+      "title": "Nota de guarda da caixa de Nao",
+      "time": "1922-02-01",
+      "label": "1º de fevereiro de 1922 · apontamento doméstico de guarda posterior à narrativa",
+      "precision": "day",
+      "after": "2026-12-23-a-caixa-que-nao-fechava"
     }
   ],
   "unplaced_archive": [
@@ -914,6 +930,12 @@
       "title": "Lápis de ponta achatada de Nao",
       "publication_label": "21 de dezembro de 2026 · ficha de catálogo ficcional do lápis de Nao",
       "universe_chronology": "Objeto descrito em 1922-01-30; ficha editorial sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-23-catalogo-caixa-de-papeis-de-nao",
+      "title": "Caixa de papéis de Nao Sakamoto",
+      "publication_label": "23 de dezembro de 2026 · ficha de catálogo ficcional",
+      "universe_chronology": "Objeto descrito em 1922-02-01; ficha editorial sem evento cronológico independente"
     }
   ],
   "continuity_notes": {
@@ -950,7 +972,8 @@
       "costuras visíveis, reparos parciais e a diferença entre conservar uma marca e fingir que nada se rompeu",
       "consultas limitadas, capas e conteúdo; a diferença entre olhar um objeto e certificar sua integridade",
       "envelopes de guarda, folhas devolvidas e a diferença entre custódia temporária e arquivo permanente",
-      "datas anotadas sem assinatura; papéis de espera que não equivalem a decisões administrativas"
+      "datas anotadas sem assinatura; papéis de espera que não equivalem a decisões administrativas",
+      "caixas domésticas, papéis de natureza distinta e a diferença entre conservar um registro e encerrar o acontecimento"
     ],
     "open_threads": [
       {
@@ -1050,7 +1073,7 @@
           "2026-11-18-carta-de-nao-a-sota",
           "2026-11-18-o-primeiro-quarto-em-terra"
         ],
-        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação. Em 29 de janeiro, Nao consulta o resultado e recebe apenas a informação de que ainda não saiu; registra a espera numa folha informal. Não há resultado, instituição ou prazo formal.",
+        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação. Em 29 de janeiro, Nao consulta o resultado e recebe apenas a informação de que ainda não saiu; registra a espera numa folha informal. Não há resultado, instituição ou prazo formal. Em 31 de janeiro, Nao conclui o serviço temporário e envia a carta ao endereço provisório de Sōta em Hakodate; o comprovante registra envio pago, não entrega. Em 1º de fevereiro, Nao separa em caixa doméstica a folha informal da prova, o recibo postal e a cópia do manifesto cuja verificação ainda não foi confirmada. A mãe permanece sem nome; a caixa não é arquivo oficial. A carta, a prova e a conferência continuam sem resposta.",
         "reveal_plan": "Retomar uma consequência concreta da prova, da suspensão, da correspondência ou do trabalho temporário. Não usar o endereço de Sōta como promessa de retorno, não converter a experiência de copista em carreira permanente e não resolver a investigação por conveniência. A folha devolvida não resolve o fio; não inventar nome, reação da filha ou resultado da nova tentativa.",
         "editorial_sequence": [
           {
@@ -1082,6 +1105,21 @@
             "position": 6,
             "entry_id": "2026-12-20-folha-de-espera-de-nao",
             "reason": "O catálogo descreve a folha informal, sem convertê-la em documento oficial."
+          },
+          {
+            "position": 18,
+            "entry_id": "2026-12-23-a-caixa-que-nao-fechava",
+            "reason": "A narrativa acompanha Nao e a mãe no dia seguinte ao envio; a caixa organiza papéis distintos sem resolver a carta, a prova ou a conferência."
+          },
+          {
+            "position": 19,
+            "entry_id": "2026-12-23-nota-de-guarda-da-caixa-de-nao",
+            "reason": "O documento registra a custódia doméstica e discrimina envio, espera e cópia de carga, sem converter qualquer papel em certidão oficial."
+          },
+          {
+            "position": 20,
+            "entry_id": "2026-12-23-catalogo-caixa-de-papeis-de-nao",
+            "reason": "A ficha cataloga o recipiente e seus limites materiais; preserva lacunas e não cria propriedades sobrenaturais."
           }
         ]
       },
