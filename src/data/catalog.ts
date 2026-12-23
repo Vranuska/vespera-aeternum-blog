@@ -21,6 +21,7 @@ export const GENRES = [
   "ficção literária",
   "ficção histórica",
   "arquivo-das-eras",
+  "catálogo",
 ] as const;
 
 export const COLLECTIONS = [
