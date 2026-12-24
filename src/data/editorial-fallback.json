@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -664,6 +664,22 @@
       "label": "1º de fevereiro de 1922 · apontamento doméstico de guarda posterior à narrativa",
       "precision": "day",
       "after": "2026-12-23-a-caixa-que-nao-fechava"
+    },
+    {
+      "entry_id": "2026-12-24-a-linha-do-livro-de-hospedes",
+      "title": "A linha do livro de hóspedes",
+      "time": "1922-02-02",
+      "label": "2 de fevereiro de 1922 · Sōta renova a hospedagem em Hakodate e registra uma alternativa provisória para receber cartas; resposta à carta de Nao permanece desconhecida",
+      "precision": "day",
+      "after": "2026-12-23-a-caixa-que-nao-fechava"
+    },
+    {
+      "entry_id": "2026-12-24-apontamento-de-renovacao-e-custodia",
+      "title": "Apontamento de renovação e custódia de correspondência",
+      "time": "1922-02-02",
+      "label": "2 de fevereiro de 1922 · apontamento ficcional de renovação e custódia temporária posterior à narrativa",
+      "precision": "day",
+      "after": "2026-12-24-a-linha-do-livro-de-hospedes"
     }
   ],
   "unplaced_archive": [
@@ -936,6 +952,12 @@
       "title": "Caixa de papéis de Nao Sakamoto",
       "publication_label": "23 de dezembro de 2026 · ficha de catálogo ficcional",
       "universe_chronology": "Objeto descrito em 1922-02-01; ficha editorial sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-24-catalogo-livro-de-hospedes",
+      "title": "Livro de hóspedes e margem de correspondência",
+      "publication_label": "24 de dezembro de 2026 · ficha de catálogo ficcional do livro de hóspedes",
+      "universe_chronology": "Objeto descrito em 1922-02-02; ficha editorial sem evento cronológico independente"
     }
   ],
   "continuity_notes": {
@@ -973,7 +995,8 @@
       "consultas limitadas, capas e conteúdo; a diferença entre olhar um objeto e certificar sua integridade",
       "envelopes de guarda, folhas devolvidas e a diferença entre custódia temporária e arquivo permanente",
       "datas anotadas sem assinatura; papéis de espera que não equivalem a decisões administrativas",
-      "caixas domésticas, papéis de natureza distinta e a diferença entre conservar um registro e encerrar o acontecimento"
+      "caixas domésticas, papéis de natureza distinta e a diferença entre conservar um registro e encerrar o acontecimento",
+      "livros de hóspedes, margens de registro e endereços provisórios: uma carta pode esperar sem prometer que o destinatário permaneça"
     ],
     "open_threads": [
       {
@@ -1073,8 +1096,8 @@
           "2026-11-18-carta-de-nao-a-sota",
           "2026-11-18-o-primeiro-quarto-em-terra"
         ],
-        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação. Em 29 de janeiro, Nao consulta o resultado e recebe apenas a informação de que ainda não saiu; registra a espera numa folha informal. Não há resultado, instituição ou prazo formal. Em 31 de janeiro, Nao conclui o serviço temporário e envia a carta ao endereço provisório de Sōta em Hakodate; o comprovante registra envio pago, não entrega. Em 1º de fevereiro, Nao separa em caixa doméstica a folha informal da prova, o recibo postal e a cópia do manifesto cuja verificação ainda não foi confirmada. A mãe permanece sem nome; a caixa não é arquivo oficial. A carta, a prova e a conferência continuam sem resposta.",
-        "reveal_plan": "Retomar uma consequência concreta da prova, da suspensão, da correspondência ou do trabalho temporário. Não usar o endereço de Sōta como promessa de retorno, não converter a experiência de copista em carreira permanente e não resolver a investigação por conveniência. A folha devolvida não resolve o fio; não inventar nome, reação da filha ou resultado da nova tentativa.",
+        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação. Em 29 de janeiro, Nao consulta o resultado e recebe apenas a informação de que ainda não saiu; registra a espera numa folha informal. Não há resultado, instituição ou prazo formal. Em 31 de janeiro, Nao conclui o serviço temporário e envia a carta ao endereço provisório de Sōta em Hakodate; o comprovante registra envio pago, não entrega. Em 1º de fevereiro, Nao separa em caixa doméstica a folha informal da prova, o recibo postal e a cópia do manifesto cuja verificação ainda não foi confirmada. A mãe permanece sem nome; a caixa não é arquivo oficial. A carta, a prova e a conferência continuam sem resposta. Em 2 de fevereiro de 1922, Sōta renova a hospedagem em Hakodate por uma semana e a responsável aceita guardar cartas na gaveta da mesa enquanto ele estiver ali. Ele prepara uma informação para Nao, mas não a envia nesse dia. O agente do Kōei permanece sem nome e endereço completo; não há confirmação de recebimento da carta de 31 de janeiro.",
+        "reveal_plan": "Retomar a correspondência ou a partida de Sōta por consequência concreta. Não afirmar que a carta de 31/01 chegou, não transformar a hospedaria em endereço permanente, não inventar nome da responsável ou do agente, nem prometer retorno.",
         "editorial_sequence": [
           {
             "position": 6,
@@ -1120,6 +1143,21 @@
             "position": 20,
             "entry_id": "2026-12-23-catalogo-caixa-de-papeis-de-nao",
             "reason": "A ficha cataloga o recipiente e seus limites materiais; preserva lacunas e não cria propriedades sobrenaturais."
+          },
+          {
+            "position": 21,
+            "entry_id": "2026-12-24-a-linha-do-livro-de-hospedes",
+            "reason": "A narrativa desloca o foco para Sōta em Hakodate: ele renova a estadia e tenta estabelecer uma custódia provisória de cartas sem confirmar recebimento da nova correspondência."
+          },
+          {
+            "position": 22,
+            "entry_id": "2026-12-24-apontamento-de-renovacao-e-custodia",
+            "reason": "O apontamento documenta pagamento e instrução informal de guarda, distinguindo permanência temporária de endereço estável."
+          },
+          {
+            "position": 23,
+            "entry_id": "2026-12-24-catalogo-livro-de-hospedes",
+            "reason": "O catálogo registra o livro de hóspedes e os limites da margem de correspondência, sem criar serviço postal ou residência permanente."
           }
         ]
       },
