@@ -28,7 +28,7 @@ describe("Arquivo e ordem editorial", () => {
   });
   it("usa cópia fiel de segurança em erro remoto", async () => {
     const works = await loadWorks(async () => { throw new Error("offline"); });
-    expect(works).toHaveLength(109);
+    expect(works).toHaveLength(118);
     expect(works.some((work) => work.id === "2026-12-07-a-mesa-para-quem-chegou")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-07-verso-da-fotografia-do-turno")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-09-a-rubrica-de-recebimento")).toBe(true);
@@ -44,6 +44,11 @@ describe("Arquivo e ordem editorial", () => {
     expect(works.some((work) => work.id === "2026-12-23-a-caixa-que-nao-fechava")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-23-nota-de-guarda-da-caixa-de-nao")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-23-catalogo-caixa-de-papeis-de-nao")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-24-a-linha-do-livro-de-hospedes")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-25-carta-que-saiu-de-hakodate")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-26-a-bota-fora-do-caminho")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-26-nota-domestica-mudanca-da-bota")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-26-catalogo-bota-de-sota")).toBe(true);
     expect(works.some((work) => work.id === "2026-10-15-a-colher-que-me-venceu")).toBe(true);
     expect(works.every(w => w.source === "fallback")).toBe(true);
   });
