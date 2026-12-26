@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-26",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -680,6 +680,38 @@
       "label": "2 de fevereiro de 1922 · apontamento ficcional de renovação e custódia temporária posterior à narrativa",
       "precision": "day",
       "after": "2026-12-24-a-linha-do-livro-de-hospedes"
+    },
+    {
+      "entry_id": "2026-12-25-carta-que-saiu-de-hakodate",
+      "title": "A carta que saiu de Hakodate",
+      "time": "1922-02-03",
+      "label": "3 de fevereiro de 1922 · Sōta corrige a primeira folha, copia o endereço de Nao e entrega a carta ao correio; a chegada permanece desconhecida",
+      "precision": "day",
+      "after": "2026-12-24-a-linha-do-livro-de-hospedes"
+    },
+    {
+      "entry_id": "2026-12-25-comprovante-postagem-sota-nao",
+      "title": "Comprovante de postagem — carta de Sōta a Nao",
+      "time": "1922-02-03",
+      "label": "3 de fevereiro de 1922 · apontamento ficcional da postagem; não comprova entrega ou leitura",
+      "precision": "day",
+      "after": "2026-12-25-carta-que-saiu-de-hakodate"
+    },
+    {
+      "entry_id": "2026-12-26-a-bota-fora-do-caminho",
+      "title": "A bota fora do caminho",
+      "time": "1922-02-04",
+      "label": "4 de fevereiro de 1922 · Nao e a mãe mudam de lugar a bota atribuída a Sōta; a casa reorganiza a passagem sem resolver a ausência",
+      "precision": "day",
+      "after": "2026-12-25-carta-que-saiu-de-hakodate"
+    },
+    {
+      "entry_id": "2026-12-26-nota-domestica-mudanca-da-bota",
+      "title": "Nota doméstica sobre a mudança da bota",
+      "time": "1922-02-04",
+      "label": "4 de fevereiro de 1922 · apontamento doméstico posterior à mudança; não é inventário oficial",
+      "precision": "day",
+      "after": "2026-12-26-a-bota-fora-do-caminho"
     }
   ],
   "unplaced_archive": [
@@ -958,6 +990,18 @@
       "title": "Livro de hóspedes e margem de correspondência",
       "publication_label": "24 de dezembro de 2026 · ficha de catálogo ficcional do livro de hóspedes",
       "universe_chronology": "Objeto descrito em 1922-02-02; ficha editorial sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-25-envelope-otaru-catalogo",
+      "title": "Envelope de Otaru — carta postada em Hakodate",
+      "publication_label": "25 de dezembro de 2026 · ficha de catálogo ficcional do envelope de Sōta",
+      "universe_chronology": "Objeto descrito em 1922-02-03; ficha editorial sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-26-catalogo-bota-de-sota",
+      "title": "Bota deixada junto à entrada",
+      "publication_label": "26 de dezembro de 2026 · ficha de catálogo ficcional da bota atribuída a Sōta",
+      "universe_chronology": "Objeto doméstico descrito em 1922-02-04; ficha editorial sem evento cronológico independente"
     }
   ],
   "continuity_notes": {
@@ -996,7 +1040,8 @@
       "envelopes de guarda, folhas devolvidas e a diferença entre custódia temporária e arquivo permanente",
       "datas anotadas sem assinatura; papéis de espera que não equivalem a decisões administrativas",
       "caixas domésticas, papéis de natureza distinta e a diferença entre conservar um registro e encerrar o acontecimento",
-      "livros de hóspedes, margens de registro e endereços provisórios: uma carta pode esperar sem prometer que o destinatário permaneça"
+      "livros de hóspedes, margens de registro e endereços provisórios: uma carta pode esperar sem prometer que o destinatário permaneça",
+      "correspondência em trânsito e objetos deixados à entrada; a casa reorganiza a espera sem encerrar a ausência"
     ],
     "open_threads": [
       {
@@ -1096,7 +1141,7 @@
           "2026-11-18-carta-de-nao-a-sota",
           "2026-11-18-o-primeiro-quarto-em-terra"
         ],
-        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação. Em 29 de janeiro, Nao consulta o resultado e recebe apenas a informação de que ainda não saiu; registra a espera numa folha informal. Não há resultado, instituição ou prazo formal. Em 31 de janeiro, Nao conclui o serviço temporário e envia a carta ao endereço provisório de Sōta em Hakodate; o comprovante registra envio pago, não entrega. Em 1º de fevereiro, Nao separa em caixa doméstica a folha informal da prova, o recibo postal e a cópia do manifesto cuja verificação ainda não foi confirmada. A mãe permanece sem nome; a caixa não é arquivo oficial. A carta, a prova e a conferência continuam sem resposta. Em 2 de fevereiro de 1922, Sōta renova a hospedagem em Hakodate por uma semana e a responsável aceita guardar cartas na gaveta da mesa enquanto ele estiver ali. Ele prepara uma informação para Nao, mas não a envia nesse dia. O agente do Kōei permanece sem nome e endereço completo; não há confirmação de recebimento da carta de 31 de janeiro.",
+        "note": "Nao fez a prova de escrituração em 2 de janeiro de 1922, mas o resultado não saiu até a carta de 5 de janeiro. A suspensão no porto de Otaru continua sem resposta. Sōta tem um endereço temporário em Hakodate, válido enquanto pagar a hospedaria; a próxima viagem e o paradeiro do pai permanecem desconhecidos. Em 23 de janeiro de 1922, Nao inicia uma experiência de duas semanas como copista num escritório de carga não identificado; o trabalho não encerra a suspensão anterior nem substitui o resultado ainda desconhecido da prova. Em 28 de janeiro, Hideo recebe de volta a folha que Nao guardara temporariamente dentro de envelope pardo; diz que tentará escrever outra, mas nova escrita e entrega permanecem sem confirmação. Em 29 de janeiro, Nao consulta o resultado e recebe apenas a informação de que ainda não saiu; registra a espera numa folha informal. Não há resultado, instituição ou prazo formal. Em 31 de janeiro, Nao conclui o serviço temporário e envia a carta ao endereço provisório de Sōta em Hakodate; o comprovante registra envio pago, não entrega. Em 1º de fevereiro, Nao separa em caixa doméstica a folha informal da prova, o recibo postal e a cópia do manifesto cuja verificação ainda não foi confirmada. A mãe permanece sem nome; a caixa não é arquivo oficial. A carta, a prova e a conferência continuam sem resposta. Em 2 de fevereiro de 1922, Sōta renova a hospedagem em Hakodate por uma semana e a responsável aceita guardar cartas na gaveta da mesa enquanto ele estiver ali. Ele prepara uma informação para Nao, mas não a envia nesse dia. O agente do Kōei permanece sem nome e endereço completo; não há confirmação de recebimento da carta de 31 de janeiro. Em 3 de fevereiro de 1922, Sōta envia uma carta de Hakodate ao endereço de Nao em Otaru; o apontamento comprova a postagem ficcional, não a chegada. Em 4 de fevereiro, Nao e a mãe mudam a bota atribuída a Sōta da entrada para uma prateleira baixa; ela não é a bota conservada após o desaparecimento do pai. Nao ainda desconhece a postagem de 3 de fevereiro.",
         "reveal_plan": "Retomar a correspondência ou a partida de Sōta por consequência concreta. Não afirmar que a carta de 31/01 chegou, não transformar a hospedaria em endereço permanente, não inventar nome da responsável ou do agente, nem prometer retorno.",
         "editorial_sequence": [
           {
@@ -1158,6 +1203,36 @@
             "position": 23,
             "entry_id": "2026-12-24-catalogo-livro-de-hospedes",
             "reason": "O catálogo registra o livro de hóspedes e os limites da margem de correspondência, sem criar serviço postal ou residência permanente."
+          },
+          {
+            "position": 24,
+            "entry_id": "2026-12-25-carta-que-saiu-de-hakodate",
+            "reason": "Sōta abandona a folha que dependia da hospedaria, copia o endereço de Nao e posta outra carta; o envio não confirma chegada."
+          },
+          {
+            "position": 25,
+            "entry_id": "2026-12-25-comprovante-postagem-sota-nao",
+            "reason": "O documento registra a postagem e discrimina o que não se pode concluir sobre entrega, leitura ou permanência."
+          },
+          {
+            "position": 26,
+            "entry_id": "2026-12-25-envelope-otaru-catalogo",
+            "reason": "O catálogo descreve o envelope em trânsito sem inventar selo, rota, tarifa ou data de chegada."
+          },
+          {
+            "position": 27,
+            "entry_id": "2026-12-26-a-bota-fora-do-caminho",
+            "reason": "O foco retorna a Otaru: Nao e a mãe mudam a bota de Sōta de lugar, um gesto doméstico que não encerra a ausência nem pressupõe notícia da carta."
+          },
+          {
+            "position": 28,
+            "entry_id": "2026-12-26-nota-domestica-mudanca-da-bota",
+            "reason": "A nota doméstica registra a mudança e distingue a bota de Sōta daquela conservada após o desaparecimento do pai."
+          },
+          {
+            "position": 29,
+            "entry_id": "2026-12-26-catalogo-bota-de-sota",
+            "reason": "O catálogo fixa a atribuição familiar e as lacunas materiais da bota, sem convertê-la em prova de retorno."
           }
         ]
       },
@@ -1713,7 +1788,7 @@
     "react_portal": {
       "route": "src/routes/index.tsx",
       "source": "editorial/indice-romance-mosaico.json → src/lib/editorial.ts → src/components/vespera/Constellation.tsx",
-      "status": "O portal React mantém a composição Reforged aprovada. O arquivo canônico contém 81 obras, 40 registros cronológicos, 41 sem posição cronológica e 19 capítulos aprovados. Vozes de Barracas agora possui seis posições editoriais, separadas da cronologia do universo.",
+      "status": "O portal React mantém a composição Reforged aprovada. O arquivo canônico contém 118 obras, 70 registros cronológicos, 48 sem posição cronológica e 19 capítulos aprovados. O Caderno das Travessias chega à posição editorial 29; os ciclos de 25 e 26 de dezembro estão integrados, com a cronologia separada da ordem de leitura.",
       "features": [
         "hero Reforged preservado",
         "anéis lentos e frase central",
@@ -1737,11 +1812,13 @@
         "O retorno adulto da menina do sapato vermelho é narrado pela filha; a folha do caderno azul registra duas figuras e deixa o trajeto sem representação. A data, a identidade nominal da filha e o motivo do choro continuam em aberto.",
         "Cecília Lobo em Braga: A palavra que não era promessa → Folha de leitura de Cecília Lobo; sequência lateral de 9 de janeiro de 1899, posterior à venda do exemplar de Só, sem atribuir autoria ou cumprimento à frase trazida por Marta.",
         "Caderno das Travessias: O peso da margem vermelha → Nota de guarda da folha de Hideo; 24 de janeiro de 1922, Otaru. A narrativa avança a custódia da folha e registra uma divergência de peso sem rubrica; não resolve a suspensão profissional de Nao.",
-        "Vozes de Barracas: O envelope que não tocou a fotografia → Envelope de guarda da fotografia do turno; 6/10/1997. Elena adia a reprodução e guarda a imagem em invólucro doméstico; a decisão não data a fotografia nem identifica a chamada sem mensagem."
+        "Vozes de Barracas: O envelope que não tocou a fotografia → Envelope de guarda da fotografia do turno; 6/10/1997. Elena adia a reprodução e guarda a imagem em invólucro doméstico; a decisão não data a fotografia nem identifica a chamada sem mensagem.",
+        "Caderno das Travessias: A carta que saiu de Hakodate → Comprovante de postagem → Envelope de Otaru; 3/02/1922. A postagem está registrada, mas chegada e leitura permanecem desconhecidas.",
+        "Caderno das Travessias: A bota fora do caminho → Nota doméstica sobre a mudança da bota → Bota deixada junto à entrada; 4/02/1922. A bota atribuída a Sōta é distinguida daquela conservada após o desaparecimento do pai."
       ],
       "reading_order_chapters": 19,
-      "chronology_items": 40,
-      "unplaced_items": 41
+      "chronology_items": 70,
+      "unplaced_items": 48
     },
     "react_atlas": {
       "route": "src/routes/atlas.tsx",
@@ -1796,8 +1873,8 @@
       "latest_cartographic_status": "Braga é uma cidade histórica documentada; a residência e a aula são ficcionais. O Atlas não fixa endereço, coordenadas ou percurso."
     },
     "reading_order_chapters": 19,
-    "chronology_items": 62,
-    "unplaced_items": 44,
+    "chronology_items": 70,
+    "unplaced_items": 48,
     "latest_place_id": "otaru-porto-de-otaru",
     "latest_linked_entries": [
       "2026-12-22-a-carta-que-nao-pediu-resposta",
