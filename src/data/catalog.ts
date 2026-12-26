@@ -22,6 +22,9 @@ export const GENRES = [
   "ficção histórica",
   "arquivo-das-eras",
   "catálogo",
+  "narrativa",
+  "arquivo ficcional",
+  "objeto",
 ] as const;
 
 export const COLLECTIONS = [
@@ -33,6 +36,7 @@ export const COLLECTIONS = [
   "Fragmentos da Casa",
   "Ciclo das Inacabadas",
   "Arquivo das Eras",
+  "Caderno das Travessias",
   "A primeira saída",
 ] as const;
 
@@ -83,6 +87,7 @@ export const THEMES = [
   "couro",
   "escassez",
   "memória material",
+  "objetos e memória",
   "trabalho feminino",
   "negociação",
   "música",
