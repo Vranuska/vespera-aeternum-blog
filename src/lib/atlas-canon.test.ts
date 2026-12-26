@@ -64,6 +64,18 @@ describe("atlasPlaceLocation", () => {
       "2026-12-09-talao-de-ressalva",
       "2026-12-10-o-nome-dito-em-voz-alta",
       "2026-12-10-nota-de-guarda-da-saudacao-de-hideo",
+      "2026-12-19-o-papel-que-voltou",
+      "2026-12-19-envelope-de-guarda-do-papel-devolvido",
+      "2026-12-19-catalogo-envelope-e-folha-de-hideo",
+      "2026-12-20-a-data-que-nao-assinou",
+      "2026-12-20-nota-de-consulta-do-resultado",
+      "2026-12-20-folha-de-espera-de-nao",
+      "2026-12-22-a-carta-que-nao-pediu-resposta",
+      "2026-12-22-recibo-de-envio-para-hakodate",
+      "2026-12-22-catalogo-envelope-de-nao-para-hakodate",
+      "2026-12-23-a-caixa-que-nao-fechava",
+      "2026-12-23-nota-de-guarda-da-caixa-de-nao",
+      "2026-12-23-catalogo-caixa-de-papeis-de-nao",
     ]);
     expect(place.historicalSources?.map((source) => source.url)).toEqual(
       expect.arrayContaining([
