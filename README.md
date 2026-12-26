@@ -95,3 +95,8 @@ O arquivo canônico contém 109 obras. *A caixa que não fechava* e *Nota de gua
 ## Caderno das Travessias — atualização de 24 de dezembro de 2026
 
 O arquivo canônico agora contém 112 obras. *A linha do livro de hóspedes*, *Apontamento de renovação e custódia de correspondência* e *Livro de hóspedes e margem de correspondência* ocupam as posições editoriais 21–23 do Caderno das Travessias e acrescentam dois registros cronológicos em 2 de fevereiro de 1922, em Hakodate. Sōta renova a hospedagem por uma semana e prepara, mas não envia nesse dia, uma informação de endereço provisório a Nao. A hospedaria e o agente do Kōei permanecem sem nome ou endereço completo; recebimento da carta de 31 de janeiro não confirmado. Os fallbacks de entradas e índice editorial foram sincronizados. O Atlas não recebe novo marcador: a ficha de Hakodate já registra o porto, enquanto a hospedaria permanece sem endereço identificado. A composição Reforged não foi alterada. Build, testes, deploy e inspeção visual pública ainda dependem de confirmação independente.
+
+
+## Caderno das Travessias — atualização de 26 de dezembro de 2026
+
+O arquivo canônico contém 118 obras: 70 registros cronológicos, 48 sem posição cronológica e 19 capítulos aprovados do Volume I. O ciclo de 25 de dezembro, A carta que saiu de Hakodate, foi integrado ao leitor e ao índice depois da conferência de sua postagem. O ciclo de 26 de dezembro, A bota fora do caminho, acompanha Nao e a mãe em Otaru no dia seguinte; a nota doméstica e o catálogo distinguem a bota atribuída a Sōta daquela conservada após o desaparecimento do pai. A carta postada em Hakodate ainda não tem chegada confirmada. A composição Reforged permanece inalterada.
