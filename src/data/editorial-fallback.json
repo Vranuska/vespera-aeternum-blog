@@ -1719,7 +1719,7 @@
     "data_file": "entries.json",
     "visual_page": "index.html#diarios",
     "archive_copy": "arquivo/ciclo-das-inacabadas/a-balanca-de-dois-pratos-v1.md",
-    "note": "Os 19 capítulos do Volume I integram o leitor visual por meio de entries.json e da ordem editorial/cronologia. A página principal carrega entries.json dinamicamente; a constelação usa universe_chronology como mapa independente e preserva a leitura convencional. A rotina Pages ainda dispara uma execução Jekyll dinâmica após commits no repositório. O workflow React espera o término dessa execução antes de publicar seu artefato; a mudança da origem Pages para GitHub Actions permanece pendente de configuração administrativa.",
+    "note": "Os 19 capítulos do Volume I integram o leitor visual por meio de entries.json e da ordem editorial/cronologia. A página principal carrega entries.json dinamicamente; a constelação usa universe_chronology como mapa independente e preserva a leitura convencional. A rotina Pages ainda dispara uma execução Jekyll dinâmica após commits no repositório. O workflow React espera o término dessa execução antes de publicar seu artefato; a mudança da origem Pages para GitHub Actions permanece pendente de configuração administrativa. O histórico de versões e as notas marginais opcionais de Véspera já estão documentados em AGENTS.md e README, mas ainda não foram implementados visualmente no leitor React.",
     "portal": {
       "route": "index.html#constelacao",
       "source": "editorial/indice-romance-mosaico.json → universe_chronology",
@@ -1741,7 +1741,13 @@
       "behavior": "Pontos interativos por era; inscrições reveladas por cursor ou foco; páginas de cada ano agrupadas por mês; acesso alternativo por botões para toque e teclado. O índice tradicional de todos os diários permanece disponível.",
       "status": "A Constelação reúne as eras documentadas de 1886 a 1998, incluindo a passagem de Cecília por Braga em 1899; os ciclos independentes permanecem fora dos 19 capítulos do Volume I."
     },
-    "pending_sections": [],
+    "pending_sections": [
+      {
+        "name": "Histórico de versões e notas marginais de Véspera",
+        "status": "requisito editorial documentado; renderização no leitor pendente",
+        "reason": "O índice principal deve exibir somente a versão atual; o rodapé de cada obra versionada deve abrir páginas integrais das edições anteriores. Uma nota marginal opcional de Véspera pode registrar lembrança divergente e escolher a versão mais coerente, sem substituir prova nem apagar versões."
+      }
+    ],
     "implemented_sections": [
       {
         "name": "Bestiário",
