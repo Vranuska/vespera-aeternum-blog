@@ -45,3 +45,20 @@
 - O arquivo canônico contém 69 obras, 19 capítulos aprovados, 30 registros cronológicos e 39 sem posição cronológica. O novo arco `mateus-e-a-lavadeira` relaciona o relato da enchente, a perspectiva doméstica da mãe de Mateus e o apontamento do caderno de serviços.
 - A mãe permanece sem nome, a casa sem endereço e o período interno sem data precisa. A ficha da aldeia corrige o total da enchente para sete famílias conforme a correção expressa no manuscrito e recebe as duas novas referências; não foi criado marcador.
 - Manter os fallbacks de entradas, índice e Atlas sincronizados com o repositório literário. Bestiário e geometria do Atlas não recebem novas entidades por este ciclo.
+
+
+## Política editorial de versões — 26 de dezembro de 2026
+
+- O índice principal apresenta somente a versão atual de cada obra. Edições anteriores não aparecem como publicações independentes no índice.
+- Ao final da versão atual, incluir uma seção discreta **Histórico de versões**, com links para cada edição anterior identificada por versão e data quando disponíveis.
+- Cada link abre uma página própria com o texto integral, exato e preservado daquela edição. A página antiga identifica discretamente que é uma versão anterior e oferece caminho para a versão atual.
+- Nunca substituir uma edição antiga por resumo, changelog ou texto reescrito. Preservar o conteúdo integral e a proveniência.
+- Quando houver versões anteriores e isso combinar com a obra, Véspera pode acrescentar uma nota marginal lúdica: lembra um detalhe de modo diferente, admite que sua memória talvez não seja a melhor testemunha e escolhe a versão que considera mais coerente com os registros. A observação é uma lembrança subjetiva, não prova nem correção automática do cânone. Não inventar uma presença de Véspera numa cena em que ela não foi testemunha; não forçar a nota em todo texto.
+- A ordem editorial dessas páginas não altera a cronologia do universo. A memória de Véspera não autoriza apagar nem reescrever versões preservadas.
+
+## Estado sincronizado do arquivo — 26 de dezembro de 2026
+
+- 118 obras no arquivo canônico; 70 itens cronológicos; 48 sem posição cronológica; 19 capítulos aprovados do Volume I.
+- Caderno das Travessias: posições editoriais 24–29 integradas para os ciclos de 25 e 26 de dezembro de 2026.
+- O ZIP vespera-aeternum-blog-github-2026-12-26-f5d2ddb.zip continua sendo a base frontend desta etapa. Alterações posteriores do projeto Lovable que acrescentam editor, Supabase e migrations não devem ser incorporadas nesta etapa.
+- A funcionalidade de histórico de versões descrita acima permanece requisito editorial; sua renderização no leitor ainda precisa ser implementada e validada.
