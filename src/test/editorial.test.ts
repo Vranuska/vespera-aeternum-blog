@@ -68,7 +68,7 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(41);
+    expect(outside).toHaveLength(48);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
     expect(outside).toContain("2026-12-01-a-altura-das-camisas");
@@ -146,6 +146,24 @@ describe("Índice editorial", () => {
     const arc = fallback.continuity_notes.secondary_arcs.find((item) => item.id === "eithne-family-traveler");
     expect(arc?.editorial_sequence.map((item) => item.entry_id)).toEqual([story, document]);
     expect(arc?.seeded_in).toContain("bestiario-eithne-v1");
+  });
+  it("mantém os ciclos de 25 e 26 de dezembro em ordem editorial própria", () => {
+    const thread = fallback.continuity_notes.open_threads.find((item) => item.key === "nao-sota-address");
+    expect(thread?.editorial_sequence.filter((item) => item.position >= 24).map((item) => item.entry_id)).toEqual([
+      "2026-12-25-carta-que-saiu-de-hakodate",
+      "2026-12-25-comprovante-postagem-sota-nao",
+      "2026-12-25-envelope-otaru-catalogo",
+      "2026-12-26-a-bota-fora-do-caminho",
+      "2026-12-26-nota-domestica-mudanca-da-bota",
+      "2026-12-26-catalogo-bota-de-sota",
+    ]);
+    expect(index.chapters.some((item) => item.entry_id.startsWith("2026-12-25-") || item.entry_id.startsWith("2026-12-26-"))).toBe(false);
+    expect(index.chronology.find((item) => item.entry_id === "2026-12-25-carta-que-saiu-de-hakodate")?.time).toBe("1922-02-03");
+    expect(index.chronology.find((item) => item.entry_id === "2026-12-26-a-bota-fora-do-caminho")?.time).toBe("1922-02-04");
+    expect(index.unplaced.map((item) => item.entry_id)).toEqual(expect.arrayContaining([
+      "2026-12-25-envelope-otaru-catalogo",
+      "2026-12-26-catalogo-bota-de-sota",
+    ]));
   });
   it("ignora IDs ausentes em entries.json e os reporta", () => {
     const known = new Set([...allIds].filter((id) => id !== "2026-10-26-a-costura-invisivel"));
