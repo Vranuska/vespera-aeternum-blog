@@ -100,3 +100,8 @@ O arquivo canônico agora contém 112 obras. *A linha do livro de hóspedes*, *A
 ## Caderno das Travessias — atualização de 26 de dezembro de 2026
 
 O arquivo canônico contém 118 obras: 70 registros cronológicos, 48 sem posição cronológica e 19 capítulos aprovados do Volume I. O ciclo de 25 de dezembro, A carta que saiu de Hakodate, foi integrado ao leitor e ao índice depois da conferência de sua postagem. O ciclo de 26 de dezembro, A bota fora do caminho, acompanha Nao e a mãe em Otaru no dia seguinte; a nota doméstica e o catálogo distinguem a bota atribuída a Sōta daquela conservada após o desaparecimento do pai. A carta postada em Hakodate ainda não tem chegada confirmada. A composição Reforged permanece inalterada.
+
+
+## Caderno das Travessias — atualização de 27 de dezembro de 2026
+
+O arquivo canônico contém 121 obras: 73 com posição cronológica e 48 sem posição cronológica. *A carta que chegou a Otaru*, *Registro doméstico de recebimento de carta* e *Envelope recebido por Nao Sakamoto* avançam a correspondência entre Nao e Sōta até 5 de fevereiro de 1922. A entrega e a leitura da carta estão estabelecidas no relato; o percurso postal, o endereço completo e o retorno de Sōta permanecem desconhecidos. Nao ainda não responde. O Volume I continua com 19 capítulos. A composição Reforged não foi alterada.
