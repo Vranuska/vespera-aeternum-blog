@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -1888,5 +1888,10 @@
       "2026-12-22-catalogo-envelope-de-nao-para-hakodate"
     ],
     "latest_cartographic_status": "Otaru permanece no marcador aproximado. Em 31/01/1922, Nao conclui o serviço temporário e envia carta a Sōta em Hakodate; entrega, leitura e resposta não confirmadas. Nenhum endereço ou percurso preciso é acrescentado."
-  }
+  },
+  "cycles": [
+    "Caderno das Travessias: A carta que chegou a Otaru → Registro doméstico de recebimento de carta → Envelope recebido por Nao Sakamoto; 5/02/1922. A carta de Sōta chega e é lida; confirma contato, não regresso. Nao ainda não responde. O envelope é catalogado sem inventar rota postal, remetente postal independente ou endereço completo."
+  ],
+  "chronology_items": 73,
+  "unplaced_items": 48
 }
