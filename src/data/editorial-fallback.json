@@ -712,6 +712,22 @@
       "label": "4 de fevereiro de 1922 · apontamento doméstico posterior à mudança; não é inventário oficial",
       "precision": "day",
       "after": "2026-12-26-a-bota-fora-do-caminho"
+    },
+    {
+      "entry_id": "2026-12-27-a-carta-que-chegou-a-otaru",
+      "title": "A carta que chegou a Otaru",
+      "time": "1922-02-05",
+      "label": "5 de fevereiro de 1922 · Nao recebe e lê a carta de Sōta; a correspondência confirma contato, não regresso",
+      "precision": "day",
+      "after": "2026-12-26-a-bota-fora-do-caminho"
+    },
+    {
+      "entry_id": "2026-12-27-registro-de-recebimento-da-carta-de-sota",
+      "title": "Registro doméstico de recebimento de carta",
+      "time": "1922-02-05",
+      "label": "5 de fevereiro de 1922 · registro doméstico de entrega e leitura; não identifica o serviço ou o percurso",
+      "precision": "day",
+      "after": "2026-12-27-a-carta-que-chegou-a-otaru"
     }
   ],
   "unplaced_archive": [
@@ -1002,6 +1018,12 @@
       "title": "Bota deixada junto à entrada",
       "publication_label": "26 de dezembro de 2026 · ficha de catálogo ficcional da bota atribuída a Sōta",
       "universe_chronology": "Objeto doméstico descrito em 1922-02-04; ficha editorial sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-27-catalogo-envelope-recebido-por-nao",
+      "title": "Envelope recebido por Nao Sakamoto",
+      "publication_label": "27 de dezembro de 2026 · ficha de catálogo ficcional do envelope recebido",
+      "universe_chronology": "Objeto descrito em 1922-02-05; ficha editorial sem evento cronológico independente"
     }
   ],
   "continuity_notes": {
@@ -1892,6 +1914,6 @@
   "cycles": [
     "Caderno das Travessias: A carta que chegou a Otaru → Registro doméstico de recebimento de carta → Envelope recebido por Nao Sakamoto; 5/02/1922. A carta de Sōta chega e é lida; confirma contato, não regresso. Nao ainda não responde. O envelope é catalogado sem inventar rota postal, remetente postal independente ou endereço completo."
   ],
-  "chronology_items": 73,
-  "unplaced_items": 48
+  "chronology_items": 72,
+  "unplaced_items": 49
 }
