@@ -105,3 +105,8 @@ O arquivo canônico contém 118 obras: 70 registros cronológicos, 48 sem posiç
 ## Caderno das Travessias — atualização de 27 de dezembro de 2026
 
 O arquivo canônico contém 121 obras: 72 com posição cronológica e 49 sem posição cronológica. *A carta que chegou a Otaru*, *Registro doméstico de recebimento de carta* e *Envelope recebido por Nao Sakamoto* avançam a correspondência entre Nao e Sōta até 5 de fevereiro de 1922. A entrega e a leitura da carta estão estabelecidas no relato; o percurso postal, o endereço completo e o retorno de Sōta permanecem desconhecidos. Nao ainda não responde. O Volume I continua com 19 capítulos. A composição Reforged não foi alterada.
+
+
+## Caderno das Travessias — atualização de 29 de dezembro de 2026
+
+O arquivo canônico contém 124 obras: 75 registros cronológicos e 49 sem posição cronológica. *A folha que não saiu*, *Apontamento da resposta não postada* e *Rascunho de Nao para Sōta* ocupam as posições editoriais 33–35 do Caderno das Travessias e registram 6 de fevereiro de 1922, em Otaru. Nao escreve uma resposta à carta recebida, mas guarda a folha sem envelope endereçado ou postagem. O registro e a ficha distinguem intenção de envio de correspondência expedida. O Volume I mantém seus 19 capítulos. Os fallbacks de entradas e índice foram sincronizados; a regressão de contagens antigas foi corrigida nos testes. Build, testes e deploy ainda aguardam confirmação do workflow.
