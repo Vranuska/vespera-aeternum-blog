@@ -27,8 +27,8 @@
 ## Integridade de dados e do Atlas
 - Manter `src/data/bestiary-fallback.json` sincronizado com `bestiario.json` do repositório literário; apenas registros abertos em `entries` recebem dossiê completo, enquanto `mentions` permanecem menções.
 - Manter `src/data/atlas-fallback.json` sincronizado com `atlas.json`; `src/lib/atlas-canon.ts` enriquece a geometria ilustrativa do React com imagens, história, leis, habitantes, referências e fontes históricas, sem inventar rotas ou mapas internos. O Jardim das Coisas Esquecidas usa o marcador preexistente entre:jardim; sua posição é simbólica e não cria coordenadas.
-- Manter src/data/entries-fallback.json sincronizado com o arquivo canônico entries.json (121 obras em 27/12/2026; 72 cronológicas e 49 sem posição cronológica); a cópia local só é usada quando a leitura remota falha.
-- Manter src/data/editorial-fallback.json sincronizado com editorial/indice-romance-mosaico.json (19 capítulos, 30 itens cronológicos e 39 sem posição cronológica em 01/12/2026).
+- Manter src/data/entries-fallback.json sincronizado com o arquivo canônico entries.json (124 obras em 29/12/2026; 75 cronológicas e 49 sem posição cronológica); a cópia local só é usada quando a leitura remota falha.
+- Manter src/data/editorial-fallback.json sincronizado com editorial/indice-romance-mosaico.json (19 capítulos, 75 itens cronológicos e 49 sem posição cronológica em 29/12/2026).
 - O catálogo de filtros deve incluir todos os gêneros, coleções e temas declarados no arquivo canônico; novas coleções precisam ser navegáveis na Bibliotheca.
 - `related_entries` é vínculo editorial explícito: os IDs devem existir em `entries.json`, o leitor respeita relações nos dois sentidos e a semelhança de personagens é apenas um complemento.
 - O prerender estático usa snapshots locais sincronizados; o navegador atualiza os dados a partir do repositório canônico após a hidratação. Não introduzir espera de rede por manuscrito durante o build.
@@ -58,7 +58,8 @@
 
 ## Estado sincronizado do arquivo — 26 de dezembro de 2026
 
-- 118 obras no arquivo canônico; 70 itens cronológicos; 48 sem posição cronológica; 19 capítulos aprovados do Volume I.
+- 124 obras no arquivo canônico; 75 itens cronológicos; 49 sem posição cronológica; 19 capítulos aprovados do Volume I.
+- Ciclo de 29/12/2026: posições editoriais 33–35 do Caderno das Travessias registram a resposta de Nao a Sōta como rascunho, documento de guarda e ficha catalográfica. A postagem não é confirmada.
 - Caderno das Travessias: posições editoriais 24–29 integradas para os ciclos de 25 e 26 de dezembro de 2026.
 - O ZIP vespera-aeternum-blog-github-2026-12-26-f5d2ddb.zip continua sendo a base frontend desta etapa. Alterações posteriores do projeto Lovable que acrescentam editor, Supabase e migrations não devem ser incorporadas nesta etapa.
 - A funcionalidade de histórico de versões descrita acima permanece requisito editorial; sua renderização no leitor ainda precisa ser implementada e validada.
