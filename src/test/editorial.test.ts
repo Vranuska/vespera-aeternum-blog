@@ -68,7 +68,7 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(48);
+    expect(outside).toHaveLength(49);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
     expect(outside).toContain("2026-12-01-a-altura-das-camisas");
@@ -164,6 +164,12 @@ describe("Índice editorial", () => {
       "2026-12-25-envelope-otaru-catalogo",
       "2026-12-26-catalogo-bota-de-sota",
     ]));
+  });
+  it("mantém a resposta de Nao como rascunho em 6 de fevereiro de 1922, fora do Volume I", () => {
+    const ids = ["2026-12-29-a-folha-que-nao-saiu", "2026-12-29-apontamento-da-resposta-nao-postada", "2026-12-29-catalogo-rascunho-de-nao-para-sota"];
+    expect(index.chapters.some((chapter) => ids.includes(chapter.entry_id))).toBe(false);
+    expect(ids.every((id) => index.chronology.find((entry) => entry.entry_id === id)?.time === "1922-02-06")).toBe(true);
+    expect(ids.every((id) => !index.unplaced.some((entry) => entry.entry_id === id))).toBe(true);
   });
   it("ignora IDs ausentes em entries.json e os reporta", () => {
     const known = new Set([...allIds].filter((id) => id !== "2026-10-26-a-costura-invisivel"));
