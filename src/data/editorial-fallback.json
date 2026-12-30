@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -1048,6 +1048,24 @@
       "title": "Envelope recebido por Nao Sakamoto",
       "publication_label": "27 de dezembro de 2026 · ficha de catálogo ficcional do envelope recebido",
       "universe_chronology": "Objeto descrito em 1922-02-05; ficha editorial sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-30-a-pagina-que-nao-foi-marcada",
+      "title": "A página que não foi marcada",
+      "publication_label": "30 de dezembro de 2026 · memória de 1998 · Cidade Velha de Lamu, Quênia; dia e mês não conservados",
+      "universe_chronology": "Memória/objeto descrito em 1998; dia e mês não conservados; sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-30-nota-de-observacao-da-pagina-dobrada",
+      "title": "Nota de observação da tira encontrada no volume azul-acinzentado",
+      "publication_label": "30 de dezembro de 2026 · documento ficcional · Lamu, Quênia, 1998; dia e mês não conservados",
+      "universe_chronology": "Memória/objeto descrito em 1998; dia e mês não conservados; sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-30-catalogo-marca-de-papel-entre-paginas",
+      "title": "Marca de papel entre páginas",
+      "publication_label": "30 de dezembro de 2026 · ficha de catálogo ficcional · Lamu, Quênia, objeto descrito em 1998",
+      "universe_chronology": "Memória/objeto descrito em 1998; dia e mês não conservados; sem evento cronológico independente"
     }
   ],
   "continuity_notes": {
