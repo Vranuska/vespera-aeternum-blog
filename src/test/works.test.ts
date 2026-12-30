@@ -28,7 +28,7 @@ describe("Arquivo e ordem editorial", () => {
   });
   it("usa cópia fiel de segurança em erro remoto", async () => {
     const works = await loadWorks(async () => { throw new Error("offline"); });
-    expect(works).toHaveLength(124);
+    expect(works).toHaveLength(127);
     expect(works.some((work) => work.id === "2026-12-07-a-mesa-para-quem-chegou")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-07-verso-da-fotografia-do-turno")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-09-a-rubrica-de-recebimento")).toBe(true);
@@ -52,6 +52,9 @@ describe("Arquivo e ordem editorial", () => {
     expect(works.some((work) => work.id === "2026-12-29-a-folha-que-nao-saiu")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-29-apontamento-da-resposta-nao-postada")).toBe(true);
     expect(works.some((work) => work.id === "2026-12-29-catalogo-rascunho-de-nao-para-sota")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-30-a-pagina-que-nao-foi-marcada")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-30-nota-de-observacao-da-pagina-dobrada")).toBe(true);
+    expect(works.some((work) => work.id === "2026-12-30-catalogo-marca-de-papel-entre-paginas")).toBe(true);
     expect(works.some((work) => work.id === "2026-10-15-a-colher-que-me-venceu")).toBe(true);
     expect(works.every(w => w.source === "fallback")).toBe(true);
   });
