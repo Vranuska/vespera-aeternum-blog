@@ -68,7 +68,7 @@ describe("Índice editorial", () => {
     const { eras } = buildEras(index, allIds);
     const outside = eras.find((e) => e.key === OUTSIDE)!.months[0]!.entries.map((e) => e.id);
     expect(outside).toEqual(index.unplaced.map((u) => u.entry_id));
-    expect(outside).toHaveLength(52);
+    expect(outside).toHaveLength(53);
     expect(outside).toContain("2026-11-20-as-estrelas-do-lado-de-dentro");
     expect(outside).toContain("2026-11-20-folha-de-prova-de-eva");
     expect(outside).toContain("2026-12-01-a-altura-das-camisas");
@@ -87,6 +87,9 @@ describe("Índice editorial", () => {
     expect(arc?.editorial_sequence.map((item) => item.entry_id)).toEqual([
       "2026-12-03-a-palavra-que-nao-era-promessa",
       "2026-12-03-folha-de-leitura-de-cecilia",
+      "2026-12-31-a-palavra-que-marta-escolheu",
+      "2026-12-31-caderno-de-licoes-segunda-visita-marta",
+      "2026-12-31-catalogo-folha-eu-espero",
     ]);
     expect(index.chapters.map((item) => item.entry_id)).not.toContain("2026-12-03-a-palavra-que-nao-era-promessa");
     expect(index.chronology.some((item) => item.entry_id === "2026-12-03-a-palavra-que-nao-era-promessa" && item.time === "1899-01-09")).toBe(true);
@@ -170,6 +173,12 @@ describe("Índice editorial", () => {
     expect(index.chapters.some((chapter) => ids.includes(chapter.entry_id))).toBe(false);
     expect(ids.every((id) => index.chronology.find((entry) => entry.entry_id === id)?.time === "1922-02-06")).toBe(true);
     expect(ids.every((id) => !index.unplaced.some((entry) => entry.entry_id === id))).toBe(true);
+  });
+  it("mantém a segunda lição de Marta em Braga em 12 de janeiro de 1899 fora do Volume I", () => {
+    const ids = ["2026-12-31-a-palavra-que-marta-escolheu", "2026-12-31-caderno-de-licoes-segunda-visita-marta"];
+    expect(ids.every((id) => !index.chapters.some((chapter) => chapter.entry_id === id))).toBe(true);
+    expect(ids.every((id) => index.chronology.find((entry) => entry.entry_id === id)?.time === "1899-01-12")).toBe(true);
+    expect(index.unplaced.some((entry) => entry.entry_id === "2026-12-31-catalogo-folha-eu-espero")).toBe(true);
   });
   it("ignora IDs ausentes em entries.json e os reporta", () => {
     const known = new Set([...allIds].filter((id) => id !== "2026-10-26-a-costura-invisivel"));
