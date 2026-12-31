@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -752,6 +752,22 @@
       "label": "6 de fevereiro de 1922 · ficha do rascunho guardado por Nao; objeto catalogado, não correspondência expedida",
       "precision": "day",
       "after": "2026-12-29-apontamento-da-resposta-nao-postada"
+    },
+    {
+      "entry_id": "2026-12-31-a-palavra-que-marta-escolheu",
+      "title": "A palavra que Marta escolheu",
+      "time": "1899-01-12",
+      "label": "12 de janeiro de 1899 · segunda lição de Marta com Cecília Lobo, Braga",
+      "precision": "day",
+      "after": "2026-12-03-a-palavra-que-nao-era-promessa"
+    },
+    {
+      "entry_id": "2026-12-31-caderno-de-licoes-segunda-visita-marta",
+      "title": "Caderno de lições de Cecília Lobo — segunda visita de Marta",
+      "time": "1899-01-12",
+      "label": "12 de janeiro de 1899 · anotação ficcional da segunda lição",
+      "precision": "day",
+      "after": "2026-12-31-a-palavra-que-marta-escolheu"
     }
   ],
   "unplaced_archive": [
@@ -1066,6 +1082,12 @@
       "title": "Marca de papel entre páginas",
       "publication_label": "30 de dezembro de 2026 · ficha de catálogo ficcional · Lamu, Quênia, objeto descrito em 1998",
       "universe_chronology": "Memória/objeto descrito em 1998; dia e mês não conservados; sem evento cronológico independente"
+    },
+    {
+      "entry_id": "2026-12-31-catalogo-folha-eu-espero",
+      "title": "Folha de exercício «Eu espero»",
+      "publication_label": "31 de dezembro de 2026 · ficha de catálogo ficcional · Braga, 12 de janeiro de 1899",
+      "reason": "Objeto catalogado sem evento cronológico independente; folha levada por Marta, custódia posterior desconhecida."
     }
   ],
   "continuity_notes": {
@@ -1737,9 +1759,12 @@
         "seeded_in": [
           "2026-11-03-a-balanca-de-dois-pratos",
           "2026-12-03-a-palavra-que-nao-era-promessa",
-          "2026-12-03-folha-de-leitura-de-cecilia"
+          "2026-12-03-folha-de-leitura-de-cecilia",
+          "2026-12-31-a-palavra-que-marta-escolheu",
+          "2026-12-31-caderno-de-licoes-segunda-visita-marta",
+          "2026-12-31-catalogo-folha-eu-espero"
         ],
-        "note": "Cecília Lobo vendeu livros a Eulália Vale em Porto, em 22/12/1898, e partiu para Braga antes do fim daquele ano, onde a irmã lhe ofereceu um quarto. Em 9/01/1899, recebe Marta para uma primeira lição particular. A menina traz a frase «Amanhã volto», sem assinatura ou destinatário; Cecília ensina-a a ler as palavras sem confirmar quem as escreveu ou se alguém regressará. A folha de leitura registra a aula, não a autoria nem o cumprimento da frase.",
+        "note": "Cecília Lobo vendeu livros a Eulália Vale em Porto, em 22/12/1898, e partiu para Braga antes do fim daquele ano, onde a irmã lhe ofereceu um quarto. Em 9/01/1899, recebe Marta para uma primeira lição particular. A menina traz a frase «Amanhã volto», sem assinatura ou destinatário; Cecília ensina-a a ler as palavras sem confirmar quem as escreveu ou se alguém regressará. A folha de leitura registra a aula, não a autoria nem o cumprimento da frase. Em 12/01/1899 Marta retorna para uma segunda lição, escolhe «espera» e escreve «Eu espero». O caderno registra a aula, não matrícula ou continuidade regular; a folha foi levada e sua guarda posterior é desconhecida. A primeira frase continua sem autoria ou regresso confirmado.",
         "editorial_sequence": [
           {
             "position": 1,
@@ -1750,6 +1775,21 @@
             "position": 2,
             "entry_id": "2026-12-03-folha-de-leitura-de-cecilia",
             "reason": "A anotação de aula acrescenta um registro material e delimita o que se sabe sobre a frase trazida por Marta."
+          },
+          {
+            "position": 3,
+            "entry_id": "2026-12-31-a-palavra-que-marta-escolheu",
+            "reason": "Marta retorna três dias depois da primeira lição, escolhe «espera» e compõe «Eu espero»; não identifica quem escreveu a primeira frase nem o objeto da espera."
+          },
+          {
+            "position": 4,
+            "entry_id": "2026-12-31-caderno-de-licoes-segunda-visita-marta",
+            "reason": "Anotação ficcional da segunda lição, que comprova a visita e o exercício sem criar matrícula ou frequência regular."
+          },
+          {
+            "position": 5,
+            "entry_id": "2026-12-31-catalogo-folha-eu-espero",
+            "reason": "Ficha da folha levada por Marta; a custódia posterior permanece desconhecida, sem prova de destinatário ou cumprimento."
           }
         ],
         "planned_use": "Se o fio continuar, partir de uma consequência concreta das aulas ou da vida de Cecília em Braga. Não identificar o autor da frase, não presumir que o regresso ocorreu, não inventar a morada da irmã nem transformar a lição numa escola formal."
@@ -1985,8 +2025,9 @@
   "cycles": [
     "Caderno das Travessias: A carta que chegou a Otaru → Registro doméstico de recebimento de carta → Envelope recebido por Nao Sakamoto; 5/02/1922. A carta de Sōta chega e é lida; confirma contato, não regresso. Nao ainda não responde. O envelope é catalogado sem inventar rota postal, remetente postal independente ou endereço completo.",
     "Caderno das Travessias: A folha que não saiu → Apontamento da resposta não postada → Rascunho de Nao para Sōta; 6/02/1922. Nao escreve uma resposta após receber a carta, mas a guarda sem envelope endereçado ou postagem. O documento registra limites de prova; a ficha distingue rascunho de correspondência expedida. O Volume I permanece com 19 capítulos.",
-    "Correção operacional de 29/12/2026: o fallback contém 124 obras, 75 registros cronológicos e 49 sem posição cronológica. Os testes de regressão foram atualizados no frontend para refletir o arquivo sincronizado, sem alterar o Volume I."
+    "Correção operacional de 29/12/2026: o fallback contém 124 obras, 75 registros cronológicos e 49 sem posição cronológica. Os testes de regressão foram atualizados no frontend para refletir o arquivo sincronizado, sem alterar o Volume I.",
+    "Cecília em Braga — 31 de dezembro de 2026: A palavra que Marta escolheu → Caderno de lições de Cecília Lobo — segunda visita de Marta → Folha de exercício «Eu espero». Em 12/01/1899, Marta retorna, escolhe «espera» e escreve «Eu espero». O registro confirma a segunda lição, não matrícula ou regularidade; a folha foi levada e sua guarda posterior é desconhecida. A frase «Amanhã volto» permanece sem autoria ou cumprimento."
   ],
-  "chronology_items": 75,
-  "unplaced_items": 49
+  "chronology_items": 77,
+  "unplaced_items": 53
 }
