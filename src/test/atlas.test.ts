@@ -65,6 +65,15 @@ describe("Atlas — cosmologia do Entre", () => {
     );
     expect(atlasPlaceLocation("oficina-augusto-calado")).toEqual({ mapa: "mortais", local: "oficina-calado" });
 
+    const braga = enrichAtlasPlace("mortais", findPlace("mortais", "braga")!);
+    expect(braga.history?.some((item) => item.includes("12 de janeiro de 1899") && item.includes("segunda lição"))).toBe(true);
+    expect(braga.references?.map((item) => item.route)).toEqual(expect.arrayContaining([
+      "conto:2026-12-31-a-palavra-que-marta-escolheu",
+      "documento:2026-12-31-caderno-de-licoes-segunda-visita-marta",
+      "catálogo:2026-12-31-catalogo-folha-eu-espero",
+    ]));
+    expect(braga.laws?.some((item) => item.includes("não comprova pagamento"))).toBe(true);
+
     const aldeia = enrichAtlasPlace("mortais", findPlace("mortais", "aldeia")!);
     expect(aldeia.history?.some((item) => /sete famílias/.test(item))).toBe(true);
     expect(aldeia.history?.some((item) => /varal/.test(item))).toBe(true);
