@@ -899,12 +899,14 @@
       "status_label": "Cidade histórica documentada · residência ficcional sem endereço identificado",
       "history": [
         "Braga é uma cidade portuguesa de longa continuidade histórica. A Câmara Municipal registra sua fundação romana como Bracara Augusta em 16 a.C. e destaca o patrimônio urbano de diferentes períodos.",
-        "Em 9 de janeiro de 1899, Cecília Lobo ocupa um quarto oferecido pela irmã e recebe Marta para uma primeira lição particular de leitura. A casa, a rua e o número não são identificados."
+        "Em 9 de janeiro de 1899, Cecília Lobo ocupa um quarto oferecido pela irmã e recebe Marta para uma primeira lição particular de leitura. A casa, a rua e o número não são identificados.",
+        "Em 12 de janeiro de 1899, Marta retorna para uma segunda lição. Escolhe a palavra «espera» e compõe «Eu espero»; o exercício é registrado no caderno particular de Cecília. A narrativa não estabelece matrícula, escola formal ou continuidade regular."
       ],
       "laws": [
         "A residência e a aula são ficcionais; não correspondem a uma escola, edifício ou morada histórica identificada.",
         "O registro do Atlas identifica a cidade, não a localização da casa. Não há coordenadas, percurso ou marcador geográfico preciso.",
-        "A frase «Amanhã volto» não comprova a identidade de quem a escreveu nem a realização de um regresso."
+        "A frase «Amanhã volto» não comprova a identidade de quem a escreveu nem a realização de um regresso.",
+        "A segunda lição é ficcional e ocorre na residência sem endereço identificado. O registro não comprova pagamento, matrícula, frequência regular ou a identidade de quem escreveu «Amanhã volto». A frase «Eu espero» não identifica por quem Marta espera."
       ],
       "inhabitants": [
         "Cecília Lobo — professora particular; chegou a Braga depois de vender parte de seus livros no Porto, no fim de 1898.",
@@ -923,12 +925,27 @@
         {
           "label": "A balança de dois pratos",
           "route": "conto:2026-11-03-a-balanca-de-dois-pratos"
+        },
+        {
+          "label": "A palavra que Marta escolheu",
+          "route": "conto:2026-12-31-a-palavra-que-marta-escolheu"
+        },
+        {
+          "label": "Caderno de lições de Cecília Lobo — segunda visita de Marta",
+          "route": "documento:2026-12-31-caderno-de-licoes-segunda-visita-marta"
+        },
+        {
+          "label": "Folha de exercício «Eu espero»",
+          "route": "catálogo:2026-12-31-catalogo-folha-eu-espero"
         }
       ],
       "source_entry_ids": [
         "2026-12-03-a-palavra-que-nao-era-promessa",
         "2026-12-03-folha-de-leitura-de-cecilia",
-        "2026-11-03-a-balanca-de-dois-pratos"
+        "2026-11-03-a-balanca-de-dois-pratos",
+        "2026-12-31-a-palavra-que-marta-escolheu",
+        "2026-12-31-caderno-de-licoes-segunda-visita-marta",
+        "2026-12-31-catalogo-folha-eu-espero"
       ],
       "historical_sources": [
         {
