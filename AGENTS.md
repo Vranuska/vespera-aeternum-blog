@@ -58,8 +58,10 @@
 
 ## Estado sincronizado do arquivo — 26 de dezembro de 2026
 
-- 124 obras no arquivo canônico; 75 itens cronológicos; 49 sem posição cronológica; 19 capítulos aprovados do Volume I.
+- 130 obras no arquivo canônico; 77 itens cronológicos; 53 sem posição cronológica; 19 capítulos aprovados do Volume I.
 - Ciclo de 29/12/2026: posições editoriais 33–35 do Caderno das Travessias registram a resposta de Nao a Sōta como rascunho, documento de guarda e ficha catalográfica. A postagem não é confirmada.
 - Caderno das Travessias: posições editoriais 24–29 integradas para os ciclos de 25 e 26 de dezembro de 2026.
 - O ZIP vespera-aeternum-blog-github-2026-12-26-f5d2ddb.zip continua sendo a base frontend desta etapa. Alterações posteriores do projeto Lovable que acrescentam editor, Supabase e migrations não devem ser incorporadas nesta etapa.
 - A funcionalidade de histórico de versões descrita acima permanece requisito editorial; sua renderização no leitor ainda precisa ser implementada e validada.
+
+- Ciclo de 31/12/2026: Cecília em Braga, posição editorial 3–5; Marta retorna em 12/01/1899, escolhe «espera» e escreve «Eu espero». Não se presume matrícula, continuidade de aulas ou autoria da primeira frase.
