@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "project": "Vespera Aeternum",
   "purpose": "Índice editorial não destrutivo: a ordem do romance-mosaico não coincide necessariamente com a cronologia do universo.",
   "editorial_reading_order": {
@@ -417,6 +417,30 @@
       "label": "6 de outubro de 1997 · Elena e Nélida preparam um envelope doméstico para a fotografia; a reprodução é adiada",
       "precision": "day",
       "after": "2026-12-07-a-mesa-para-quem-chegou"
+    },
+    {
+      "entry_id": "2027-01-02-a-cadeira-que-nao-foi-ocupada",
+      "title": "A cadeira que não foi ocupada",
+      "time": "1997-10-07",
+      "label": "7 de outubro de 1997 · Nélida entrega a Elena um bilhete atribuído à antiga colega que recusou novos encontros; o motivo não é informado",
+      "precision": "day",
+      "after": "2026-12-08-o-envelope-que-nao-tocou-a-fotografia"
+    },
+    {
+      "entry_id": "2027-01-02-bilhete-de-recusa-ao-almoco",
+      "title": "Bilhete de recusa ao almoço de 5 de outubro",
+      "time": "1997-10-07",
+      "label": "7 de outubro de 1997 · transcrição do bilhete recebido por Elena; remetente não identificada",
+      "precision": "day",
+      "after": "2027-01-02-a-cadeira-que-nao-foi-ocupada"
+    },
+    {
+      "entry_id": "2027-01-02-papel-dobrado-sem-assinatura",
+      "title": "Papel dobrado sem assinatura",
+      "time": "1997-10-07",
+      "label": "Objeto entregue a Elena em 7 de outubro de 1997; data de escrita não conservada",
+      "precision": "day",
+      "after": "2027-01-02-bilhete-de-recusa-ao-almoco"
     },
     {
       "entry_id": "2026-12-08-envelope-de-guarda-da-fotografia",
